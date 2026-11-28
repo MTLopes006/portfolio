@@ -552,7 +552,13 @@
     const p = projects[i < 0 ? 0 : i], idx = i < 0 ? 0 : i;
     if (!p) { el.innerHTML = `<div class="wrap page-head"><p>${ui("notfound")}</p></div>`; return; }
     const more = [1, 2].map((k) => projects[(idx + k) % projects.length]).filter((x) => x !== p);
-    const chapters = (p.blocks || []).filter((b) => b.type === "chapter");
+    // the cover is no longer the page background, so when no block shows it, it opens the body (after the lead)
+    const blocks = [...(p.blocks || [])];
+    if (p.cover && !JSON.stringify(blocks).includes(JSON.stringify(p.cover))) {
+      const at = blocks.findIndex((b) => b.type === "lead") + 1;
+      blocks.splice(at, 0, { type: "full", img: p.cover, ratio: p.coverRatio || "16/9" });
+    }
+    const chapters = blocks.filter((b) => b.type === "chapter");
     document.title = `${t(p.title)} — ${P.name}`;
     chapterSeq = 0;
     el.innerHTML = `
@@ -576,7 +582,7 @@
           </div>
         </section>
         ${pageTabs(chapters.map((c, k) => ["ch-" + (k + 1), t(c.title)]))}
-        <div class="wrap proj-body">${(p.blocks || []).map(renderBlock).join("")}</div>
+        <div class="wrap proj-body">${blocks.map(renderBlock).join("")}</div>
         <section class="wrap more">
           <div class="more-head"><p class="eyebrow">${ui("project.more")}</p><a class="link-arrow" href="projetos.html">${ui("project.all")} (${pad(projects.length)}) ${arr}</a></div>
           <ol class="ptiles">${more.map(tile).join("")}</ol>

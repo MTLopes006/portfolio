@@ -1136,3 +1136,8 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 :root[data-theme="light"] .cc-glow .hx-g { opacity: .5; }
 @media (max-width: 860px) { .case-cover.cc-glow { height: auto; min-height: 56svh; justify-content: space-between; padding-bottom: 28px; } }
 .glow-head .sp-head { position: relative; z-index: 1; }
+/* project top: crumbs, then the title right below, no empty band in between */
+.case-cover.cc-glow { height: auto; display: flex; flex-direction: column; padding: 88px 0 clamp(40px, 5vw, 72px); }
+.cc-glow .cc-top, .cc-glow .cc-title { position: relative; top: auto; bottom: auto; }
+.cc-glow .cc-title { padding-top: clamp(56px, 7vw, 112px); }
+@media (max-width: 860px) { .case-cover.cc-glow { min-height: 0; padding: 64px 0 32px; } .cc-glow .cc-top { padding-top: 16px; padding-bottom: 0; } .cc-glow .cc-title { padding-top: 40px; } }
