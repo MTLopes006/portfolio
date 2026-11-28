@@ -1109,3 +1109,7 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .b-pairs .scrub { margin-top: 2px; }
 .zoom-img { cursor: zoom-in; }
 .is-drag .zoom-img { cursor: grabbing; }
+
+/* home highlights: every thumbnail is the same wide 2:1 frame (fits a Letras mobile banner whole) */
+.sc-item { aspect-ratio: 2/1; height: clamp(190px, 42vh, 440px); }
+@media (max-width: 860px) { .sc-item { height: clamp(150px, 30vh, 260px); } }

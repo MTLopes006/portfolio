@@ -1086,31 +1086,31 @@
       "showcaseImgs": [
         {
           "img": "assets/img/projetos/destaques/cifra-e-ele-desktop.jpg",
-          "focus": "52% 50%"
-        },
-        {
-          "img": "assets/img/projetos/destaques/cifra-e-ele-mobile.jpg",
           "focus": "50% 50%"
         },
         {
           "img": "assets/img/projetos/destaques/cifra-me-va-desktop.jpg",
-          "focus": "66% 50%"
-        },
-        {
-          "img": "assets/img/projetos/destaques/cifra-me-va-mobile.jpg",
           "focus": "50% 50%"
         },
         {
           "img": "assets/img/projetos/destaques/cifra-tua-graca-desktop.jpg",
-          "focus": "80% 50%"
-        },
-        {
-          "img": "assets/img/projetos/destaques/cifra-tua-graca-mobile.jpg",
-          "focus": "100% 50%"
+          "focus": "50% 50%"
         },
         {
           "img": "assets/img/projetos/destaques/cifra-november-desktop.jpg",
-          "focus": "78% 50%"
+          "focus": "50% 50%"
+        },
+        {
+          "img": "assets/img/projetos/cifra-club/bf-destaque-1.jpg",
+          "focus": "50% 50%"
+        },
+        {
+          "img": "assets/img/projetos/cifra-club/bf-destaque-2.jpg",
+          "focus": "50% 50%"
+        },
+        {
+          "img": "assets/img/projetos/cifra-club/bf-destaque-3.jpg",
+          "focus": "50% 50%"
         }
       ]
     },
@@ -2019,32 +2019,36 @@
       ],
       "showcaseImgs": [
         {
-          "img": "assets/img/projetos/destaques/letras-breach-desktop.jpg",
-          "focus": "78% 50%"
+          "img": "assets/img/projetos/destaques/letras-rosalia-mobile.jpg",
+          "focus": "50% 50%"
+        },
+        {
+          "img": "assets/img/projetos/destaques/letras-minions-mobile.jpg",
+          "focus": "50% 50%"
         },
         {
           "img": "assets/img/projetos/destaques/letras-breach-mobile.jpg",
-          "focus": "53% 50%"
+          "focus": "50% 50%"
         },
         {
-          "img": "assets/img/projetos/destaques/letras-creep-desktop.jpg",
-          "focus": "67% 50%"
+          "img": "assets/img/projetos/destaques/letras-olivia-rodrigo-mobile.jpg",
+          "focus": "50% 50%"
         },
         {
           "img": "assets/img/projetos/destaques/letras-creep-mobile.jpg",
-          "focus": "45% 50%"
-        },
-        {
-          "img": "assets/img/projetos/destaques/letras-latina-desktop.jpg",
           "focus": "50% 50%"
         },
         {
           "img": "assets/img/projetos/destaques/letras-latina-mobile.jpg",
-          "focus": "48% 50%"
+          "focus": "50% 50%"
         },
         {
-          "img": "assets/img/projetos/destaques/letras-misterio-desktop.jpg",
-          "focus": "52% 50%"
+          "img": "assets/img/projetos/destaques/letras-misterio-mobile.jpg",
+          "focus": "50% 50%"
+        },
+        {
+          "img": "assets/img/projetos/destaques/letras-triple-lavada-mobile.jpg",
+          "focus": "50% 50%"
         }
       ]
     },
