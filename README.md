@@ -37,8 +37,7 @@ projetos de design, do outro as séries de fotos de shows e bandas.
 - **Cloudflare Workers** (`wrangler.jsonc`) ainda mantém uma cópia em
   portfolio.matheusaugusto2002.workers.dev.
 
-Não há painel de edição por enquanto. O painel antigo (Decap CMS, com login pelo Netlify) foi
-removido e será refeito depois.
+O painel de edição fica em **/admin.html** (seção 3).
 
 Não existe banco de dados nem servidor para manter, e a hospedagem é gratuita.
 
@@ -76,7 +75,26 @@ portfolio/
 
 ---
 
-## 3. Editando pelo chat com o Claude
+## 3. Editando pelo admin
+
+Abra https://matheuslopes.art.br/admin.html (ou http://localhost:5174/admin.html no computador).
+
+- **Entrar:** o admin pede um token do GitHub, que fica guardado só naquele navegador. Para criar:
+  github.com/settings/personal-access-tokens/new, Repository access › Only select repositories ›
+  `portfolio`, Permissions › Contents › Read and write. Na branch, `main` é o site no ar.
+- **Telas:** à esquerda ficam Perfil (home e contato), Sobre, Textos da interface (menus, botões,
+  seletor), cada projeto de design, a página de fotografia e cada série.
+- **Textos:** todos editáveis, em português e inglês.
+- **Imagens:** clique numa imagem para trocar. Ela é reduzida para até 2400 px (JPG, ou WebP se
+  tiver transparência), vai para a mesma pasta da anterior com um nome novo, e a proporção é
+  atualizada sozinha. O arquivo antigo continua no repositório.
+- **Publicar:** um único commit com todas as telas alteradas. A Vercel atualiza o site em ~1 min.
+  Se alguém mudou o mesmo arquivo no GitHub depois que você abriu o admin, ele avisa e não salva.
+- **Só testar, sem salvar:** abre o admin sem token, lendo os arquivos do próprio site.
+
+Estrutura (novos blocos, ordem, projetos novos) continua sendo feita pelo chat ou à mão.
+
+## 3b. Editando pelo chat com o Claude
 
 Abra uma sessão do Claude Code na pasta `~/Portfólio` e peça em linguagem natural:
 

@@ -1,7 +1,7 @@
 # Portfólio — notas para o Claude
 
 - Site estático em `site/` (sem build). Conteúdo em `site/content/*.json` (textos bilíngues `{pt, en}`); textos fixos da interface em `site/assets/js/ui.js`.
-- Não há painel de edição por enquanto (o Decap CMS foi removido e será refeito depois). O conteúdo é editado à mão ou pelo chat. Rode `git pull` antes de editar.
+- Admin em `site/admin.html` + `assets/js/admin.js`: edita textos e troca imagens dos JSON e do `ui.js`, e faz commit direto pela API do GitHub com o token do Matheus (guardado no navegador dele). Campos técnicos (slug, type, ratio...) ficam ocultos na lista `HIDE`. Rode `git pull` antes de editar, porque o admin faz commits sozinho.
 - Testar localmente: `python3 -m http.server 5174 --directory site`.
 - Estrutura: `index.html` é o seletor (Design ou Fotografia). Portfólio de design: `design.html` (landing), `projetos.html`, `projeto.html?p=`. Portfólio de fotografia (sempre escuro): `fotografia.html` (landing + séries), `foto.html?s=`. `sobre.html` e `contato.html` são compartilhadas e seguem o último portfólio visitado (`ml-mode` no localStorage, ou `?m=design|photo`).
 - Fotografia: cada banda tem página própria em `foto.html?s=<slug>`, com `layout` (poster, contact, zine, editorial, mosaic) e `accent` em `photography.json`.
