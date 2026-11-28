@@ -1117,3 +1117,10 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .sc-item.r { --hh: clamp(190px, 42vh, 440px); aspect-ratio: var(--arn); height: min(var(--hh), calc(78vw / var(--arn))); }
 .sc-item.r[style*="--arn:0"] { --hh: clamp(260px, 62vh, 620px); }
 @media (max-width: 860px) { .sc-item.r { --hh: clamp(150px, 30vh, 260px); height: min(var(--hh), calc(86vw / var(--arn))); } .sc-item.r[style*="--arn:0"] { --hh: clamp(220px, 46vh, 420px); } }
+
+/* Projects and About: the title area gets the same moving gradient and grain as the home hero */
+.glow-head { position: relative; isolation: isolate; overflow: hidden; background: #0D0B0E; }
+.glow-head .page-head { position: relative; z-index: 1; }
+.glow-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; z-index: 0; height: 40%; background: linear-gradient(180deg, transparent, var(--bg)); pointer-events: none; }
+:root[data-theme="light"] .glow-head { background: var(--bg); }
+:root[data-theme="light"] .glow-head .hx-g { opacity: .5; }

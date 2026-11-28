@@ -156,9 +156,9 @@
   // animated gradient + grain background; one patch of light follows the pointer
   const glowBg = (cls) => `<div class="${cls}" aria-hidden="true"><div class="hx-glow"><span class="hx-g g1"></span><span class="hx-g g2"></span><span class="hx-g g3"></span></div><span class="hx-g gm"></span><span class="hx-noise"></span></div>`;
   function initGlow() {
-    const box = document.querySelector(".hx, .sel-bg");
+    const box = document.querySelector(".hx, .sel-bg, .glow-head");
     if (!box) return;
-    const host = box.classList.contains("hx") ? box : document.documentElement;
+    const host = box.classList.contains("sel-bg") ? document.documentElement : box;
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let x = innerWidth * 0.62, y = innerHeight * 0.38, cx = x, cy = y, raf = 0;
     const set = () => { const b = box.getBoundingClientRect(); host.style.setProperty("--mx", `${cx - (host === box ? b.left : 0)}px`); host.style.setProperty("--my", `${cy - (host === box ? b.top : 0)}px`); host.style.setProperty("--px", ((cx / innerWidth) * 2 - 1).toFixed(3)); host.style.setProperty("--py", ((cy / innerHeight) * 2 - 1).toFixed(3)); };
@@ -431,18 +431,21 @@
   function renderWork() {
     const cats = usedCats();
     document.querySelector("main").innerHTML = `
-      <div class="wrap" id="top">
+      <section class="glow-head" id="top">${glowBg("hx-bg")}<div class="wrap">
         <header class="page-head">
           ${crumbs([[ui("mode.design"), "design.html"], [ui("nav.projects"), "#"]])}
           <h1 class="page-title">${ui("work.title")}</h1>
           <p class="page-lead">${ui("work.lead")}</p>
         </header>
+      </div></section>
+      <div class="wrap">
         <div class="filters" role="toolbar">
           <button type="button" class="on" data-f="*">${ui("work.all")}</button>
           ${cats.map((c) => `<button type="button" data-f="${c}">${ui("cat." + c)}</button>`).join("")}
         </div>
         <ol class="ptiles">${projects.map(tile).join("")}</ol>
       </div>`;
+    initGlow();
     const bs = [...document.querySelectorAll(".filters button")];
     bs.forEach((b) => (b.onclick = () => {
       bs.forEach((x) => x.classList.toggle("on", x === b));
@@ -818,11 +821,13 @@
     const cvRows = (rows) => rows.map((x, i) => `<div class="cv-row" data-reveal ${stagger(i)}><span class="muted">${esc(t(x.period))}</span><span class="cv-role">${esc(t(x.role))}</span><span class="muted">${esc(x.place)}</span></div>`).join("");
     const bio = paras(t(AB.bio));
     document.querySelector("main").innerHTML = `
-      <div class="wrap" id="top">
+      <section class="glow-head" id="top">${glowBg("hx-bg")}<div class="wrap">
         <header class="page-head">
           ${crumbs([[ui("mode." + mode), landing()], [ui("about.title"), "#"]])}
           <h1 class="page-title">${ui("about.title")}</h1>
         </header>
+      </div></section>
+      <div class="wrap">
         ${pageTabs([["perfil", ui("about.bio")], AB.offclock ? ["fora", ui("off.title")] : null, ["experiencia", ui("about.exp")], (AB.education || []).length ? ["formacao", ui("about.edu")] : null, (AB.research || []).length ? ["pesquisa", ui("about.research")] : null, (AB.timeline || []).length ? ["trajetoria", ui("about.timeline")] : null].filter(Boolean))}
         <div class="about-grid" id="perfil">
           <div class="about-photo" data-reveal>${media(P.photo, "4/5", P.name, { eager: true })}</div>
@@ -838,6 +843,7 @@
           <article class="research" data-reveal ${stagger(i)}><span class="eyebrow">${esc(t(r.kind))}</span><div><h3>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(t(r.title))} ↗</a>` : esc(t(r.title))}</h3><p>${esc(t(r.text))}</p></div></article>`).join("")}</div>` : ""}
         ${(AB.timeline || []).length ? `<div class="cv" id="trajetoria"><h2 class="cv-h" data-reveal>${ui("about.timeline")}</h2><ol class="timeline">${AB.timeline.map((x, i) => `<li data-reveal ${stagger(i, 0.04)}><span class="tl-y">${esc(x.period)}</span><span>${esc(t(x.text))}</span></li>`).join("")}</ol></div>` : ""}
       </div>`;
+    initGlow();
     initPlayers(AB.offclock && AB.offclock.playlist);
     initCarousels();
   }

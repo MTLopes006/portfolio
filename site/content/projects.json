@@ -3288,11 +3288,6 @@
       "showcase": true,
       "showcaseImgs": [
         {
-          "img": "assets/img/projetos/pantanal-aromas/mockup-celular.webp",
-          "focus": "50% 85%",
-          "ratio": "548/1083"
-        },
-        {
           "img": "assets/img/projetos/pantanal-aromas/social-01.webp",
           "focus": "50% 50%",
           "ratio": "820/1025"
