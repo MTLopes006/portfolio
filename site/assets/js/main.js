@@ -495,7 +495,7 @@
         }
       case "pairs": { // desktop + mobile banners side by side, in two staggered rows that loop sideways
         const items = b.items || [];
-        const pi = (m) => `<div class="pr-item">${[m.desktop, m.mobile].filter(Boolean).map((x) => `<img src="${esc(x.img)}" alt="" loading="lazy" style="aspect-ratio:${esc(x.ratio || "16/9")}">`).join("")}</div>`;
+        const pi = (m) => `<div class="pr-item">${[m.desktop, m.mobile].filter(Boolean).map((x, j) => `<img src="${esc(x.img)}" alt="" data-n="${items.indexOf(m) * 2 + j}" loading="lazy" style="aspect-ratio:${esc(x.ratio || "16/9")}">`).join("")}</div>`;
         const row = (set, k) => set.length ? `<div class="pr-row" data-showcase data-dir="-1"${k ? ' data-off="0.5"' : ""}><div class="sc-track pr-track">${[0, 1].map((c) => `<div class="pr-set"${c ? ' aria-hidden="true"' : ""}>${set.map(pi).join("")}</div>`).join("")}</div></div>` : "";
         return `<figure class="b-pairs">${row(items.filter((_, i) => i % 2 === 0), 0)}${row(items.filter((_, i) => i % 2 === 1), 1)}${cap(b)}</figure>`;
       }
@@ -648,20 +648,36 @@
   }
 
   // Lightbox shared by series and project pages: arrows, keyboard, counter.
+  // Each sideways carousel on a project page is its own group: the arrows walk through that carousel only.
   let lbKeys;
+  const CAROUSELS = ".b-pan, .b-pairs, .b-deck";
   function initLightbox(rootEl, selector) {
     const figs = selector
-      ? [...rootEl.querySelectorAll(selector)].filter((img) => img.getAttribute("src")).map((img) => { const f = img.closest(".media"); f.dataset.src = img.getAttribute("src"); f.classList.add("zoomable"); return f; })
+      ? [...rootEl.querySelectorAll(selector)].filter((img) => img.getAttribute("src") && !img.closest(CAROUSELS)).map((img) => { const f = img.closest(".media"); f.dataset.src = img.getAttribute("src"); f.classList.add("zoomable"); return f; })
       : [...rootEl.querySelectorAll("figure[data-src]")].filter((f) => f.dataset.src);
-    if (!figs.length) return;
+    const groups = [];
+    if (figs.length) groups.push(figs.map((f) => [f, f.dataset.src]));
+    if (selector) rootEl.querySelectorAll(`.proj-body :is(${CAROUSELS})`).forEach((c) => {
+      let imgs = [...c.querySelectorAll(".sc-track img, .deck-track img")].filter((im) => im.getAttribute("src"));
+      if (c.matches(".b-pairs")) imgs.sort((a, b) => a.dataset.n - b.dataset.n);
+      const srcs = [...new Set(imgs.map((im) => im.getAttribute("src")))];
+      if (!srcs.length) return;
+      // the loops render every image twice; both copies open the same picture
+      groups.push(imgs.map((im) => [im, srcs.indexOf(im.getAttribute("src"))]).map(([im, k]) => [im, srcs[k], k, srcs]));
+      imgs.forEach((im) => im.classList.add("zoom-img"));
+    });
+    if (!groups.length) return;
     document.querySelectorAll(".lightbox").forEach((n) => n.remove());
     const lb = document.createElement("div");
     lb.className = "lightbox"; lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true");
     lb.innerHTML = `<img alt=""><button class="lb-btn lb-prev" aria-label="←">←</button><button class="lb-btn lb-next" aria-label="→">→</button><button class="lb-btn lb-close" aria-label="${ui("close")}">✕</button><div class="lb-count"></div>`;
     document.body.appendChild(lb);
-    let i = 0;
-    const show = (k) => { i = (k + figs.length) % figs.length; lb.querySelector("img").src = figs[i].dataset.src; lb.querySelector(".lb-count").textContent = `${pad(i + 1)} / ${pad(figs.length)}`; lb.classList.add("open"); };
-    figs.forEach((f, k) => f.addEventListener("click", () => show(k)));
+    let list = [], i = 0;
+    const show = (k) => { i = (k + list.length) % list.length; lb.querySelector("img").src = list[i]; lb.querySelector(".lb-count").textContent = `${pad(i + 1)} / ${pad(list.length)}`; lb.classList.add("open"); };
+    groups.forEach((g) => {
+      if (g[0].length > 2) g.forEach(([el, , k, srcs]) => el.addEventListener("click", () => { list = srcs; show(k); }));
+      else { const srcs = g.map((x) => x[1]); g.forEach(([el], k) => el.addEventListener("click", () => { list = srcs; show(k); })); }
+    });
     lb.addEventListener("click", (e) => { if (e.target.closest(".lb-prev")) show(i - 1); else if (e.target.closest(".lb-next")) show(i + 1); else lb.classList.remove("open"); });
     if (lbKeys) document.removeEventListener("keydown", lbKeys);
     lbKeys = (e) => {
@@ -892,11 +908,66 @@
     bands = [...document.querySelectorAll("[data-band]")];
     bands.forEach((b) => { b._track = b.querySelector(".fb-track"); b._x = 0; b._dir = -1; b.classList.toggle("fb-static", reduce); seen.observe(b); });
     sizeShowcases();
-    initDrag(); initDragScroll();
+    initDrag(); initDragScroll(); initScrubs();
     if (!reduce && (showcases.length || bands.length) && !loopRaf) loopRaf = requestAnimationFrame(loop);
     tick();
   }
-  let scaleEls = [], showcases = [], bands = [], progEls = [], seen;
+  let scaleEls = [], showcases = [], bands = [], progEls = [], seen, scrubs = [];
+  // a slider under each sideways carousel of a project page (not the home): it shows which part of
+  // the strip is on screen, and dragging it (or the arrow keys) moves the strip
+  function initScrubs() {
+    scrubs = [];
+    document.querySelectorAll(`.proj-body :is(${CAROUSELS})`).forEach((fig) => {
+      fig.querySelector(".scrub")?.remove();
+      const loops = [...fig.querySelectorAll("[data-showcase]"), ...(fig.matches("[data-showcase]") ? [fig] : [])].filter((sc) => !sc.classList.contains("sc-static"));
+      const panes = loops.length ? [] : [...fig.querySelectorAll(".deck-track, .pan-view, .pr-row")];
+      if (!loops.length && !panes.length) return;
+      const el = document.createElement("div");
+      el.className = "scrub"; el.tabIndex = 0;
+      el.setAttribute("role", "slider"); el.setAttribute("aria-label", ui("scrub")); el.setAttribute("aria-valuemin", "0"); el.setAttribute("aria-valuemax", "100");
+      el.innerHTML = "<i></i><i></i>";
+      fig.insertBefore(el, fig.querySelector(":scope > figcaption"));
+      const [a, b] = el.children;
+      const view = () => (loops.length ? loops[0].clientWidth : panes[0].clientWidth);
+      const get = () => {
+        if (loops.length) { const sc = loops[0], w = sc._w || 1; return { f: Math.min(1, view() / w), p: ((-sc._x / w) % 1 + 1) % 1, wrap: true }; }
+        const p0 = panes[0], sw = p0.scrollWidth || 1, f = Math.min(1, p0.clientWidth / sw), max = sw - p0.clientWidth;
+        return { f, p: max > 0 ? (p0.scrollLeft / max) * (1 - f) : 0, wrap: false };
+      };
+      const set = (p) => {
+        const { f } = get();
+        if (loops.length) { const d = -p * (loops[0]._w || 0) - loops[0]._x; loops.forEach((sc) => { sc._x += d; sc._v = 0; if (sc._x <= -sc._w) sc._x += sc._w; else if (sc._x > 0) sc._x -= sc._w; }); }
+        else panes.forEach((pn) => { pn.style.scrollSnapType = "none"; pn.scrollLeft = (Math.max(0, Math.min(1 - f, p)) / (1 - f || 1)) * (pn.scrollWidth - pn.clientWidth); });
+        draw();
+      };
+      let last = -1;
+      const draw = () => {
+        const { p, f, wrap } = get();
+        a.style.left = `${(p * 100).toFixed(2)}%`; a.style.width = `${(Math.min(f, 1 - p) * 100).toFixed(2)}%`;
+        const over = wrap ? p + f - 1 : 0;
+        b.style.left = "0"; b.style.width = `${(Math.max(0, over) * 100).toFixed(2)}%`;
+        const v = Math.round((f < 1 ? p / (wrap ? 1 : 1 - f) : 0) * 100);
+        if (v !== last) { last = v; el.setAttribute("aria-valuenow", String(v)); }
+      };
+      let down = false;
+      const at = (e) => { const r = el.getBoundingClientRect(), { f, wrap } = get(); let p = (e.clientX - r.left) / r.width - f / 2; p = wrap ? ((p % 1) + 1) % 1 : Math.max(0, Math.min(1 - f, p)); set(p); };
+      el.addEventListener("pointerdown", (e) => { down = true; el.setPointerCapture(e.pointerId); el.classList.add("is-drag"); loops.forEach((sc) => (sc._drag = true)); at(e); });
+      el.addEventListener("pointermove", (e) => { if (down) at(e); });
+      const up = () => { if (!down) return; down = false; el.classList.remove("is-drag"); loops.forEach((sc) => (sc._drag = false)); panes.forEach((pn) => (pn.style.scrollSnapType = "")); };
+      el.addEventListener("pointerup", up); el.addEventListener("pointercancel", up);
+      el.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+        e.preventDefault();
+        const { p, f, wrap } = get(), step = Math.max(0.04, f / 2) * (e.key === "ArrowLeft" ? -1 : 1);
+        set(wrap ? (((p + step) % 1) + 1) % 1 : Math.max(0, Math.min(1 - f, p + step)));
+        panes.forEach((pn) => (pn.style.scrollSnapType = ""));
+      });
+      panes.forEach((pn) => pn.addEventListener("scroll", draw, { passive: true }));
+      el._draw = draw; el._loop = loops.length > 0;
+      scrubs.push(el);
+      requestAnimationFrame(draw);
+    });
+  }
   const clamp01 = (x) => Math.max(0, Math.min(1, x));
   const easeOut = (x) => 1 - Math.pow(1 - x, 3);
   // looping showcases: the image row is rendered twice and slides forever; scrolling speeds it up
@@ -933,6 +1004,7 @@
       const skew = Math.min(12, boost * 0.012) * -b._dir;
       b._track.style.transform = `translate3d(${b._x.toFixed(1)}px, 0, 0) skewX(${skew.toFixed(2)}deg)`;
     });
+    scrubs.forEach((sb) => sb._draw());
     loopRaf = showcases.length || bands.length ? requestAnimationFrame(loop) : 0;
   }
   let ticking = false;
@@ -972,7 +1044,7 @@
     if (bar) { const h = document.documentElement.scrollHeight - vh; bar.style.transform = `scaleX(${h > 0 ? Math.min(1, scrollY / h) : 0})`; }
   }
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(tick); } }, { passive: true });
-  addEventListener("resize", () => requestAnimationFrame(sizeShowcases));
+  addEventListener("resize", () => requestAnimationFrame(() => { sizeShowcases(); scrubs.forEach((sb) => sb._draw()); }));
 
   /* ---------- page transitions ---------- */
   document.addEventListener("click", (e) => {

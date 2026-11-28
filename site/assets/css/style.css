@@ -1099,3 +1099,13 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .b-pairs figcaption { margin-top: 6px; color: var(--muted); font-size: 14px; }
 .sc-static .pr-row, .b-pairs .sc-static { overflow-x: auto; }
 .pr-row.sc-static .pr-set[aria-hidden] { display: none; }
+
+/* slider under the sideways carousels of a project page: the bright piece is the part on screen */
+.scrub { position: relative; height: 22px; margin-top: clamp(10px, 1.2vw, 16px); cursor: pointer; touch-action: none; outline: none; }
+.scrub::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; translate: 0 -50%; background: var(--line); border-radius: 2px; }
+.scrub i { position: absolute; top: 50%; height: 2px; translate: 0 -50%; background: var(--fg); border-radius: 2px; transition: height .2s var(--ease); }
+.scrub:hover i, .scrub.is-drag i, .scrub:focus-visible i { height: 6px; }
+.scrub:focus-visible::before { background: var(--accent); }
+.b-pairs .scrub { margin-top: 2px; }
+.zoom-img { cursor: zoom-in; }
+.is-drag .zoom-img { cursor: grabbing; }

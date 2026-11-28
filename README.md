@@ -149,7 +149,7 @@ página da marca.
 | `palette`, `type`, `typeset` | Paleta de cores e amostras tipográficas |
 | `quote`, `specs` | Frase de destaque e ficha técnica |
 
-Toda imagem dentro de uma página de projeto abre em tela cheia ao clicar (setas ← → no teclado).
+Toda imagem dentro de uma página de projeto abre em tela cheia ao clicar (setas ← → no teclado). Nos carrosséis laterais (`deck`, `pan`, `pairs`) as setas passam só pelas imagens daquele carrossel, e embaixo de cada um há uma barra deslizante que mostra o trecho na tela e move o carrossel ao ser arrastada.
 
 ---
 
