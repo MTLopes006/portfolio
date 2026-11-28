@@ -373,31 +373,38 @@
       "showcaseImgs": [
         {
           "img": "assets/img/projetos/lapso-menores-atos/cd.jpg",
-          "focus": "32% 50%"
+          "focus": "32% 50%",
+          "ratio": "1/1"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/capa.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1/1"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/contracapa.jpg",
-          "focus": "0% 50%"
+          "focus": "0% 50%",
+          "ratio": "1/1"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/encarte-1.jpg",
-          "focus": "30% 50%"
+          "focus": "30% 50%",
+          "ratio": "1/1"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/capa-encarte.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1/1"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/contra-capa-encarte.jpg",
-          "focus": "75% 50%"
+          "focus": "75% 50%",
+          "ratio": "1/1"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/miolo-encarte-1.jpg",
-          "focus": "100% 50%"
+          "focus": "100% 50%",
+          "ratio": "1/1"
         }
       ]
     },
