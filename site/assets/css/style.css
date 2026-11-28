@@ -1113,3 +1113,7 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 /* home highlights: every thumbnail is the same wide 2:1 frame (fits a Letras mobile banner whole) */
 .sc-item { aspect-ratio: 2/1; height: clamp(190px, 42vh, 440px); }
 @media (max-width: 860px) { .sc-item { height: clamp(150px, 30vh, 260px); } }
+/* highlights with their own proportion: wide banners get shorter so they fit the screen, portraits get taller */
+.sc-item.r { --hh: clamp(190px, 42vh, 440px); aspect-ratio: var(--arn); height: min(var(--hh), calc(78vw / var(--arn))); }
+.sc-item.r[style*="--arn:0"] { --hh: clamp(260px, 62vh, 620px); }
+@media (max-width: 860px) { .sc-item.r { --hh: clamp(150px, 30vh, 260px); height: min(var(--hh), calc(86vw / var(--arn))); } .sc-item.r[style*="--arn:0"] { --hh: clamp(220px, 46vh, 420px); } }

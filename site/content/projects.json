@@ -1086,31 +1086,38 @@
       "showcaseImgs": [
         {
           "img": "assets/img/projetos/destaques/cifra-e-ele-desktop.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         },
         {
           "img": "assets/img/projetos/destaques/cifra-me-va-desktop.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         },
         {
           "img": "assets/img/projetos/destaques/cifra-tua-graca-desktop.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         },
         {
           "img": "assets/img/projetos/destaques/cifra-november-desktop.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         },
         {
           "img": "assets/img/projetos/cifra-club/bf-destaque-1.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         },
         {
           "img": "assets/img/projetos/cifra-club/bf-destaque-2.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         },
         {
           "img": "assets/img/projetos/cifra-club/bf-destaque-3.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "2000/494"
         }
       ]
     },
@@ -2020,35 +2027,43 @@
       "showcaseImgs": [
         {
           "img": "assets/img/projetos/destaques/letras-rosalia-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-minions-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-breach-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-olivia-rodrigo-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-creep-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-latina-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-misterio-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         },
         {
           "img": "assets/img/projetos/destaques/letras-triple-lavada-mobile.jpg",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "1116/546"
         }
       ]
     },
@@ -3267,31 +3282,38 @@
       "showcaseImgs": [
         {
           "img": "assets/img/projetos/pantanal-aromas/mockup-celular.webp",
-          "focus": "50% 85%"
+          "focus": "50% 85%",
+          "ratio": "548/1083"
         },
         {
           "img": "assets/img/projetos/pantanal-aromas/social-01.webp",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "820/1025"
         },
         {
           "img": "assets/img/projetos/pantanal-aromas/social-02.webp",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "820/1025"
         },
         {
           "img": "assets/img/projetos/pantanal-aromas/social-03.webp",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "820/1025"
         },
         {
           "img": "assets/img/projetos/pantanal-aromas/social-04.webp",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "820/1025"
         },
         {
           "img": "assets/img/projetos/pantanal-aromas/social-05.webp",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "820/1025"
         },
         {
           "img": "assets/img/projetos/pantanal-aromas/social-06.webp",
-          "focus": "50% 50%"
+          "focus": "50% 50%",
+          "ratio": "820/1025"
         }
       ]
     },

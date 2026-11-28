@@ -142,7 +142,7 @@ página da marca.
 | `category` | Filtro em `projetos.html` (destaque, campanhas, produto, interna, clientes, academico, outros) |
 | `cover` + `coverRatio` | Capa em tela cheia no topo da página |
 | `thumb` | Miniatura 4:3 nos cards e carrosséis |
-| `showcase` | `true` coloca o projeto nos **Projetos em destaque** da home (até 4) |
+| `showcase` | `true` coloca o projeto nos **Projetos em destaque** da home (até 4). As imagens desse carrossel ficam em `showcaseImgs`; com `"ratio": "largura/altura"` cada uma aparece inteira, no próprio formato |
 | `blocks` | O conteúdo da página, em sequência |
 
 **Blocos disponíveis:**

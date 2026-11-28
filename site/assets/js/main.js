@@ -284,8 +284,10 @@
           <span class="pc-info"><b>${esc(t(p.title))}</b><span>${esc(t(p.client))}${p.year ? `, ${esc(p.year)}` : ""}</span></span>
         </a>
       </article>`;
+    // each home highlight image can keep its own proportion ("ratio": "w/h"), so it shows whole
+    const arStyle = (r) => { const [w, hh] = String(r || "").split("/").map(Number); const n = w / hh; return n ? ` style="--arn:${n.toFixed(4)}"` : ""; };
     const showcase = (p) => {
-      const imgs = (p.showcaseImgs && p.showcaseImgs.length ? p.showcaseImgs.map((x) => ({ src: x.img, focus: x.focus })) : projectImages(p)).slice(0, 8);
+      const imgs = (p.showcaseImgs && p.showcaseImgs.length ? p.showcaseImgs.map((x) => ({ src: x.img, focus: x.focus, ratio: x.ratio })) : projectImages(p)).slice(0, 8);
       return `
       <section class="sc" data-showcase>
         <div class="sc-sticky">
@@ -294,7 +296,7 @@
             <p class="sc-sum">${esc(t(p.summary))}</p>
             <a class="link-arrow" href="projeto.html?p=${esc(p.slug)}">${ui("sc.open")} ${arr}</a>
           </div>
-          <div class="sc-track">${[0, 1].map((k) => imgs.map((x) => `<figure class="sc-item"${k ? ' aria-hidden="true"' : ""}><img src="${esc(x.src)}" alt="" loading="lazy" decoding="async"${x.focus ? ` style="object-position:${esc(x.focus)}"` : ""}></figure>`).join("")).join("")}</div>
+          <div class="sc-track">${[0, 1].map((k) => imgs.map((x) => `<figure class="sc-item${x.ratio ? " r" : ""}"${arStyle(x.ratio)}${k ? ' aria-hidden="true"' : ""}><img src="${esc(x.src)}" alt="" loading="lazy" decoding="async"${x.focus ? ` style="object-position:${esc(x.focus)}"` : ""}></figure>`).join("")).join("")}</div>
         </div>
       </section>`;
     };
