@@ -1124,3 +1124,15 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .glow-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; z-index: 0; height: 40%; background: linear-gradient(180deg, transparent, var(--bg)); pointer-events: none; }
 :root[data-theme="light"] .glow-head { background: var(--bg); }
 :root[data-theme="light"] .glow-head .hx-g { opacity: .5; }
+
+/* project pages: the title sits on the moving gradient instead of a full-screen cover image */
+.case-cover.cc-glow { height: clamp(520px, 78svh, 900px); min-height: 0; isolation: isolate; background: #0D0B0E; color: var(--fg); }
+.case-cover.cc-glow::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 35%; z-index: 0; background: linear-gradient(180deg, transparent, var(--bg)); pointer-events: none; }
+.cc-glow .cc-top, .cc-glow .cc-title { z-index: 1; }
+.cc-glow .cc-top .crumbs a, .cc-glow .cc-top .eyebrow, .cc-glow .cc-title .eyebrow { color: var(--muted); }
+.cc-glow .cc-top .back { border-color: var(--line); color: var(--fg); }
+.cc-glow .cc-title .proj-title { color: var(--fg); }
+:root[data-theme="light"] .case-cover.cc-glow { background: var(--bg); }
+:root[data-theme="light"] .cc-glow .hx-g { opacity: .5; }
+@media (max-width: 860px) { .case-cover.cc-glow { height: auto; min-height: 56svh; justify-content: space-between; padding-bottom: 28px; } }
+.glow-head .sp-head { position: relative; z-index: 1; }

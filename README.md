@@ -140,7 +140,7 @@ página da marca.
 | `title`, `client`, `role`, `tags`, `year` | Título e ficha do projeto |
 | `summary` | Frase de apresentação: aparece na capa e nos carrosséis |
 | `category` | Filtro em `projetos.html` (destaque, campanhas, produto, interna, clientes, academico, outros) |
-| `cover` + `coverRatio` | Capa em tela cheia no topo da página |
+| `cover` + `coverRatio` | Imagem de capa do projeto (o topo da página usa o fundo animado, como a home) |
 | `thumb` | Miniatura 4:3 nos cards e carrosséis |
 | `showcase` | `true` coloca o projeto nos **Projetos em destaque** da home (até 4). As imagens desse carrossel ficam em `showcaseImgs`; com `"ratio": "largura/altura"` cada uma aparece inteira, no próprio formato |
 | `blocks` | O conteúdo da página, em sequência |

@@ -156,7 +156,7 @@
   // animated gradient + grain background; one patch of light follows the pointer
   const glowBg = (cls) => `<div class="${cls}" aria-hidden="true"><div class="hx-glow"><span class="hx-g g1"></span><span class="hx-g g2"></span><span class="hx-g g3"></span></div><span class="hx-g gm"></span><span class="hx-noise"></span></div>`;
   function initGlow() {
-    const box = document.querySelector(".hx, .sel-bg, .glow-head");
+    const box = document.querySelector(".hx, .sel-bg, .glow-head, .cc-glow");
     if (!box) return;
     const host = box.classList.contains("sel-bg") ? document.documentElement : box;
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -558,9 +558,8 @@
     el.innerHTML = `
       <article class="project" id="top">
         <div class="progress" aria-hidden="true"><span></span></div>
-        <header class="case-cover" style="--cover-r:${esc(p.coverRatio || "16/9")}">
-          ${media(p.cover, p.coverRatio || "16/9", t(p.title), { tone: p.tone, parallax: true, eager: true })}
-          <span class="cc-shade" aria-hidden="true"></span>
+        <header class="case-cover cc-glow">
+          ${glowBg("hx-bg")}
           <div class="wrap cc-top">${crumbs([[ui("mode.design"), "design.html"], [ui("nav.projects"), "projetos.html"], [t(p.title), "#"]])}<span class="eyebrow">${pad(idx + 1)} / ${pad(projects.length)}</span></div>
           <div class="wrap cc-title"><p class="eyebrow">${esc(t(p.client))}</p><h1 class="proj-title">${esc(t(p.title))}</h1></div>
         </header>
@@ -590,7 +589,8 @@
           </div>
         </section>
       </article>`;
-    initLightbox(el, ".case-cover .media img, .proj-body .media img");
+    initGlow();
+    initLightbox(el, ".proj-body .media img");
     el.querySelectorAll(".sw-item").forEach((x) => x.addEventListener("click", () => x.classList.toggle("is-on")));
   }
 
@@ -707,7 +707,7 @@
     const r = (q) => { const [w, h] = String(q || "3/2").split("/").map(Number); return (w / (h || 1)) || 1.5; };
     el.innerHTML = `
       <article class="series-page" id="top" style="--tone:${esc(s.accent || "#111")}">
-        <header class="wrap sp-head">
+        <section class="glow-head">${glowBg("hx-bg")}<header class="wrap sp-head">
           <div class="proj-top">${crumbs([[ui("mode.photo"), "fotografia.html"], [ui("nav.series"), "fotografia.html#series"], [s.band, "#"]])}<span class="eyebrow">${pad(idx + 1)} / ${pad(series.length)}</span></div>
           <p class="eyebrow"><span class="tone-dot" aria-hidden="true"></span>${esc(t(s.kind))}</p>
           <h1 class="proj-title">${esc(s.band)}</h1>
@@ -719,13 +719,14 @@
               <div><dt>${ui("photo.photos")}</dt><dd>${pad(photos.length)}</dd></div>
             </dl>
           </div>
-        </header>
+        </header></section>
         <div class="wrap"><div class="mosaic">${photos.map((ph, k) => `<figure data-src="${esc(ph.src)}" style="--r:${r(ph.ratio).toFixed(4)}" data-reveal>${media(ph.src, ph.ratio, `${s.band} ${pad(k + 1)}`)}${ph.caption ? `<figcaption>${esc(ph.caption)}</figcaption>` : ""}</figure>`).join("")}<i class="mosaic-end" aria-hidden="true"></i></div></div>
         <nav class="wrap sp-nav">
           <a href="foto.html?s=${esc(prev.slug)}"><span class="eyebrow">← ${ui("photo.prev")}</span><span class="t">${esc(prev.band)}</span></a>
           <a href="foto.html?s=${esc(next.slug)}"><span class="eyebrow">${ui("photo.next")} →</span><span class="t">${esc(next.band)}</span></a>
         </nav>
       </article>`;
+    initGlow();
     initLightbox(el);
   }
 
@@ -852,12 +853,14 @@
   function renderContact() {
     const rows = [["Email", P.email, `mailto:${P.email}`], ["LinkedIn", P.linkedinLabel, P.linkedin], ["WhatsApp", P.whatsappLabel, P.whatsapp], P.instagram ? ["Instagram", P.instagram.replace(/^https?:\/\/(www\.)?/, ""), P.instagram] : null].filter(Boolean);
     document.querySelector("main").innerHTML = `
-      <div class="wrap" id="top">
+      <section class="glow-head" id="top">${glowBg("hx-bg")}<div class="wrap">
         <header class="page-head">
           ${crumbs([[ui("mode." + mode), landing()], [ui("contact.title"), "#"]])}
           <h1 class="page-title">${ui("footer.cta")}</h1>
           <p class="page-lead">${ui("contact.lead")}</p>
         </header>
+      </div></section>
+      <div class="wrap">
         <div class="contact-grid">
           <form class="contact-form" data-reveal novalidate>
             <div class="cf-row">
@@ -876,6 +879,7 @@
           </ul>
         </div>
       </div>`;
+    initGlow();
     const form = document.querySelector(".contact-form"), status = form.querySelector(".cf-status");
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
