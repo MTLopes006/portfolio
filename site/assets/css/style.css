@@ -1141,3 +1141,12 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .cc-glow .cc-top, .cc-glow .cc-title { position: relative; top: auto; bottom: auto; }
 .cc-glow .cc-title { padding-top: clamp(56px, 7vw, 112px); }
 @media (max-width: 860px) { .case-cover.cc-glow { min-height: 0; padding: 64px 0 32px; } .cc-glow .cc-top { padding-top: 16px; padding-bottom: 0; } .cc-glow .cc-title { padding-top: 40px; } }
+/* project top, tightened: title close to the crumbs, gradient melting into the page, overview label level with the lead */
+.case-cover.cc-glow, .glow-head { background: var(--bg); }
+.case-cover.cc-glow::after, .glow-head::after { height: 60%; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 0%, transparent), var(--bg)); }
+.cc-glow .cc-title { padding-top: clamp(28px, 3.2vw, 52px); }
+.case-cover.cc-glow { padding-bottom: clamp(24px, 3vw, 48px); }
+.case-info { padding-top: clamp(40px, 5vw, 80px); align-items: start; }
+.ci-label { margin: 0; padding-top: .55em; align-self: start; }
+@media (max-width: 860px) { .cc-glow .cc-title { padding-top: 24px; } .ci-label { padding-top: 0; } }
+.case-cover.cc-glow::after, .glow-head::after { bottom: -2px; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 0%, transparent) 0%, var(--bg) 82%); }
