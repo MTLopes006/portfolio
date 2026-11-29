@@ -1533,37 +1533,32 @@
       ],
       "showcaseImgs": [
         {
+          "img": "assets/img/projetos/destaques/cifra-v1-only-exception-desktop.jpg",
+          "focus": "50% 50%",
+          "ratio": "2072/512"
+        },
+        {
+          "img": "assets/img/projetos/destaques/cifra-v1-knockin-desktop.jpg",
+          "focus": "50% 50%",
+          "ratio": "2072/512"
+        },
+        {
+          "img": "assets/img/projetos/destaques/cifra-v2-varias-queixas-desktop.jpg",
+          "focus": "50% 50%",
+          "ratio": "2072/512"
+        },
+        {
+          "img": "assets/img/projetos/destaques/cifra-v2-riptide-desktop.jpg",
+          "focus": "50% 50%",
+          "ratio": "2072/512"
+        },
+        {
           "img": "assets/img/projetos/destaques/cifra-e-ele-desktop.jpg",
           "focus": "50% 50%",
           "ratio": "2000/494"
         },
         {
-          "img": "assets/img/projetos/destaques/cifra-me-va-desktop.jpg",
-          "focus": "50% 50%",
-          "ratio": "2000/494"
-        },
-        {
-          "img": "assets/img/projetos/destaques/cifra-tua-graca-desktop.jpg",
-          "focus": "50% 50%",
-          "ratio": "2000/494"
-        },
-        {
           "img": "assets/img/projetos/destaques/cifra-november-desktop.jpg",
-          "focus": "50% 50%",
-          "ratio": "2000/494"
-        },
-        {
-          "img": "assets/img/projetos/cifra-club/bf-destaque-1.jpg",
-          "focus": "50% 50%",
-          "ratio": "2000/494"
-        },
-        {
-          "img": "assets/img/projetos/cifra-club/bf-destaque-2.jpg",
-          "focus": "50% 50%",
-          "ratio": "2000/494"
-        },
-        {
-          "img": "assets/img/projetos/cifra-club/bf-destaque-3.jpg",
           "focus": "50% 50%",
           "ratio": "2000/494"
         }
