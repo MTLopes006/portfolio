@@ -505,8 +505,8 @@
             }
           ],
           "caption": {
-            "pt": "Desktop e mobile lado a lado. Arraste para os lados",
-            "en": "Desktop and mobile side by side. Drag sideways"
+            "pt": "Destaques do site, desktop e mobile",
+            "en": "Site banners, desktop and mobile"
           }
         },
         {
@@ -545,10 +545,6 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/kv-1.jpg",
-                  "ratio": "2400/1351"
-                },
-                {
                   "img": "assets/img/projetos/cifra-club-30-anos/kv-2.jpg",
                   "ratio": "2400/1351"
                 }
@@ -556,8 +552,8 @@
             }
           ],
           "caption": {
-            "pt": "",
-            "en": ""
+            "pt": "Key visual",
+            "en": "Key visual"
           }
         },
         {
@@ -588,35 +584,11 @@
               }
             },
             {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-guitarra-1.webp",
-              "ratio": "900/996",
-              "label": {
-                "pt": "Guitarra",
-                "en": "Electric"
-              }
-            },
-            {
               "img": "assets/img/projetos/cifra-club-30-anos/asset-arvore.webp",
               "ratio": "600/1208",
               "label": {
                 "pt": "Árvore",
                 "en": "Tree"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-ukulele.webp",
-              "ratio": "318/727",
-              "label": {
-                "pt": "Ukulele",
-                "en": "Ukulele"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-amplificador.webp",
-              "ratio": "600/584",
-              "label": {
-                "pt": "Amplificador",
-                "en": "Amp"
               }
             },
             {
@@ -669,8 +641,8 @@
             }
           ],
           "caption": {
-            "pt": "Destaques do site, desktop e mobile lado a lado",
-            "en": "Site banners, desktop and mobile side by side"
+            "pt": "Destaques do site",
+            "en": "Site banners"
           }
         },
         {
@@ -687,27 +659,6 @@
                   "ratio": "2052/1152"
                 },
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/web-interstitial-mobile.jpg",
-                  "ratio": "800/1760"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitial no site, desktop e mobile",
-            "en": "Web interstitial, desktop and mobile"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
                   "img": "assets/img/projetos/cifra-club-30-anos/web-modal-desktop.jpg",
                   "ratio": "2052/1152"
                 }
@@ -715,33 +666,8 @@
             }
           ],
           "caption": {
-            "pt": "Modal de resgate do presente",
-            "en": "Gift claim modal"
-          }
-        },
-        {
-          "type": "ads",
-          "items": [
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_2.jpg"
-              ],
-              "w": 970,
-              "h": 250
-            },
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_2.jpg"
-              ],
-              "w": 300,
-              "h": 250
-            }
-          ],
-          "caption": {
-            "pt": "House ads 970×250 e 300×250, alternando duas mensagens",
-            "en": "House ads 970×250 and 300×250, alternating two messages"
+            "pt": "Interstitial e modal no site",
+            "en": "Web interstitial and modal"
           }
         },
         {
@@ -769,31 +695,6 @@
                   "ratio": "2052/1709"
                 },
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/assine-mobile.jpg",
-                  "ratio": "720/2260"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Topo da /assine, desktop e mobile",
-            "en": "Top of /assine, desktop and mobile"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/assine-planos.jpg",
-                  "ratio": "2049/1214"
-                },
-                {
                   "img": "assets/img/projetos/cifra-club-30-anos/academy-desktop.jpg",
                   "ratio": "2052/1820"
                 }
@@ -801,8 +702,8 @@
             }
           ],
           "caption": {
-            "pt": "Planos da /assine e landing page do Academy",
-            "en": "/assine plans and Academy landing page"
+            "pt": "Topo da /assine e landing page do Academy",
+            "en": "Top of /assine and Academy landing page"
           }
         },
         {
@@ -830,10 +731,6 @@
                   "ratio": "828/1866"
                 },
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/story-2.jpg",
-                  "ratio": "828/1866"
-                },
-                {
                   "img": "assets/img/projetos/cifra-club-30-anos/inapp-3.jpg",
                   "ratio": "900/1200"
                 }
@@ -844,7 +741,7 @@
             "pt": "Interstitials no app e in-app",
             "en": "App interstitials and in-app"
           },
-          "width": 60
+          "width": 50
         },
         {
           "type": "text",
@@ -859,12 +756,9 @@
         },
         {
           "type": "gallery",
-          "cols": 3,
+          "cols": 2,
           "ratio": "4/5",
           "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-1.jpg"
-            },
             {
               "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg"
             },
@@ -929,17 +823,13 @@
                 {
                   "img": "assets/img/projetos/cifra-club-gold/kv-fofao.jpg",
                   "ratio": "2400/1350"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/kv-vini.jpg",
-                  "ratio": "2400/1350"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Key visuals",
-            "en": "Key visuals"
+            "pt": "Key visual",
+            "en": "Key visual"
           }
         },
         {
@@ -1006,31 +896,6 @@
                   "ratio": "2052/1152"
                 },
                 {
-                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-mobile.jpg",
-                  "ratio": "800/1434"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitial no site, desktop e mobile",
-            "en": "Web interstitial, desktop and mobile"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/web-modal-desktop.jpg",
-                  "ratio": "2052/1152"
-                },
-                {
                   "img": "assets/img/projetos/cifra-club-gold/web-interstitial-video.jpg",
                   "ratio": "800/1760"
                 }
@@ -1038,8 +903,8 @@
             }
           ],
           "caption": {
-            "pt": "Modal no site e interstitial com vídeo no mobile",
-            "en": "Web modal and video interstitial on mobile"
+            "pt": "Interstitial no site e interstitial com vídeo no mobile",
+            "en": "Web interstitial and mobile video interstitial"
           }
         },
         {
@@ -1067,10 +932,6 @@
                   "ratio": "828/1866"
                 },
                 {
-                  "img": "assets/img/projetos/cifra-club-gold/inapp-1.webp",
-                  "ratio": "725/1162"
-                },
-                {
                   "img": "assets/img/projetos/cifra-club-gold/inapp-criar-minha-versao.webp",
                   "ratio": "725/1162"
                 },
@@ -1084,39 +945,18 @@
           "caption": {
             "pt": "Interstitial e in-apps no app",
             "en": "App interstitial and in-apps"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/interstitial-caico-horizontal.jpg",
-                  "ratio": "1560/600"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitial horizontal no app",
-            "en": "Horizontal app interstitial"
           },
           "width": 70
         },
         {
           "type": "text",
           "title": {
-            "pt": "Mídia",
-            "en": "Media"
+            "pt": "Blog",
+            "en": "Blog"
           },
           "text": {
-            "pt": "House ad nos espaços de mídia do próprio site e o banner que abre o post da campanha no blog.",
-            "en": "A house ad in the site's own media slots and the banner that opens the campaign post on the blog."
+            "pt": "O banner que abre o post da campanha no blog do Cifra Club.",
+            "en": "The banner that opens the campaign post on the Cifra Club blog."
           }
         },
         {
@@ -1128,10 +968,6 @@
                 "en": ""
               },
               "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/houseads/970x250.jpg",
-                  "ratio": "1940/500"
-                },
                 {
                   "img": "assets/img/projetos/cifra-club-gold/banner-blog.jpg",
                   "ratio": "2048/621"
@@ -1140,8 +976,8 @@
             }
           ],
           "caption": {
-            "pt": "House ad 970×250 e banner do blog",
-            "en": "970×250 house ad and blog banner"
+            "pt": "Banner do blog",
+            "en": "Blog banner"
           }
         },
         {
@@ -1171,17 +1007,13 @@
                 {
                   "img": "assets/img/projetos/cifra-club/cmv-kv-1.jpg",
                   "ratio": "1920/1080"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club/cmv-kv-2.jpg",
-                  "ratio": "1920/1080"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Key visuals com dois professores do Cifra Club",
-            "en": "Key visuals with two Cifra Club teachers"
+            "pt": "Key visual com professores do Cifra Club",
+            "en": "Key visual with Cifra Club teachers"
           }
         },
         {
@@ -1379,8 +1211,8 @@
             }
           ],
           "caption": {
-            "pt": "Destaques do site, desktop e mobile lado a lado",
-            "en": "Site banners, desktop and mobile side by side"
+            "pt": "Destaques do site",
+            "en": "Site banners"
           }
         },
         {
@@ -1854,8 +1686,8 @@
             }
           ],
           "caption": {
-            "pt": "Desktop e mobile lado a lado. Arraste para os lados",
-            "en": "Desktop and mobile side by side. Drag sideways"
+            "pt": "Destaques do site, desktop e mobile",
+            "en": "Site banners, desktop and mobile"
           }
         },
         {
