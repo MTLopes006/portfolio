@@ -1657,63 +1657,6 @@
           }
         },
         {
-          "type": "assets",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/semana-do-coreano/logo.jpg",
-              "ratio": "1442/702",
-              "label": {
-                "pt": "Logotipo",
-                "en": "Logotype"
-              }
-            },
-            {
-              "img": "assets/img/projetos/semana-do-coreano/personagem.jpg",
-              "ratio": "1055/1170",
-              "label": {
-                "pt": "Personagem",
-                "en": "Character"
-              }
-            },
-            {
-              "img": "assets/img/projetos/semana-do-coreano/torre.jpg",
-              "ratio": "1442/1170",
-              "label": {
-                "pt": "N Seoul Tower",
-                "en": "N Seoul Tower"
-              }
-            },
-            {
-              "img": "assets/img/projetos/semana-do-coreano/bandeira.jpg",
-              "ratio": "1055/1031",
-              "label": {
-                "pt": "Bandeira",
-                "en": "Flag"
-              }
-            },
-            {
-              "img": "assets/img/projetos/semana-do-coreano/soju.jpg",
-              "ratio": "893/1005",
-              "label": {
-                "pt": "Soju",
-                "en": "Soju"
-              }
-            },
-            {
-              "img": "assets/img/projetos/semana-do-coreano/placa.jpg",
-              "ratio": "893/1460",
-              "label": {
-                "pt": "Placa de rua",
-                "en": "Street sign"
-              }
-            }
-          ],
-          "caption": {
-            "pt": "Os recortes da campanha: cada elemento de Seul foi recortado e colorido para montar as peças",
-            "en": "The campaign cut-outs: each Seoul element was cut out and recoloured to build the pieces"
-          }
-        },
-        {
           "type": "text",
           "title": {
             "pt": "House ads multiformato",
