@@ -126,7 +126,8 @@ sobrando. Cole o arquivo em https://jsonlint.com para achar o erro.
 O trabalho na Studio Sol fica organizado **por marca**: uma página para o **Cifra Club**, uma
 para o **Letras** e uma para a **Studio Sol** (comunicação interna e Songsift). Cada página tem
 seções com abas fixas no topo (destaques do site, campanhas, app, social media, lojas de apps…).
-Os 30 anos do Cifra Club (campanha de fim de ano e camisas) têm página própria, `cifra-club-30-anos`.
+Os 30 anos do Cifra Club têm duas páginas: `cifra-club-30-anos` (Metas 2026, a primeira identidade, de Natal, com as aplicações no site e as camisas) e `cifra-club-gold` (a assinatura comemorativa, PRO + Academy com preço fixo vitalício).
+Nomes usados nas legendas: **destaque** é o banner da home do site (desktop e mobile), **in-app** é a tela que abre dentro do app, **interstitial** é a peça de tela cheia que aparece entre conteúdos (no app, vertical ou horizontal, e no site).
 Projetos de clientes e pessoais (Lapso, Pantanal Aromas, Vizzela, Café Sōseki, Fanzine) têm página própria.
 
 Endereços antigos (`cifra-club-e-letras`, `natal-2025`, `lojas-de-apps` etc.) redirecionam para a
