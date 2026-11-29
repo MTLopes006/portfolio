@@ -486,41 +486,21 @@
             },
             {
               "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-bruno-mars-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-bruno-mars-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
                 "img": "assets/img/projetos/destaques/cifra-v1-only-exception-desktop.jpg",
                 "ratio": "2072/512"
               },
               "mobile": {
                 "img": "assets/img/projetos/destaques/cifra-v1-only-exception-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v1-quererte-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v1-quererte-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v1-joao-e-maria-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v1-joao-e-maria-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v1-fuentes-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v1-fuentes-mobile.jpg",
                 "ratio": "936/936"
               }
             },
@@ -536,11 +516,21 @@
             },
             {
               "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v1-meu-lugar-desktop.jpg",
+                "img": "assets/img/projetos/destaques/cifra-v1-karol-g-desktop.jpg",
                 "ratio": "2072/512"
               },
               "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v1-meu-lugar-mobile.jpg",
+                "img": "assets/img/projetos/destaques/cifra-v1-karol-g-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-wildflower-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-wildflower-mobile.jpg",
                 "ratio": "936/936"
               }
             },
@@ -551,6 +541,16 @@
               },
               "mobile": {
                 "img": "assets/img/projetos/destaques/cifra-v1-decida-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-joao-e-maria-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-joao-e-maria-mobile.jpg",
                 "ratio": "936/936"
               }
             }
@@ -576,51 +576,11 @@
           "items": [
             {
               "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v2-eterno-amor-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v2-eterno-amor-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
                 "img": "assets/img/projetos/destaques/cifra-v2-varias-queixas-desktop.jpg",
                 "ratio": "2072/512"
               },
               "mobile": {
                 "img": "assets/img/projetos/destaques/cifra-v2-varias-queixas-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v2-calm-down-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v2-calm-down-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v2-taylor-swift-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v2-taylor-swift-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v2-frances-limon-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v2-frances-limon-mobile.jpg",
                 "ratio": "936/936"
               }
             },
@@ -646,11 +606,51 @@
             },
             {
               "desktop": {
-                "img": "assets/img/projetos/destaques/cifra-v2-riptide-desktop.jpg",
+                "img": "assets/img/projetos/destaques/cifra-v2-frances-limon-desktop.jpg",
                 "ratio": "2072/512"
               },
               "mobile": {
-                "img": "assets/img/projetos/destaques/cifra-v2-riptide-mobile.jpg",
+                "img": "assets/img/projetos/destaques/cifra-v2-frances-limon-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-gracie-abrams-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-gracie-abrams-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-mcr-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-mcr-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-soad-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-soad-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-gusttavo-lima-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-gusttavo-lima-mobile.jpg",
                 "ratio": "936/936"
               }
             }
@@ -1561,6 +1561,16 @@
           "img": "assets/img/projetos/destaques/cifra-november-desktop.jpg",
           "focus": "50% 50%",
           "ratio": "2000/494"
+        },
+        {
+          "img": "assets/img/projetos/destaques/cifra-v2-mcr-desktop.jpg",
+          "focus": "50% 50%",
+          "ratio": "2072/512"
+        },
+        {
+          "img": "assets/img/projetos/destaques/cifra-v2-gracie-abrams-desktop.jpg",
+          "focus": "50% 50%",
+          "ratio": "2072/512"
         }
       ]
     },
