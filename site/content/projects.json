@@ -2226,67 +2226,16 @@
         {
           "type": "chapter",
           "kicker": {
-            "pt": "Peças",
-            "en": "Pieces"
+            "pt": "Site",
+            "en": "Site"
           },
           "title": {
-            "pt": "Do app ao site",
-            "en": "From app to site"
+            "pt": "Na home",
+            "en": "On the home page"
           },
           "text": {
-            "pt": "Nos formatos verticais a foto ocupa quase tudo. Nos horizontais, o texto ganha espaço à esquerda e o músico fica do lado da árvore.",
-            "en": "In vertical formats the photo takes almost everything. In horizontal ones, the copy gets room on the left and the musician stands by the tree."
-          }
-        },
-        {
-          "type": "gallery",
-          "cols": 5,
-          "ratio": "828/1866",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/story-1.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/story-2.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/story-3.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/story-4.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/story-5.jpg"
-            }
-          ],
-          "caption": {
-            "pt": "Interstitials no app, verticais",
-            "en": "App interstitials, vertical"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/interstitial-horizontal-1.jpg",
-                  "ratio": "1560/600"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/interstitial-horizontal-2.jpg",
-                  "ratio": "1560/600"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitials no app, horizontais",
-            "en": "App interstitials, horizontal"
+            "pt": "Os destaques chamam para o presente. Quem abre o site vê o interstitial com a oferta do Academy, e o modal leva direto para o resgate.",
+            "en": "The banners point to the gift. Visitors opening the site get the interstitial with the Academy offer, and the modal goes straight to claiming it."
           }
         },
         {
@@ -2328,95 +2277,6 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-1.jpg",
-                  "ratio": "900/1200"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-2.jpg",
-                  "ratio": "900/1200"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-3.jpg",
-                  "ratio": "900/1200"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-4.jpg",
-                  "ratio": "900/1200"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "In-apps",
-            "en": "In-apps"
-          }
-        },
-        {
-          "type": "ads",
-          "items": [
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_2.jpg"
-              ],
-              "w": 970,
-              "h": 250
-            },
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_2.jpg"
-              ],
-              "w": 300,
-              "h": 250
-            },
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x90_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x90_2.jpg"
-              ],
-              "w": 970,
-              "h": 90
-            },
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/320x50_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/320x50_2.jpg"
-              ],
-              "w": 320,
-              "h": 50
-            }
-          ],
-          "caption": {
-            "pt": "House ads em todos os formatos",
-            "en": "House ads in every format"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Site",
-            "en": "Site"
-          },
-          "title": {
-            "pt": "Aplicações no site",
-            "en": "On the site"
-          },
-          "text": {
-            "pt": "A mesma identidade de Natal entra no produto: o interstitial e o modal que recebem quem abre o site, o topo da página de assinatura e a landing page do Academy, sempre com o desconto dos 30 anos à vista.",
-            "en": "The same Christmas identity goes into the product: the interstitial and modal that greet visitors, the top of the subscription page and the Academy landing page, always with the 30th-birthday discount in view."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
                   "img": "assets/img/projetos/cifra-club-30-anos/web-interstitial-desktop.jpg",
                   "ratio": "2052/1152"
                 },
@@ -2444,17 +2304,53 @@
                 {
                   "img": "assets/img/projetos/cifra-club-30-anos/web-modal-desktop.jpg",
                   "ratio": "2052/1152"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/web-modal-mobile.jpg",
-                  "ratio": "800/1760"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Modal no site, desktop e mobile",
-            "en": "Web modal, desktop and mobile"
+            "pt": "Modal de resgate do presente",
+            "en": "Gift claim modal"
+          }
+        },
+        {
+          "type": "ads",
+          "items": [
+            {
+              "frames": [
+                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_1.jpg",
+                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_2.jpg"
+              ],
+              "w": 970,
+              "h": 250
+            },
+            {
+              "frames": [
+                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_1.jpg",
+                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_2.jpg"
+              ],
+              "w": 300,
+              "h": 250
+            }
+          ],
+          "caption": {
+            "pt": "House ads 970×250 e 300×250, alternando duas mensagens",
+            "en": "House ads 970×250 and 300×250, alternating two messages"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Site",
+            "en": "Site"
+          },
+          "title": {
+            "pt": "Páginas de assinatura",
+            "en": "Subscription pages"
+          },
+          "text": {
+            "pt": "Na /assine e na landing page do Academy, o cenário de Natal dá lugar ao trio de professores, e os planos aparecem com o desconto dos 30 anos.",
+            "en": "On /assine and the Academy landing page, the Christmas set gives way to the trio of teachers, and the plans show the 30th-birthday discount."
           }
         },
         {
@@ -2478,17 +2374,8 @@
             }
           ],
           "caption": {
-            "pt": "Topo da página /assine, desktop e mobile",
-            "en": "Top of the /assine page, desktop and mobile"
-          }
-        },
-        {
-          "type": "full",
-          "img": "assets/img/projetos/cifra-club-30-anos/assine-planos.jpg",
-          "ratio": "2049/1214",
-          "caption": {
-            "pt": "Planos da /assine com o desconto da campanha",
-            "en": "/assine plans with the campaign discount"
+            "pt": "Topo da /assine, desktop e mobile",
+            "en": "Top of /assine, desktop and mobile"
           }
         },
         {
@@ -2501,20 +2388,65 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/academy-desktop.jpg",
-                  "ratio": "2052/1820"
+                  "img": "assets/img/projetos/cifra-club-30-anos/assine-planos.jpg",
+                  "ratio": "2049/1214"
                 },
                 {
-                  "img": "assets/img/projetos/cifra-club-30-anos/academy-mobile.jpg",
-                  "ratio": "722/2400"
+                  "img": "assets/img/projetos/cifra-club-30-anos/academy-desktop.jpg",
+                  "ratio": "2052/1820"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Landing page do Academy, desktop e mobile",
-            "en": "Academy landing page, desktop and mobile"
+            "pt": "Planos da /assine e landing page do Academy",
+            "en": "/assine plans and Academy landing page"
           }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "App",
+            "en": "App"
+          },
+          "title": {
+            "pt": "No app",
+            "en": "In the app"
+          },
+          "text": {
+            "pt": "O interstitial ocupa a tela inteira com a foto e o selo. O in-app repete a chamada com o botão para garantir o presente.",
+            "en": "The interstitial fills the screen with the photo and the seal. The in-app repeats the call with a button to claim the gift."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/story-1.jpg",
+                  "ratio": "828/1866"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/story-2.jpg",
+                  "ratio": "828/1866"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-3.jpg",
+                  "ratio": "900/1200"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Interstitials no app e in-app",
+            "en": "App interstitials and in-app"
+          },
+          "width": 60
         },
         {
           "type": "chapter",
@@ -2533,7 +2465,7 @@
         },
         {
           "type": "gallery",
-          "cols": 5,
+          "cols": 3,
           "ratio": "4/5",
           "imgs": [
             {
@@ -2543,13 +2475,7 @@
               "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg"
             },
             {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-3.jpg"
-            },
-            {
               "img": "assets/img/projetos/cifra-club-30-anos/post-4.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-5.jpg"
             }
           ],
           "caption": {
