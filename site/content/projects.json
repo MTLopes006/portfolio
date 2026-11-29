@@ -1035,16 +1035,6 @@
           "items": [
             {
               "desktop": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-1-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-1-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
                 "img": "assets/img/projetos/cifra-club-gold/destaque-2-desktop.jpg",
                 "ratio": "2072/512"
               },
@@ -1065,8 +1055,8 @@
             }
           ],
           "caption": {
-            "pt": "Destaques do site: lançamento, ferramentas e últimos dias",
-            "en": "Site banners: launch, tools and last days"
+            "pt": "Destaques do site: ferramentas e últimos dias",
+            "en": "Site banners: tools and last days"
           }
         },
         {
@@ -1096,38 +1086,6 @@
           "caption": {
             "pt": "Interstitial no site, interstitial com vídeo no mobile e interstitial no app",
             "en": "Web interstitial, mobile video interstitial and app interstitial"
-          }
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "Blog",
-            "en": "Blog"
-          },
-          "text": {
-            "pt": "O banner que abre o post da campanha no blog do Cifra Club.",
-            "en": "The banner that opens the campaign post on the Cifra Club blog."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/banner-blog.jpg",
-                  "ratio": "2048/621"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Banner do blog",
-            "en": "Blog banner"
           }
         },
         {
