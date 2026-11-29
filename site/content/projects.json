@@ -3267,6 +3267,480 @@
       ]
     },
     {
+      "slug": "agencias-de-marketing",
+      "title": {
+        "pt": "Agências de marketing",
+        "en": "Marketing agencies"
+      },
+      "client": {
+        "pt": "Polaris, Takeo, Kei, Ton e Célula Arquitetura · via agências",
+        "en": "Polaris, Takeo, Kei, Ton and Célula Arquitetura · via agencies"
+      },
+      "role": {
+        "pt": "Design de social media e de anúncios",
+        "en": "Social media and ad design"
+      },
+      "tags": {
+        "pt": "Social media · Carrosséis · Tráfego pago",
+        "en": "Social media · Carousels · Paid ads"
+      },
+      "category": "clientes",
+      "tone": "#2B5D59",
+      "summary": {
+        "pt": "Peças feitas para agências de marketing, cada cliente com a sua identidade: turismo, perfumaria, cosméticos, maquininhas de cartão e arquitetura.",
+        "en": "Work made for marketing agencies, each client with its own identity: travel, perfume, cosmetics, card machines and architecture."
+      },
+      "cover": "assets/img/projetos/agencias/polaris-toscana-1.jpg",
+      "coverRatio": "864/1080",
+      "thumb": "assets/img/thumbs/agencias-de-marketing.jpg",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": {
+            "pt": "Conteúdo e anúncios feitos para agências de marketing atenderem seus clientes. A maior parte é para o Instagram: carrosséis que ensinam alguma coisa e posts de marca. As peças da Ton e da Célula Arquitetura foram feitas só para tráfego pago.",
+            "en": "Content and ads made for marketing agencies to serve their clients. Most of it is for Instagram: carousels that teach something and brand posts. The Ton and Célula Arquitetura pieces were made only for paid ads."
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Agência de viagens · Instagram",
+            "en": "Travel agency · Instagram"
+          },
+          "title": {
+            "pt": "Polaris Turismo",
+            "en": "Polaris Turismo"
+          },
+          "text": {
+            "pt": "Uma agência que vende curadoria de viagem, não pacote. Fotos que parecem lembrança de viagem, verde-petróleo e uma serifa delicada nos títulos.",
+            "en": "An agency that sells travel curation, not packages. Photos that feel like travel memories, deep teal and a delicate serif for headlines."
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/polaris-toscana-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-toscana-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-toscana-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-toscana-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-toscana-5.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Carrossel Toscana: a foto passa de uma tela para a outra",
+            "en": "Tuscany carousel: the photo runs from one slide into the next"
+          }
+        },
+        {
+          "type": "gallery",
+          "cols": 6,
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/polaris-post-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-post-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-post-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-post-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-post-5.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-post-6.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Posts",
+            "en": "Posts"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Perfumaria · Instagram",
+            "en": "Perfumery · Instagram"
+          },
+          "title": {
+            "pt": "Takeo Perfumaria",
+            "en": "Takeo Perfumaria"
+          },
+          "text": {
+            "pt": "Carrosséis de dúvida e resposta em lilás, com produto em cena e uma pessoa usando. A última tela sempre puxa para a loja ou para os comentários.",
+            "en": "Question-and-answer carousels in lilac, with the product on set and someone using it. The last slide always points to the store or the comments."
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-5.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-6.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-ordem-7.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "A ordem certa de aplicar seus produtos de skincare",
+            "en": "The right order to apply your skincare"
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/takeo-perfume-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-perfume-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-perfume-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-perfume-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/takeo-perfume-5.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Por que o mesmo perfume fica diferente em cada pessoa?",
+            "en": "Why does the same perfume smell different on each person?"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Perfumaria · Instagram",
+            "en": "Perfumery · Instagram"
+          },
+          "title": {
+            "pt": "Takeo Vila Diva",
+            "en": "Takeo Vila Diva"
+          },
+          "text": {
+            "pt": "A unidade Vila Diva da Takeo ganhou uma variação em verde-água, com o mesmo formato de carrossel.",
+            "en": "Takeo's Vila Diva store got a teal variation, with the same carousel format."
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-5.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-6.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-perfumes-7.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Erros que estragam seus perfumes",
+            "en": "Mistakes that ruin your perfumes"
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-5.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-6.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/vila-finalizador-7.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Qual finalizador seu cabelo precisa?",
+            "en": "Which styling product does your hair need?"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Cosméticos · Instagram",
+            "en": "Cosmetics · Instagram"
+          },
+          "title": {
+            "pt": "Kei Cosméticos",
+            "en": "Kei Cosméticos"
+          },
+          "text": {
+            "pt": "Vermelho profundo, cabelo e produto em luz de estúdio, títulos curtos em caixa alta.",
+            "en": "Deep red, hair and product under studio light, short uppercase titles."
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-5.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-6.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-habitos-7.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "5 hábitos que deixam seu cabelo bonito sem gastar mais",
+            "en": "5 habits for better hair without spending more"
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/agencias/kei-shampoo-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-shampoo-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-shampoo-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-shampoo-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/kei-shampoo-5.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Shampoo leitoso ou transparente?",
+            "en": "Milky or clear shampoo?"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Maquininhas de cartão · tráfego pago",
+            "en": "Card machines · paid ads"
+          },
+          "title": {
+            "pt": "Ton",
+            "en": "Ton"
+          },
+          "text": {
+            "pt": "Anúncios para lojas da Ton no interior de São Paulo: preço e taxa em destaque, a maquininha grande e o verde da marca. Cada peça saiu em feed e stories.",
+            "en": "Ads for Ton stores in inland São Paulo: price and fee up front, the machine large and the brand green. Each piece ran in feed and stories formats."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/agencias/ton-feed-1.jpg",
+                  "ratio": "1080/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/ton-feed-2.jpg",
+                  "ratio": "1080/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/ton-stories-1.jpg",
+                  "ratio": "608/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/ton-stories-2.jpg",
+                  "ratio": "608/1080"
+                }
+              ]
+            },
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/agencias/ton-feed-3.jpg",
+                  "ratio": "1080/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/ton-feed-4.jpg",
+                  "ratio": "1080/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/ton-stories-3.jpg",
+                  "ratio": "608/1080"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Anúncios em feed e stories",
+            "en": "Feed and stories ads"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "Arquitetura · tráfego pago",
+            "en": "Architecture · paid ads"
+          },
+          "title": {
+            "pt": "Célula Arquitetura",
+            "en": "Célula Arquitetura"
+          },
+          "text": {
+            "pt": "Anúncios para captar clientes de projeto e reforma em São Paulo: fotos dos ambientes, laranja e verde-escuro e um botão de orçamento em todas as peças.",
+            "en": "Ads to bring in design and renovation clients in São Paulo: photos of the spaces, orange and dark green, and a quote button on every piece."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/agencias/celula-feed-1.jpg",
+                  "ratio": "864/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/celula-feed-2.jpg",
+                  "ratio": "864/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/celula-feed-3.jpg",
+                  "ratio": "864/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/celula-stories-1.jpg",
+                  "ratio": "608/1080"
+                },
+                {
+                  "img": "assets/img/projetos/agencias/celula-stories-2.jpg",
+                  "ratio": "608/1080"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Anúncios em feed e stories",
+            "en": "Feed and stories ads"
+          }
+        },
+        {
+          "type": "specs",
+          "title": {
+            "pt": "Entregas",
+            "en": "Deliverables"
+          },
+          "items": [
+            {
+              "label": {
+                "pt": "Instagram",
+                "en": "Instagram"
+              },
+              "value": {
+                "pt": "Carrosséis e posts para Polaris, Takeo e Kei",
+                "en": "Carousels and posts for Polaris, Takeo and Kei"
+              }
+            },
+            {
+              "label": {
+                "pt": "Tráfego pago",
+                "en": "Paid ads"
+              },
+              "value": {
+                "pt": "Anúncios em feed e stories para Ton e Célula Arquitetura",
+                "en": "Feed and stories ads for Ton and Célula Arquitetura"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "blocks": [
         {
           "type": "lead",

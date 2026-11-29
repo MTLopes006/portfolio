@@ -128,7 +128,7 @@ para o **Letras** e uma para a **Studio Sol** (comunicação interna e Songsift)
 seções com abas fixas no topo (destaques do site, campanhas, app, social media, lojas de apps…).
 As campanhas dos 30 anos (Metas 2026, com a identidade de Natal, e Cifra Club Gold, a assinatura comemorativa) e as camisas comemorativas ficam dentro da página do Cifra Club, cada uma como uma aba.
 Nomes usados nas legendas: **destaque** é o banner da home do site (desktop e mobile), **in-app** é a tela que abre dentro do app, **interstitial** é a peça de tela cheia que aparece entre conteúdos (no app, vertical ou horizontal, e no site).
-Projetos de clientes e pessoais (Lapso, Pantanal Aromas, Vizzela, Café Sōseki, Fanzine) têm página própria.
+Projetos de clientes e pessoais (Lapso, Pantanal Aromas, Vizzela, Café Sōseki, Fanzine) têm página própria. Os trabalhos feitos para agências de marketing (Polaris, Takeo, Kei, Ton, Célula Arquitetura) ficam juntos em `agencias-de-marketing`, uma aba por cliente.
 
 Endereços antigos (`cifra-club-e-letras`, `natal-2025`, `lojas-de-apps`, `cifra-club-30-anos`, `cifra-club-gold` etc.) redirecionam para a
 página da marca.
