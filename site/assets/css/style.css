@@ -1205,3 +1205,24 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
   .sp-top { top: 72px; }
   .sp-hero figure { width: 100%; }
 }
+
+/* header: a small house goes back to the start; every capsule shares one height and centres its text */
+.home-btn { justify-self: start; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--fg); transition: border-color .25s, color .25s, background-color .25s; }
+.home-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.home-btn .hb-roof { transition: transform .35s cubic-bezier(.3, 1.6, .5, 1); transform-origin: 12px 8px; }
+.home-btn .hb-door { transform-origin: 12px 20px; transform: scaleY(0); transition: transform .3s var(--ease) .05s; }
+.home-btn:hover, .home-btn:focus-visible { border-color: var(--pink); color: var(--pink); }
+.home-btn:hover .hb-roof, .home-btn:focus-visible .hb-roof { transform: translateY(-2.5px); }
+.home-btn:hover .hb-door, .home-btn:focus-visible .hb-door { transform: scaleY(1); }
+@media (prefers-reduced-motion: reduce) { .home-btn .hb-roof, .home-btn .hb-door { transition: none; } }
+
+.mode-switch, .nav, .lang-btn { box-sizing: border-box; height: 44px; padding: 4px; gap: 2px; align-items: center; }
+.lang-btn { border-width: 1px; padding: 4px; }
+.mode-switch a, .nav a, .lang-btn span { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; height: 34px; line-height: 1; padding-top: 0; padding-bottom: 0; }
+.lang-btn span { height: 34px; min-width: 34px; padding: 0 10px; }
+.mode-switch a { padding-left: 14px; padding-right: 14px; }
+.nav a { padding-left: 16px; padding-right: 16px; }
+.ctrl, .btn-sm { height: 44px; box-sizing: border-box; }
+.theme-btn { width: 44px; }
+.btn-sm { display: inline-flex; align-items: center; line-height: 1; }
+@media (max-width: 860px) { .home-btn, .ctrl, .btn-sm, .lang-btn { height: 40px; } .home-btn, .theme-btn { width: 40px; } .lang-btn span { height: 30px; min-width: 30px; } }

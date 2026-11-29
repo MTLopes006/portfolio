@@ -78,7 +78,7 @@
     const header = document.querySelector(".site-header");
     header.innerHTML = `
       <div class="wrap header-inner">
-        <a class="brand" href="index.html" title="${ui("sel.hint")}"><span class="brand-mark" aria-hidden="true">ML</span><span class="brand-name">${esc(P.name)}</span></a>
+        <a class="home-btn" href="index.html" title="${ui("sel.hint")}" aria-label="${ui("sel.hint")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hb-roof" d="M3.5 11.2 12 4l8.5 7.2"/><path class="hb-body" d="M6 9.6V20h12V9.6"/><path class="hb-door" d="M10 20v-5.2h4V20"/></svg></a>
         ${page === "select" ? "<span></span>" : `<div class="header-mid">${switcher}<nav class="nav" aria-label="${ui("menu")}">${navLinks}</nav></div>`}
         <div class="controls">
           <button class="ctrl lang-btn" type="button" aria-label="Idioma / Language"><span class="${lang === "pt" ? "on" : ""}">PT</span><span class="${lang === "en" ? "on" : ""}">EN</span></button>
