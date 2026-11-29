@@ -720,7 +720,7 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .ptiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .ptile[hidden] { display: none; }
 .ptile a { position: relative; display: block; border-radius: var(--r); overflow: hidden; }
-.ptile .media { border-radius: 0; aspect-ratio: 4/3 !important; }
+.ptile .media { border-radius: 0; aspect-ratio: 16/10 !important; }
 .pt-shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(0, 0, 0, .7)); transition: opacity .4s; }
 .pt-info { position: absolute; left: clamp(16px, 2vw, 28px); right: 70px; bottom: clamp(16px, 2vw, 28px); display: flex; flex-direction: column; gap: 6px; color: #F0E7D3; }
 .pt-info b { font-size: clamp(26px, 3vw, 48px); line-height: .95; }
