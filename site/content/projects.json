@@ -430,8 +430,8 @@
         "en": "Banners · Campaigns · App · Social media"
       },
       "summary": {
-        "pt": "O trabalho contínuo no Cifra Club: destaques do site, as campanhas dos 30 anos (Metas 2026 e Cifra Club Gold), Criar Minha Versão, Black November, in-apps e carrosséis para o Instagram.",
-        "en": "Ongoing work on Cifra Club: site banners, the 30th-birthday campaigns (2026 Goals and Cifra Club Gold), Criar Minha Versão, Black November, in-apps and Instagram carousels."
+        "pt": "O trabalho contínuo no Cifra Club: destaques do site, as campanhas dos 30 anos (Metas 2026 e Cifra Club Gold), Criar Minha Versão, Black November e carrosséis para o Instagram.",
+        "en": "Ongoing work on Cifra Club: site banners, the 30th-birthday campaigns (2026 Goals and Cifra Club Gold), Criar Minha Versão, Black November and Instagram carousels."
       },
       "tone": "#FF7A00",
       "cover": "assets/img/projetos/cifra-club/cmv-kv-1.jpg",
@@ -713,8 +713,8 @@
             "en": "In the app"
           },
           "text": {
-            "pt": "O interstitial ocupa a tela inteira com a foto e o selo. O in-app repete a chamada com o botão para garantir o presente.",
-            "en": "The interstitial fills the screen with the photo and the seal. The in-app repeats the call with a button to claim the gift."
+            "pt": "O interstitial ocupa a tela inteira com a foto e o selo de 30 anos.",
+            "en": "The interstitial fills the screen with the photo and the 30-year seal."
           }
         },
         {
@@ -729,19 +729,15 @@
                 {
                   "img": "assets/img/projetos/cifra-club-30-anos/story-1.jpg",
                   "ratio": "828/1866"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-3.jpg",
-                  "ratio": "900/1200"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Interstitials no app e in-app",
-            "en": "App interstitials and in-app"
+            "pt": "Interstitial no app",
+            "en": "App interstitial"
           },
-          "width": 50
+          "width": 35
         },
         {
           "type": "text",
@@ -914,8 +910,8 @@
             "en": "In the app"
           },
           "text": {
-            "pt": "O interstitial ocupa a tela inteira com o professor e o selo. Os in-apps apresentam o que o Gold libera, como criar a própria versão de qualquer cifra.",
-            "en": "The interstitial fills the screen with a teacher and the seal. The in-apps present what Gold unlocks, such as making your own version of any chord sheet."
+            "pt": "O interstitial ocupa a tela inteira com o professor e o selo em ouro.",
+            "en": "The interstitial fills the screen with a teacher and the gold seal."
           }
         },
         {
@@ -930,23 +926,15 @@
                 {
                   "img": "assets/img/projetos/cifra-club-gold/interstitial-fofao-vertical.jpg",
                   "ratio": "828/1866"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/inapp-criar-minha-versao.webp",
-                  "ratio": "725/1162"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/inapp-ultimos-dias.webp",
-                  "ratio": "725/1162"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Interstitial e in-apps no app",
-            "en": "App interstitial and in-apps"
+            "pt": "Interstitial no app",
+            "en": "App interstitial"
           },
-          "width": 70
+          "width": 35
         },
         {
           "type": "text",
@@ -1115,50 +1103,6 @@
           "caption": {
             "pt": "House ads animados em dois quadros",
             "en": "House ads animated in two frames"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Cifra Club · app",
-            "en": "Cifra Club · app"
-          },
-          "title": {
-            "pt": "In-apps",
-            "en": "In-apps"
-          },
-          "text": {
-            "pt": "Telas que aparecem dentro do app para apresentar ferramentas do PRO, como o metrônomo. Foto, uma frase curta e um botão.",
-            "en": "Screens shown inside the app to introduce PRO tools such as the metronome. A photo, one short line and a button."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club/inapp-1.jpg",
-                  "ratio": "900/1342"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club/inapp-2.jpg",
-                  "ratio": "900/1458"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club/inapp-3.jpg",
-                  "ratio": "900/1338"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Três in-apps",
-            "en": "Three in-apps"
           }
         },
         {
@@ -1454,8 +1398,8 @@
                 "en": "Campaigns"
               },
               "value": {
-                "pt": "Identidade, key visuals, destaques, in-apps, interstitials no app e no site, modais, páginas de assinatura e house ads",
-                "en": "Identity, key visuals, banners, in-apps, app and web interstitials, modals, subscription pages and house ads"
+                "pt": "Identidade, key visuals, destaques, interstitials no app e no site, modais, páginas de assinatura e house ads",
+                "en": "Identity, key visuals, banners, app and web interstitials, modals, subscription pages and house ads"
               }
             },
             {

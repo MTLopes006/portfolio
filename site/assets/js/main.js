@@ -498,13 +498,11 @@
           const shots = imgs.length ? imgs : [{ img: b.img, ratio: b.ratio }];
           return `<figure class="b-pan${b.size === "sm" ? " pan-sm" : ""}" data-showcase><div class="pan-view"><div class="sc-track pan-track">${[0, 1].map((k) => shots.map((m) => `<img src="${esc(m.img)}" alt=""${k ? ' aria-hidden="true"' : ""} loading="lazy" style="aspect-ratio:${esc(m.ratio || b.ratio || "3/1")}">`).join("")).join("")}</div></div>${cap(b)}</figure>`;
         }
-      case "pairs": { // one site banner at a time, big: desktop across the top, mobile below, with its own controls
+      case "pairs": { // site banners as a gallery: each row is one banner, desktop and mobile at the same height
         const items = (b.items || []).filter((m) => m.desktop || m.mobile);
-        if (!items.length) return "";
-        const pic = (x, n, cls) => x ? `<div class="${cls}"><img src="${esc(x.img)}" alt="" data-n="${n}" loading="lazy" style="aspect-ratio:${esc(x.ratio || "16/9")}"></div>` : `<div class="${cls} sp-none"></div>`;
-        const slides = items.map((m, i) => `<div class="sp-slide${i ? "" : " on"}"${i ? ' aria-hidden="true"' : ""}>${pic(m.desktop, i * 2, "sp-d")}${pic(m.mobile, i * 2 + 1, "sp-m")}</div>`).join("");
-        const ui = items.length > 1 ? `<div class="sp-ui">${t(b.caption) ? `<p class="sp-cap">${esc(t(b.caption))}</p>` : ""}<span class="sp-count"><b>01</b> / ${pad(items.length)}</span><span class="sp-nav"><button type="button" class="sp-prev" aria-label="←">←</button><button type="button" class="sp-next" aria-label="→">→</button></span><span class="sp-bar"><i></i></span></div>` : "";
-        return `<figure class="b-pairs b-spot" data-spot><div class="sp-stage">${slides}${ui}</div>${ui ? "" : cap(b)}</figure>`;
+        const num = (r) => { const [w, h] = String(r || "16/9").split("/").map(Number); return (w / (h || 1)) || 1; };
+        const pic = (x, n) => `<div style="flex:${num(x.ratio).toFixed(4)} 1 0">${media(x.img, x.ratio)}</div>`;
+        return `<figure class="b-pairs b-pgal">${items.map((m, i) => `<div class="pg-row" data-reveal>${[m.desktop, m.mobile].filter(Boolean).map((x) => pic(x)).join("")}</div>`).join("")}${cap(b)}</figure>`;
       }
       case "gallery": // every piece side by side, same height, opens in the lightbox
         return `<figure class="b-gallery" style="--cols:${Number(b.cols) || imgs.length || 4}"><div class="gal-grid">${imgs.map((m, i) => `<div ${stagger(i, 0.04)}>${media(m.img, m.ratio || b.ratio)}</div>`).join("")}</div>${cap(b)}</figure>`;
@@ -663,7 +661,7 @@
   // Lightbox shared by series and project pages: arrows, keyboard, counter.
   // Each sideways carousel on a project page is its own group: the arrows walk through that carousel only.
   let lbKeys;
-  const CAROUSELS = ".b-pan, .b-pairs, .b-deck";
+  const CAROUSELS = ".b-pan, .b-deck";
   function initLightbox(rootEl, selector) {
     const figs = selector
       ? [...rootEl.querySelectorAll(selector)].filter((img) => img.getAttribute("src") && !img.closest(CAROUSELS)).map((img) => { const f = img.closest(".media"); f.dataset.src = img.getAttribute("src"); f.classList.add("zoomable"); return f; })
@@ -671,8 +669,7 @@
     const groups = [];
     if (figs.length) groups.push(figs.map((f) => [f, f.dataset.src]));
     if (selector) rootEl.querySelectorAll(`.proj-body :is(${CAROUSELS})`).forEach((c) => {
-      let imgs = [...c.querySelectorAll(".sc-track img, .deck-track img, .sp-slide img")].filter((im) => im.getAttribute("src"));
-      if (c.matches(".b-pairs")) imgs.sort((a, b) => a.dataset.n - b.dataset.n);
+      let imgs = [...c.querySelectorAll(".sc-track img, .deck-track img")].filter((im) => im.getAttribute("src"));
       const srcs = [...new Set(imgs.map((im) => im.getAttribute("src")))];
       if (!srcs.length) return;
       // the loops render every image twice; both copies open the same picture
@@ -928,41 +925,11 @@
     bands = [...document.querySelectorAll("[data-band]")];
     bands.forEach((b) => { b._track = b.querySelector(".fb-track"); b._x = 0; b._dir = -1; b.classList.toggle("fb-static", reduce); seen.observe(b); });
     sizeShowcases();
-    initDrag(); initDragScroll(); initScrubs(); initSpots();
+    initDrag(); initDragScroll(); initScrubs();
     if (!reduce && (showcases.length || bands.length) && !loopRaf) loopRaf = requestAnimationFrame(loop);
     tick();
   }
   let scaleEls = [], showcases = [], bands = [], progEls = [], seen, scrubs = [];
-  // site banner spotlights: one banner at a time, fading, auto-advancing while on screen (paused on hover)
-  function initSpots() {
-    document.querySelectorAll("[data-spot]").forEach((f) => {
-      if (f._spot) return; f._spot = true;
-      const slides = [...f.querySelectorAll(".sp-slide")];
-      if (slides.length < 2) return;
-      const count = f.querySelector(".sp-count b"), bar = f.querySelector(".sp-bar i");
-      let i = 0, t0 = 0, hold = false, vis = false, raf = 0;
-      const DUR = 5200;
-      const go = (k) => {
-        i = (k + slides.length) % slides.length;
-        slides.forEach((s, n) => { s.classList.toggle("on", n === i); s.setAttribute("aria-hidden", n === i ? "false" : "true"); });
-        count.textContent = pad(i + 1); t0 = performance.now();
-      };
-      f.querySelector(".sp-prev").onclick = () => go(i - 1);
-      f.querySelector(".sp-next").onclick = () => go(i + 1);
-      f.addEventListener("pointerenter", () => (hold = true));
-      f.addEventListener("pointerleave", () => { hold = false; t0 = performance.now() - (parseFloat(bar.style.transform.slice(7)) || 0) * DUR; });
-      const tick = (now) => {
-        raf = 0;
-        if (!vis || reduce) return;
-        if (hold) { t0 = now - (parseFloat(bar.style.transform.slice(7)) || 0) * DUR; }
-        const p = Math.min(1, (now - t0) / DUR);
-        bar.style.transform = `scaleX(${p.toFixed(3)})`;
-        if (p >= 1) go(i + 1);
-        raf = requestAnimationFrame(tick);
-      };
-      new IntersectionObserver((es) => { vis = es[0].isIntersecting; if (vis && !raf) { t0 = performance.now() - (parseFloat(bar.style.transform.slice(7)) || 0) * DUR; raf = requestAnimationFrame(tick); } }, { threshold: 0.4 }).observe(f);
-    });
-  }
   // a slider under each sideways carousel of a project page (not the home): it shows which part of
   // the strip is on screen, and dragging it (or the arrow keys) moves the strip
   function initScrubs() {
