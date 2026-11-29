@@ -2490,8 +2490,8 @@
         {
           "type": "lead",
           "text": {
-            "pt": "A comunicação interna usa a mesma família visual em tudo: laranja e roxo, fotos da equipe e do escritório e uma tipografia simples. Assim um convite, um slide e um cartão parecem da mesma casa.",
-            "en": "Internal comms use the same visual family everywhere: orange and purple, photos of the team and the office, and simple type. That way an invitation, a slide and a card feel like they come from the same house."
+            "pt": "A comunicação interna usa a mesma família visual em tudo: laranja e roxo, fotos do escritório e uma tipografia simples. Assim um convite, um slide e um cartão parecem da mesma casa. As fotos de pessoas aparecem desfocadas ou como espaço reservado.",
+            "en": "Internal comms use the same visual family throughout: orange and purple, office photos and simple type. That way an invite, a slide and a card feel like they come from the same house. Photos of people appear blurred or as placeholders."
           }
         },
         {
@@ -2530,17 +2530,17 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/com-studio-sol-letras/post-talk.jpg",
-                  "ratio": "1600/1600",
+                  "img": "assets/img/projetos/com-studio-sol-letras/talk-censurado.jpg",
+                  "ratio": "1500/1500",
                   "frame": true
                 },
                 {
-                  "img": "assets/img/projetos/com-studio-sol-letras/post-inscricoes.jpg",
-                  "ratio": "1600/1600",
+                  "img": "assets/img/projetos/com-studio-sol-letras/inscricoes.jpg",
+                  "ratio": "1500/1500",
                   "frame": true
                 },
                 {
-                  "img": "assets/img/projetos/com-studio-sol-letras/agradecimento.jpg",
+                  "img": "assets/img/projetos/com-studio-sol-letras/agradecimento-a5.jpg",
                   "ratio": "1270/1800",
                   "frame": true
                 }
@@ -2548,8 +2548,8 @@
             }
           ],
           "caption": {
-            "pt": "Convite da talk, abertura de inscrições e agradecimento aos palestrantes",
-            "en": "Talk invite, sign-up call and thank-you note to speakers"
+            "pt": "Convite da talk (com os rostos desfocados), abertura de inscrições e agradecimento aos palestrantes",
+            "en": "Talk invite (faces blurred), sign-up call and thank-you note to speakers"
           }
         },
         {
@@ -2644,39 +2644,24 @@
         },
         {
           "type": "scatter",
-          "feature": 4,
+          "feature": 0,
           "imgs": [
             {
-              "img": "assets/img/projetos/natal-2025/natal-1.jpg"
+              "img": "assets/img/projetos/natal-2025/natal-final.jpg"
             },
             {
-              "img": "assets/img/projetos/natal-2025/natal-2.jpg"
+              "img": "assets/img/projetos/natal-2025/natal-teste-1.jpg"
             },
             {
-              "img": "assets/img/projetos/natal-2025/natal-3.jpg"
+              "img": "assets/img/projetos/natal-2025/natal-teste-2.jpg"
             },
             {
-              "img": "assets/img/projetos/natal-2025/natal-4.jpg"
-            },
-            {
-              "img": "assets/img/projetos/natal-2025/natal-5.jpg"
-            },
-            {
-              "img": "assets/img/projetos/natal-2025/natal-6.jpg"
-            },
-            {
-              "img": "assets/img/projetos/natal-2025/natal-7.jpg"
-            },
-            {
-              "img": "assets/img/projetos/natal-2025/natal-8.jpg"
-            },
-            {
-              "img": "assets/img/projetos/natal-2025/natal-9.jpg"
+              "img": "assets/img/projetos/natal-2025/natal-teste-3.jpg"
             }
           ],
           "caption": {
-            "pt": "No centro, a versão final. Em volta, as explorações de layout, selos e ilustração.",
-            "en": "In the middle, the final version. Around it, layout, stamp and illustration explorations."
+            "pt": "No centro, a versão final. Em volta, os testes de layout e de selo",
+            "en": "In the centre, the final version. Around it, layout and stamp tests"
           }
         },
         {
@@ -2755,43 +2740,59 @@
             "en": "Templates"
           },
           "title": {
-            "pt": "Aniversário de casa",
-            "en": "Work anniversaries"
+            "pt": "Aniversários",
+            "en": "Birthdays"
           },
           "text": {
-            "pt": "Um e-mail para cada ano de empresa, com a foto da pessoa e o presente do ano, e um post para as datas redondas.",
-            "en": "An email for each year at the company, with the person's photo and that year's gift, plus a post for the round dates."
+            "pt": "Templates para o aniversário de cada pessoa: o e-mail com o presente, o post do dia e os posts dos aniversariantes do mês, que se ajustam de 4 a 12 pessoas. Aqui aparecem sem foto, só com o espaço reservado.",
+            "en": "Templates for each person's birthday: the gift email, the day's post and the birthdays-of-the-month posts, which adapt from 4 to 12 people. Shown here without photos, with placeholders only."
           }
         },
         {
-          "type": "gallery",
-          "cols": 5,
-          "imgs": [
+          "type": "rows",
+          "rows": [
             {
-              "img": "assets/img/projetos/studio-sol/aniversario-1-ano.jpg",
-              "ratio": "1080/1455"
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/studio-sol/aniversario-email.jpg",
+                  "ratio": "778/2000"
+                },
+                {
+                  "img": "assets/img/projetos/studio-sol/aniversario-dia.jpg",
+                  "ratio": "1500/1500"
+                },
+                {
+                  "img": "assets/img/projetos/studio-sol/aniversariantes-4.jpg",
+                  "ratio": "1500/1500"
+                }
+              ]
             },
             {
-              "img": "assets/img/projetos/studio-sol/aniversario-2-ano.jpg",
-              "ratio": "1080/1426"
-            },
-            {
-              "img": "assets/img/projetos/studio-sol/aniversario-3-ano.jpg",
-              "ratio": "1080/1426"
-            },
-            {
-              "img": "assets/img/projetos/studio-sol/aniversario-4-ano.jpg",
-              "ratio": "1080/1463"
-            },
-            {
-              "img": "assets/img/projetos/studio-sol/aniversario-post.jpg",
-              "ratio": "1500/1500"
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/studio-sol/aniversariantes-8.jpg",
+                  "ratio": "1500/1500"
+                },
+                {
+                  "img": "assets/img/projetos/studio-sol/aniversariantes-12.jpg",
+                  "ratio": "1500/1500"
+                }
+              ]
             }
           ],
           "caption": {
-            "pt": "E-mails de 1 a 4 anos e o post de 5 anos",
-            "en": "Emails for years 1 to 4 and the 5-year post"
-          }
+            "pt": "E-mail de aniversário, post do dia e aniversariantes do mês",
+            "en": "Birthday email, the day's post and birthdays of the month"
+          },
+          "width": 80
         },
         {
           "type": "chapter",
@@ -2818,12 +2819,16 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/studio-sol/vaga-feed.jpg",
+                  "img": "assets/img/projetos/studio-sol/vaga-feed-censurado.jpg",
                   "ratio": "1080/1080"
                 },
                 {
-                  "img": "assets/img/projetos/studio-sol/vaga-stories.jpg",
+                  "img": "assets/img/projetos/studio-sol/vaga-stories-censurado.jpg",
                   "ratio": "1080/1920"
+                },
+                {
+                  "img": "assets/img/projetos/studio-sol/vaga-thumb-censurado.jpg",
+                  "ratio": "1891/931"
                 }
               ]
             },
@@ -2834,27 +2839,15 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/studio-sol/vaga-thumb.jpg",
-                  "ratio": "1890/931"
-                }
-              ]
-            },
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/studio-sol/vaga-gupy.jpg",
+                  "img": "assets/img/projetos/studio-sol/vaga-gupy-censurado.jpg",
                   "ratio": "1980/600"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Feed, stories, capa e banner da Gupy",
-            "en": "Feed, stories, cover and Gupy banner"
+            "pt": "Feed, stories, capa e banner da Gupy, com a foto da equipe desfocada",
+            "en": "Feed, stories, cover and Gupy banner, with the team photo blurred"
           }
         },
         {
