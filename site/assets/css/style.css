@@ -1170,3 +1170,4 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .hl-track .r-item img { user-select: none; -webkit-user-drag: none; }
 .home-loop.sc-static { overflow-x: auto; }
 .home-loop.sc-static .r-item[aria-hidden] { display: none; }
+.b-pairs.pr-l3 .pr-item { height: clamp(120px, 16vw, 270px); }

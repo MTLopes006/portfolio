@@ -503,9 +503,10 @@
       case "pairs": { // desktop + mobile banners side by side, big, in two staggered rows that loop sideways
         const items = (b.items || []).filter((m) => m.desktop || m.mobile);
         const pi = (m) => `<div class="pr-item">${[m.desktop, m.mobile].filter(Boolean).map((x, j) => `<img src="${esc(x.img)}" alt="" data-n="${items.indexOf(m) * 2 + j}" loading="lazy" style="aspect-ratio:${esc(x.ratio || "16/9")}">`).join("")}</div>`;
-        const row = (set, k) => set.length ? `<div class="pr-row" data-showcase data-dir="-1"${k ? ' data-off="0.5"' : ""}><div class="sc-track pr-track">${[0, 1].map((c) => `<div class="pr-set"${c ? ' aria-hidden="true"' : ""}>${set.map(pi).join("")}</div>`).join("")}</div></div>` : "";
-        const two = items.length > 2;
-        return `<figure class="b-pairs">${row(two ? items.filter((_, i) => i % 2 === 0) : items, 0)}${two ? row(items.filter((_, i) => i % 2 === 1), 1) : ""}${cap(b)}</figure>`;
+        // "lines" sets how many rows (2 by default); each row starts a bit further in, so they never line up
+        const n = items.length > 2 ? Math.max(1, Math.min(Number(b.lines) || 2, Math.ceil(items.length / 2))) : 1;
+        const row = (set, k) => set.length ? `<div class="pr-row" data-showcase data-dir="-1"${k ? ` data-off="${(k / n).toFixed(3)}"` : ""}><div class="sc-track pr-track">${[0, 1].map((c) => `<div class="pr-set"${c ? ' aria-hidden="true"' : ""}>${set.map(pi).join("")}</div>`).join("")}</div></div>` : "";
+        return `<figure class="b-pairs${n > 2 ? " pr-l3" : ""}">${Array.from({ length: n }, (_, k) => row(items.filter((_, i) => i % n === k), k)).join("")}${cap(b)}</figure>`;
       }
       case "gallery": // every piece side by side, same height, opens in the lightbox
         return `<figure class="b-gallery" style="--cols:${Number(b.cols) || imgs.length || 4}"><div class="gal-grid">${imgs.map((m, i) => `<div ${stagger(i, 0.04)}>${media(m.img, m.ratio || b.ratio)}</div>`).join("")}</div>${cap(b)}</figure>`;
