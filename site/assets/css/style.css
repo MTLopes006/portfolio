@@ -1173,3 +1173,5 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .b-pairs.pr-l3 .pr-item { height: clamp(120px, 16vw, 270px); }
 .b-pairs .pr-item { height: clamp(160px, 24vw, 400px); }
 @media (max-width: 700px) { .b-pairs .pr-item { height: clamp(130px, 38vw, 220px); } }
+/* sideways trackpad swipes stay inside the carousels instead of going back a page */
+[data-showcase], .deck-track, .rail-track, .pan-view { overscroll-behavior-x: contain; }

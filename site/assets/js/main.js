@@ -426,6 +426,14 @@
       const up = () => { if (!down && !moved) return; down = false; sc._drag = false; sc.classList.remove("is-drag"); setTimeout(() => (moved = false), 0); };
       addEventListener("pointerup", up); addEventListener("pointercancel", up);
       tr.addEventListener("click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+      // sideways swipes on a trackpad or Magic Mouse move the loop; vertical scrolling still scrolls the page
+      sc.addEventListener("wheel", (e) => {
+        const dx = e.deltaX * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerWidth : 1);
+        if (sc.classList.contains("sc-static") || Math.abs(dx) <= Math.abs(e.deltaY) || !dx) return;
+        e.preventDefault();
+        sc._x = (sc._x || 0) - dx; sc._v = 0;
+        if (sc._w) { if (sc._x <= -sc._w) sc._x += sc._w; else if (sc._x > 0) sc._x -= sc._w; }
+      }, { passive: false });
     });
   }
 
