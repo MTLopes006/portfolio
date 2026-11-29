@@ -302,22 +302,13 @@
       <section class="hx" id="top">
         ${glowBg("hx-bg")}
         <div class="wrap hx-inner">
-          <div class="hx-top">
-            <p class="eyebrow">${esc(t(P.available))}</p>
-            <p class="eyebrow">${esc(t(P.role))}</p>
-          </div>
           <h1 class="hx-name">
             <span class="l1">${esc(P.firstName)}</span>
             <span class="hx-role"><em class="tw" data-words="${esc(ui("hx.roles"))}" aria-label="${esc(ui("hx.roles").split("|").join(", "))}"><span class="tw-text" aria-hidden="true">${esc(ui("hx.roles").split("|")[0])}</span><span class="tw-caret" aria-hidden="true"></span></em></span>
-            <span class="l2">${esc(P.lastName)}<sup>(BH)</sup></span>
+            <span class="l2">${esc(P.lastName)}</span>
           </h1>
-          <div class="hx-foot">
-            <div class="hf-lead">
-              <p>${esc(t(P.heroLead))}</p>
-            </div>
-          </div>
         </div>
-        <a class="hx-down" href="#trabalho" aria-label="${ui("hero.cta")}"><span aria-hidden="true">↓</span></a>
+        <a class="hx-down" href="#trabalho" aria-label="${ui("work.see")}"><span aria-hidden="true">↓</span></a>
       </section>
 
       <div class="sc-list" id="trabalho">
@@ -362,7 +353,6 @@
           </div>
         </div>
       </section>`;
-    initCarousels();
     initGlow();
     initTyper();
   }
@@ -413,7 +403,7 @@
       if (tr._dragReady) return; tr._dragReady = true;
       tr.querySelectorAll("img").forEach((im) => (im.draggable = false));
       let down = false, sx = 0, sy = 0, lx = 0, moved = false, lockY = false;
-      tr.addEventListener("pointerdown", (e) => { down = true; moved = false; lockY = false; sx = lx = e.clientX; sy = e.clientY; sc._v = 0; });
+      tr.addEventListener("pointerdown", (e) => { down = true; moved = false; lockY = false; sx = lx = e.clientX; sy = e.clientY; sc._v = 0; sc._page = null; });
       addEventListener("pointermove", (e) => {
         if (!down) return;
         if (!moved && !lockY) { if (Math.abs(e.clientY - sy) > Math.abs(e.clientX - sx) + 4) { lockY = true; down = false; return; } if (Math.abs(e.clientX - sx) > 5) { moved = true; sc._drag = true; sc.classList.add("is-drag"); } }
@@ -429,6 +419,7 @@
         const dx = e.deltaX * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerWidth : 1);
         if (sc.classList.contains("sc-static") || Math.abs(dx) <= Math.abs(e.deltaY) || !dx) return;
         e.preventDefault();
+        sc._page = null;
         sc._x = (sc._x || 0) - dx; sc._v = 0;
         if (sc._w) { if (sc._x <= -sc._w) sc._x += sc._w; else if (sc._x > 0) sc._x -= sc._w; }
       }, { passive: false });
@@ -800,16 +791,7 @@
     audio.ontimeupdate = () => els.forEach((el) => { const d = audio.duration || 30; el.querySelector(".pl-bar span").style.width = `${(100 * audio.currentTime) / d}%`; });
     paint();
   }
-  const rail = (items) => `<div class="rail" data-carousel><div class="rail-track">${items}</div><div class="rail-nav"><button type="button" class="r-prev" aria-label="${ui("pl.prev")}">←</button><button type="button" class="r-next" aria-label="${ui("pl.next")}">→</button></div></div>`;
-  function initCarousels() {
-    document.querySelectorAll("[data-carousel]").forEach((c) => {
-      const track = c.querySelector(".rail-track"), step = () => track.clientWidth * 0.8;
-      const sync = () => { c.querySelector(".r-prev").disabled = track.scrollLeft < 4; c.querySelector(".r-next").disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4; };
-      c.querySelector(".r-prev").onclick = () => track.scrollBy({ left: -step(), behavior: "smooth" });
-      c.querySelector(".r-next").onclick = () => track.scrollBy({ left: step(), behavior: "smooth" });
-      track.addEventListener("scroll", sync, { passive: true }); addEventListener("resize", sync); sync();
-    });
-  }
+  const rail = (items) => `<div class="rail"><div class="rail-track">${items}</div></div>`;
 
   function offClock(O) {
     if (!O) return "";
@@ -858,7 +840,6 @@
       </div>`;
     initGlow();
     initPlayers(AB.offclock && AB.offclock.playlist);
-    initCarousels();
   }
 
   /* ---------- CONTACT ---------- */
@@ -932,19 +913,111 @@
     bands = [...document.querySelectorAll("[data-band]")];
     bands.forEach((b) => { b._track = b.querySelector(".fb-track"); b._x = 0; b._dir = -1; b.classList.toggle("fb-static", reduce); seen.observe(b); });
     sizeShowcases();
-    initDrag(); initDragScroll(); initScrubs();
+    initDrag(); initDragScroll(); initCarouselPages(); initScrubs();
     if (!reduce && (showcases.length || bands.length) && !loopRaf) loopRaf = requestAnimationFrame(loop);
     tick();
   }
   let scaleEls = [], showcases = [], bands = [], progEls = [], seen, scrubs = [];
-  // a slider under each sideways carousel of a project page (not the home): it shows which part of
-  // the strip is on screen, and dragging it (or the arrow keys) moves the strip
+  let carouselSizes;
+
+  function carouselItems(track) {
+    return track.matches(".pr-track") ? [...track.querySelectorAll(".pr-item")] : [...track.children];
+  }
+
+  function pageDistance(track, position, viewport, direction, lap = 0) {
+    // Keep a partially visible piece on the incoming page when it fits on one screen.
+    let edge = position + (direction > 0 ? viewport : 0);
+    if (lap) edge = ((edge % lap) + lap) % lap;
+    const cut = carouselItems(track).find((item) => item.offsetLeft < edge - 1 && item.offsetLeft + item.offsetWidth > edge + 1);
+    if (cut) {
+      const visible = direction > 0 ? edge - cut.offsetLeft : cut.offsetLeft + cut.offsetWidth - edge;
+      if (cut.offsetWidth <= viewport && visible < viewport * 0.7) return direction * (viewport - visible);
+    }
+    return direction * viewport;
+  }
+
+  const nativeCarouselPane = (sc) => sc._track.scrollWidth > sc._track.clientWidth + 1
+    ? sc._track : sc.querySelector(".pan-view") || sc;
+
+  function initCarouselPages() {
+    carouselSizes?.disconnect();
+    const groups = new Map();
+    for (const sc of showcases) {
+      const group = sc.closest(".b-pairs") || sc;
+      if (!groups.has(group)) groups.set(group, []);
+      const view = sc.querySelector(".pan-view") || (sc.matches(".pr-row") ? sc : sc._track);
+      groups.get(group).push({ sc, view, track: sc._track });
+    }
+    for (const track of document.querySelectorAll(".deck-track, .rail-track")) {
+      groups.set(track.parentElement, [{ view: track, track }]);
+    }
+    if (!groups.size) return;
+
+    const refresh = [];
+    carouselSizes = new ResizeObserver(() => { sizeShowcases(); refresh.forEach((sync) => sync()); });
+    for (const rows of groups.values()) {
+      const frame = document.createElement("div");
+      frame.className = rows[0].sc?.matches(".pr-row") ? "carousel-frame carousel-rows" : "carousel-frame";
+      rows[0].view.before(frame);
+      frame.append(...rows.map(({ view }) => view));
+      const controls = document.createElement("div");
+      controls.className = "carousel-controls";
+      controls.innerHTML = [-1, 1].map((dir) => `<button type="button" class="carousel-arrow" data-dir="${dir}" aria-label="${ui(dir < 0 ? "carousel.prev" : "carousel.next")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${dir < 0 ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"}"/></svg></button>`).join("");
+      frame.append(controls);
+      const [prev, next] = controls.children;
+      const paneFor = ({ sc, track }) => sc ? nativeCarouselPane(sc) : track;
+      const viewFor = ({ sc, view }) => view === sc?._track ? frame : view;
+      const canPage = (row, dir) => {
+        if (row.sc && !reduce) return row.sc._w * row.sc._k > viewFor(row).clientWidth + 1;
+        const pane = paneFor(row);
+        return dir < 0 ? pane.scrollLeft > 2 : pane.scrollWidth - pane.clientWidth - pane.scrollLeft > 2;
+      };
+      const sync = () => {
+        prev.disabled = !rows.some((row) => canPage(row, -1));
+        next.disabled = !rows.some((row) => canPage(row, 1));
+        controls.hidden = prev.disabled && next.disabled;
+      };
+      const move = (dir) => {
+        for (const row of rows) {
+          if (!canPage(row, dir)) continue;
+          const { sc, track } = row;
+          if (sc && !reduce) {
+            const viewport = viewFor(row).getBoundingClientRect();
+            const start = sc._page?.target ?? sc._x;
+            const position = (viewport.left - track.getBoundingClientRect().left) / sc._k + sc._x - start;
+            const step = pageDistance(track, position, viewport.width / sc._k, dir, sc._w);
+            sc._page = { start: sc._x, target: start - step, time: performance.now() };
+            sc._v = 0;
+          } else {
+            const pane = paneFor(row);
+            const offset = pageDistance(track, pane.scrollLeft, pane.clientWidth, dir);
+            pane.scrollBy({ left: offset, behavior: reduce ? "instant" : "smooth" });
+          }
+        }
+      };
+      prev.onclick = () => move(-1);
+      next.onclick = () => move(1);
+      carouselSizes.observe(frame);
+      for (const row of rows) {
+        carouselSizes.observe(row.track);
+        if (!row.sc || reduce) {
+          paneFor(row).addEventListener("scroll", sync, { passive: true });
+          carouselItems(row.track).forEach((item) => carouselSizes.observe(item));
+        }
+      }
+      refresh.push(sync);
+      sync();
+    }
+  }
+
+  // The slider shows the visible part of the strip and supports dragging and arrow keys.
   function initScrubs() {
     scrubs = [];
-    document.querySelectorAll(`.proj-body :is(${CAROUSELS})`).forEach((fig) => {
+    const selector = page === "home" ? "main [data-showcase]" : `.proj-body :is(${CAROUSELS})`;
+    document.querySelectorAll(selector).forEach((fig) => {
       fig.querySelector(".scrub")?.remove();
       const loops = [...fig.querySelectorAll("[data-showcase]"), ...(fig.matches("[data-showcase]") ? [fig] : [])].filter((sc) => !sc.classList.contains("sc-static"));
-      const panes = loops.length ? [] : [...fig.querySelectorAll(".deck-track, .pan-view, .pr-row")];
+      const panes = loops.length ? [] : [...fig.querySelectorAll(".deck-track"), ...[...fig.querySelectorAll("[data-showcase]"), ...(fig.matches("[data-showcase]") ? [fig] : [])].map(nativeCarouselPane)];
       if (!loops.length && !panes.length) return;
       const el = document.createElement("div");
       el.className = "scrub"; el.tabIndex = 0;
@@ -960,7 +1033,7 @@
       };
       const set = (p) => {
         const { f } = get();
-        if (loops.length) { const d = -p * (loops[0]._w || 0) - loops[0]._x; loops.forEach((sc) => { sc._x += d; sc._v = 0; if (sc._x <= -sc._w) sc._x += sc._w; else if (sc._x > 0) sc._x -= sc._w; }); }
+        if (loops.length) { const d = -p * (loops[0]._w || 0) - loops[0]._x; loops.forEach((sc) => { sc._page = null; sc._x += d; sc._v = 0; if (sc._x <= -sc._w) sc._x += sc._w; else if (sc._x > 0) sc._x -= sc._w; }); }
         else panes.forEach((pn) => { pn.style.scrollSnapType = "none"; pn.scrollLeft = (Math.max(0, Math.min(1 - f, p)) / (1 - f || 1)) * (pn.scrollWidth - pn.clientWidth); });
         draw();
       };
@@ -1010,12 +1083,17 @@
     boost += (Math.min(1600, Math.abs(dy) / Math.max(dt, 0.001)) - boost) * 0.08;
     showcases.forEach((sc) => {
       if (!sc._on || !sc._w) return;
-      if (!sc._drag) {
+      if (sc._page) {
+        const { start, target, time } = sc._page;
+        const progress = clamp01((t - time) / 380);
+        sc._x = start + (target - start) * easeOut(progress);
+        if (progress === 1) { sc._page = null; sc._pageHold = t + 900; }
+      } else if (!sc._drag && t >= (sc._pageHold || 0)) {
         const speed = (38 + boost * 0.35) * (sc._slow ? 0.2 : 1);
         sc._v = (sc._v || 0) * 0.92;
         sc._x += sc._dir * speed * dt + (Math.abs(sc._v) > 0.1 ? sc._v : 0);
       }
-      if (sc._x <= -sc._w) sc._x += sc._w; else if (sc._x > 0) sc._x -= sc._w;
+      if (sc._x <= -sc._w || sc._x > 0) sc._x = -(((-sc._x % sc._w) + sc._w) % sc._w);
       sc._track.style.transform = `translate3d(${sc._x.toFixed(1)}px, 0, 0) scale(${sc._k.toFixed(3)})`;
     });
     // the band runs with the scroll direction and leans into fast scrolling

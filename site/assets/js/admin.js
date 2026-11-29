@@ -26,7 +26,7 @@
     process: "Como trabalho", gear: "Equipamento", firstName: "Primeiro nome", lastName: "Sobrenome",
     email: "E-mail", whatsapp: "Link do WhatsApp", whatsappLabel: "WhatsApp (texto)", instagram: "Instagram",
     linkedin: "LinkedIn", linkedinLabel: "LinkedIn (texto)", location: "Cidade", available: "Disponibilidade",
-    heroLead: "Frase da home", company: "Empresa", clients: "Clientes", colors: "Cores", hex: "Cor",
+    clients: "Clientes", colors: "Cores", hex: "Cor",
     credit: "Crédito", value: "Valor", sub: "Subtítulo", period: "Período", place: "Lugar", note: "Nota",
   };
   const BLOCKS = {

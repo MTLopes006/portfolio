@@ -2,8 +2,8 @@
   "lastName": "Lopes",
   "whatsappLabel": "+55 11 95042-4425",
   "available": {
-    "pt": "Aberto a projetos freelance",
-    "en": "Open to freelance work"
+    "pt": "Disponível para projetos freelance",
+    "en": "Available for freelance projects"
   },
   "name": "Matheus Lopes",
   "whatsapp": "https://wa.me/5511950424425",
@@ -14,17 +14,12 @@
     "en": "Belo Horizonte, Brazil"
   },
   "role": {
-    "pt": "Designer Gráfico",
+    "pt": "Designer gráfico",
     "en": "Graphic Designer"
   },
-  "linkedinLabel": "Linkedin",
-  "heroLead": {
-    "pt": "Você tem algo a dizer. Eu cuido para que seja visto. Desenho campanhas para o Cifra Club e o Letras, vistas por milhões de pessoas, e levo esse olhar para marcas, bandas e artistas.",
-    "en": "You have something to say. I make sure it gets seen. I design campaigns for Cifra Club and Letras, seen by millions of people, and bring that eye to brands, bands and artists."
-  },
+  "linkedinLabel": "LinkedIn",
   "firstName": "Matheus",
   "email": "matheusaugusto2002@gmail.com",
-  "company": "Cifra Club + Letras.mus",
   "badgeId": "ML — 024",
   "linkedin": "https://www.linkedin.com/in/matheuslopes16",
   "clients": "Studio Sol\nCifra Club\nLetras\nPalco MP3\nVálore\nAllma Marketing\nLiberation\nPantanal Aromas"

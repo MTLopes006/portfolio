@@ -30,7 +30,7 @@
           <div class="badge-name">${P.name}</div>
           <div class="badge-fields">
             <div class="badge-field"><small>${ui("badge.role")}</small><b>${t(P.role)}</b></div>
-            <div class="badge-field"><small>${ui("badge.company")}</small><b>${P.company}</b></div>
+            <div class="badge-field"><small>${ui("badge.location")}</small><b>${t(P.location)}</b></div>
           </div>
           <div class="badge-foot"><span>${ui("sideA")}</span><span class="badge-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>${ui("badge.flip")} ↻</span></div>
         </div>

@@ -1,7 +1,7 @@
 {
   "intro": {
-    "pt": "Show passa rápido. A foto fica. Cada série aqui é um show ou ensaio inteiro, e a próxima pode ser a da sua banda.",
-    "en": "A show goes by fast. The photo stays. Each series here is a whole show or shoot, and the next one could be your band's."
+    "pt": "Cobertura de shows e retratos de bandas.",
+    "en": "Live music photography and band portraits."
   },
   "series": [
     {
@@ -148,8 +148,8 @@
       "venue": "Mister Rock",
       "year": "2026",
       "desc": {
-        "pt": "Cobertura para a Liberation, produtora oficial do show, em agosto de 2026.",
-        "en": "Coverage for Liberation, the show's official promoter, in August 2026."
+        "pt": "Cobertura para a produtora Liberation, em agosto de 2026.",
+        "en": "Live coverage for promoter Liberation in August 2026."
       },
       "photos": [
         {
@@ -378,8 +378,8 @@
       "venue": "Mister Rock",
       "year": "2026",
       "desc": {
-        "pt": "Cobertura para a Liberation, produtora oficial do show, em agosto de 2026.",
-        "en": "Coverage for Liberation, the show's official promoter, in August 2026."
+        "pt": "Cobertura para a produtora Liberation, em agosto de 2026.",
+        "en": "Live coverage for promoter Liberation in August 2026."
       },
       "photos": [
         {
@@ -1065,8 +1065,8 @@
       "accent": "#FF6C2F",
       "cover": "assets/img/fotografia/disto/01.jpg",
       "desc": {
-        "pt": "Ensaio noturno no Parque Guanabara, em Belo Horizonte. Retratos individuais e de grupo para divulgação da banda.",
-        "en": "A night shoot at Parque Guanabara, Belo Horizonte. Individual and group portraits for the band's press material."
+        "pt": "Retratos individuais e de grupo para divulgação da banda, feitos à noite no Parque Guanabara, em Belo Horizonte.",
+        "en": "Individual and group portraits for the band’s press materials, shot at night at Parque Guanabara in Belo Horizonte."
       },
       "photos": [
         {
@@ -1214,8 +1214,8 @@
     }
   ],
   "process": {
-    "pt": "Seleção e tratamento no Lightroom, com entregas adaptadas a cada uso (redes sociais, imprensa e cliente) e prazos definidos com a banda ou a produção.",
-    "en": "Culling and editing in Lightroom, with deliveries tailored to each use (social media, press and client) and deadlines set with the band or production team."
+    "pt": "Os prazos são combinados com a banda ou a produção. As fotos são selecionadas e tratadas no Lightroom, com arquivos preparados para redes sociais, imprensa e divulgação.",
+    "en": "Delivery dates are agreed with the band or promoter. Photos are selected and edited in Lightroom and prepared for social media, press and publicity."
   },
   "gear": "Sony A7 III · Tamron 28-75mm f/2.8 · Godox TT685II"
 }
