@@ -280,7 +280,7 @@
     const card = (p) => `
       <article class="r-item pc">
         <a href="projeto.html?p=${esc(p.slug)}">
-          ${media(p.thumb || p.cover, "4/3", t(p.title))}
+          ${media(p.thumb || p.cover, "16/10", t(p.title))}
           <span class="pc-info"><b>${esc(t(p.title))}</b><span>${esc(t(p.client))}${p.year ? `, ${esc(p.year)}` : ""}</span></span>
         </a>
       </article>`;
@@ -540,7 +540,7 @@
   const tile = (p, i) => `
     <li class="ptile" data-cat="${esc(catOf(p))}" data-reveal ${stagger(i % 2, 0.08)}>
       <a href="projeto.html?p=${esc(p.slug)}">
-        ${media(p.thumb || p.cover, "4/3", t(p.title))}
+        ${media(p.thumb || p.cover, "16/10", t(p.title))}
         <span class="pt-shade" aria-hidden="true"></span>
         <span class="pt-info"><b>${esc(t(p.title))}</b><span>${esc(tags(p.tags).join(", "))}</span></span>
         <span class="pt-go" aria-hidden="true">↗</span>
@@ -632,7 +632,7 @@
             ${series.map((x, i) => `
               <li class="scard${i === 0 ? " big" : ""}" data-kind="${esc(t(x.kind))}" data-reveal ${stagger(i % 2, 0.08)} style="--tone:${esc(x.accent || "#111")}">
                 <a href="foto.html?s=${esc(x.slug)}">
-                  <div class="scard-img">${media(i === 0 ? coverOf(x) : (x.thumb || coverOf(x)), i === 0 ? "16/9" : "4/3", x.band)}<span class="pcard-go" aria-hidden="true">↗</span></div>
+                  <div class="scard-img">${media(i === 0 ? coverOf(x) : (x.thumb || coverOf(x)), i === 0 || !x.thumb ? ((x.photos.find((f) => f.src === coverOf(x)) || {}).ratio || "3/2") : "16/10", x.band)}<span class="pcard-go" aria-hidden="true">↗</span></div>
                   <div class="scard-info"><h3>${esc(x.band)}</h3><span class="scard-n">${pad(x.photos.length)} ${ui("photo.photos")}</span><p>${seriesMeta(x)}</p></div>
                 </a>
               </li>`).join("")}

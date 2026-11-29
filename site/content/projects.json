@@ -374,37 +374,37 @@
         {
           "img": "assets/img/projetos/lapso-menores-atos/cd.jpg",
           "focus": "32% 50%",
-          "ratio": "1/1"
+          "ratio": "2000/1124"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/capa.jpg",
           "focus": "50% 50%",
-          "ratio": "1/1"
+          "ratio": "1715/1715"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/contracapa.jpg",
           "focus": "0% 50%",
-          "ratio": "1/1"
+          "ratio": "1715/1715"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/encarte-1.jpg",
           "focus": "30% 50%",
-          "ratio": "1/1"
+          "ratio": "2000/1121"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/capa-encarte.jpg",
           "focus": "50% 50%",
-          "ratio": "1/1"
+          "ratio": "1696/1696"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/contra-capa-encarte.jpg",
           "focus": "75% 50%",
-          "ratio": "1/1"
+          "ratio": "1696/1696"
         },
         {
           "img": "assets/img/projetos/lapso-menores-atos/miolo-encarte-1.jpg",
           "focus": "100% 50%",
-          "ratio": "1/1"
+          "ratio": "1865/1631"
         }
       ]
     },
@@ -943,11 +943,11 @@
               "imgs": [
                 {
                   "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg",
-                  "ratio": "4/5"
+                  "ratio": "1080/1350"
                 },
                 {
                   "img": "assets/img/projetos/cifra-club-30-anos/post-4.jpg",
-                  "ratio": "4/5"
+                  "ratio": "1080/1350"
                 }
               ]
             }
@@ -3077,10 +3077,12 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/pantanal-aromas/expositor-detalhe-1.jpg"
+                  "img": "assets/img/projetos/pantanal-aromas/expositor-detalhe-1.jpg",
+                  "ratio": "960/1220"
                 },
                 {
-                  "img": "assets/img/projetos/pantanal-aromas/expositor-detalhe-2.jpg"
+                  "img": "assets/img/projetos/pantanal-aromas/expositor-detalhe-2.jpg",
+                  "ratio": "960/1220"
                 }
               ]
             }
@@ -3342,32 +3344,43 @@
           }
         },
         {
-          "type": "gallery",
-          "cols": 6,
+          "type": "deck",
           "ratio": "4/5",
           "imgs": [
             {
-              "img": "assets/img/projetos/agencias/polaris-post-1.jpg"
+              "img": "assets/img/projetos/agencias/polaris-carrossel-1.jpg"
             },
             {
-              "img": "assets/img/projetos/agencias/polaris-post-2.jpg"
+              "img": "assets/img/projetos/agencias/polaris-carrossel-2.jpg"
             },
             {
-              "img": "assets/img/projetos/agencias/polaris-post-3.jpg"
+              "img": "assets/img/projetos/agencias/polaris-carrossel-3.jpg"
             },
             {
-              "img": "assets/img/projetos/agencias/polaris-post-4.jpg"
+              "img": "assets/img/projetos/agencias/polaris-carrossel-4.jpg"
             },
             {
-              "img": "assets/img/projetos/agencias/polaris-post-5.jpg"
+              "img": "assets/img/projetos/agencias/polaris-carrossel-5.jpg"
             },
             {
-              "img": "assets/img/projetos/agencias/polaris-post-6.jpg"
+              "img": "assets/img/projetos/agencias/polaris-carrossel-6.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-carrossel-7.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-carrossel-8.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-carrossel-9.jpg"
+            },
+            {
+              "img": "assets/img/projetos/agencias/polaris-carrossel-10.jpg"
             }
           ],
           "caption": {
-            "pt": "Posts",
-            "en": "Posts"
+            "pt": "Carrossel Itália: da viagem dos sonhos à que poderia ter sido diferente",
+            "en": "Italy carousel: from the dream trip to the one that could have gone differently"
           }
         },
         {
@@ -3999,10 +4012,12 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/rebranding-vizzela/foto-1.jpg"
+                  "img": "assets/img/projetos/rebranding-vizzela/foto-1.jpg",
+                  "ratio": "667/807"
                 },
                 {
-                  "img": "assets/img/projetos/rebranding-vizzela/foto-2.jpg"
+                  "img": "assets/img/projetos/rebranding-vizzela/foto-2.jpg",
+                  "ratio": "1063/807"
                 }
               ]
             },
@@ -4013,10 +4028,12 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/rebranding-vizzela/foto-3.jpg"
+                  "img": "assets/img/projetos/rebranding-vizzela/foto-3.jpg",
+                  "ratio": "1063/807"
                 },
                 {
-                  "img": "assets/img/projetos/rebranding-vizzela/foto-4.jpg"
+                  "img": "assets/img/projetos/rebranding-vizzela/foto-4.jpg",
+                  "ratio": "668/807"
                 }
               ]
             }

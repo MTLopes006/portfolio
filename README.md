@@ -70,7 +70,7 @@ portfolio/
         └── img/
             ├── projetos/<projeto>/  Imagens dos projetos
             ├── fotografia/<série>/  Fotos das séries
-            └── thumbs/              Miniaturas 4:3 dos projetos e séries
+            └── thumbs/              Miniaturas 16:10 dos projetos e séries
 ```
 
 ---
@@ -142,7 +142,7 @@ página da marca.
 | `summary` | Frase de apresentação: aparece na capa e nos carrosséis |
 | `category` | Filtro em `projetos.html` (destaque, campanhas, produto, interna, clientes, academico, outros) |
 | `cover` + `coverRatio` | Imagem de capa do projeto (o topo da página usa o fundo animado, como a home) |
-| `thumb` | Miniatura 4:3 nos cards e carrosséis |
+| `thumb` | Miniatura 16:10 nos cards e carrosséis |
 | `showcase` | `true` coloca o projeto nos **Projetos em destaque** da home (até 4). As imagens desse carrossel ficam em `showcaseImgs`; com `"ratio": "largura/altura"` cada uma aparece inteira, no próprio formato |
 | `blocks` | O conteúdo da página, em sequência |
 
@@ -187,7 +187,7 @@ mosaico de fotos em tela cheia e navegação para a série anterior e a próxima
 | Capa | 2400 px | JPG 80–85% | ~400 KB |
 | Imagens de projeto | 1600–2000 px | JPG 80–85% ou WebP | ~300 KB |
 | Fotos de show | 2000 px no lado maior | JPG 80% | ~400 KB |
-| Miniatura | 1600 × 1200 (4:3) | JPG | ~250 KB |
+| Miniatura | 1600 × 1000 (16:10) | JPG | ~250 KB |
 
 - **Nome dos arquivos:** sem espaços nem acentos (`bad-luv-01.jpg`).
 - **Proporção:** escreva o tamanho real em pixels, como `largura/altura` (ex.: `2400/1350`), para a imagem aparecer inteira.
