@@ -330,7 +330,9 @@
       <section class="section">
         <div class="wrap">
           <div class="sec-head"><h2 class="sec-title" data-scale>${ui("home.selected")}</h2><a class="link-arrow" href="projetos.html">${ui("home.all")} ${arr}</a></div>
-          ${rail(projects.map(card).join(""))}
+          </div>
+          <div class="home-loop" data-showcase data-dir="-1"><div class="sc-track hl-track">${[0, 1].map((k) => projects.map((p) => card(p).replace('<article class="r-item pc">', `<article class="r-item pc"${k ? ' aria-hidden="true"' : ""}>`)).join("")).join("")}</div></div>
+          <div class="wrap">
         </div>
       </section>
 
@@ -498,11 +500,12 @@
           const shots = imgs.length ? imgs : [{ img: b.img, ratio: b.ratio }];
           return `<figure class="b-pan${b.size === "sm" ? " pan-sm" : ""}" data-showcase><div class="pan-view"><div class="sc-track pan-track">${[0, 1].map((k) => shots.map((m) => `<img src="${esc(m.img)}" alt=""${k ? ' aria-hidden="true"' : ""} loading="lazy" style="aspect-ratio:${esc(m.ratio || b.ratio || "3/1")}">`).join("")).join("")}</div></div>${cap(b)}</figure>`;
         }
-      case "pairs": { // site banners as a gallery: each row is one banner, desktop and mobile at the same height
+      case "pairs": { // desktop + mobile banners side by side, big, in two staggered rows that loop sideways
         const items = (b.items || []).filter((m) => m.desktop || m.mobile);
-        const num = (r) => { const [w, h] = String(r || "16/9").split("/").map(Number); return (w / (h || 1)) || 1; };
-        const pic = (x, n) => `<div style="flex:${num(x.ratio).toFixed(4)} 1 0">${media(x.img, x.ratio)}</div>`;
-        return `<figure class="b-pairs b-pgal">${items.map((m, i) => `<div class="pg-row" data-reveal>${[m.desktop, m.mobile].filter(Boolean).map((x) => pic(x)).join("")}</div>`).join("")}${cap(b)}</figure>`;
+        const pi = (m) => `<div class="pr-item">${[m.desktop, m.mobile].filter(Boolean).map((x, j) => `<img src="${esc(x.img)}" alt="" data-n="${items.indexOf(m) * 2 + j}" loading="lazy" style="aspect-ratio:${esc(x.ratio || "16/9")}">`).join("")}</div>`;
+        const row = (set, k) => set.length ? `<div class="pr-row" data-showcase data-dir="-1"${k ? ' data-off="0.5"' : ""}><div class="sc-track pr-track">${[0, 1].map((c) => `<div class="pr-set"${c ? ' aria-hidden="true"' : ""}>${set.map(pi).join("")}</div>`).join("")}</div></div>` : "";
+        const two = items.length > 2;
+        return `<figure class="b-pairs">${row(two ? items.filter((_, i) => i % 2 === 0) : items, 0)}${two ? row(items.filter((_, i) => i % 2 === 1), 1) : ""}${cap(b)}</figure>`;
       }
       case "gallery": // every piece side by side, same height, opens in the lightbox
         return `<figure class="b-gallery" style="--cols:${Number(b.cols) || imgs.length || 4}"><div class="gal-grid">${imgs.map((m, i) => `<div ${stagger(i, 0.04)}>${media(m.img, m.ratio || b.ratio)}</div>`).join("")}</div>${cap(b)}</figure>`;
@@ -661,7 +664,7 @@
   // Lightbox shared by series and project pages: arrows, keyboard, counter.
   // Each sideways carousel on a project page is its own group: the arrows walk through that carousel only.
   let lbKeys;
-  const CAROUSELS = ".b-pan, .b-deck";
+  const CAROUSELS = ".b-pan, .b-pairs, .b-deck";
   function initLightbox(rootEl, selector) {
     const figs = selector
       ? [...rootEl.querySelectorAll(selector)].filter((img) => img.getAttribute("src") && !img.closest(CAROUSELS)).map((img) => { const f = img.closest(".media"); f.dataset.src = img.getAttribute("src"); f.classList.add("zoomable"); return f; })
@@ -670,6 +673,7 @@
     if (figs.length) groups.push(figs.map((f) => [f, f.dataset.src]));
     if (selector) rootEl.querySelectorAll(`.proj-body :is(${CAROUSELS})`).forEach((c) => {
       let imgs = [...c.querySelectorAll(".sc-track img, .deck-track img")].filter((im) => im.getAttribute("src"));
+      if (c.matches(".b-pairs")) imgs.sort((a, b) => a.dataset.n - b.dataset.n);
       const srcs = [...new Set(imgs.map((im) => im.getAttribute("src")))];
       if (!srcs.length) return;
       // the loops render every image twice; both copies open the same picture

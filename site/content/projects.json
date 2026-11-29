@@ -456,8 +456,219 @@
             "en": "Site banners"
           },
           "text": {
-            "pt": "Banner de artista em destaque para levar o usuário a cifras específicas. A identidade editorial é fixa e o conteúdo muda de forma recorrente.",
-            "en": "A featured-artist banner that takes users to specific chord sheets. The editorial identity is fixed while the content rotates."
+            "pt": "Banner de artista na home para levar o usuário a uma cifra, um curso ou um post do blog. A identidade dos destaques mudou aos poucos, em três etapas, até chegar ao formato editorial de hoje.",
+            "en": "A home-page artist banner that takes users to a chord sheet, a course or a blog post. The banner identity changed gradually, in three stages, until it reached today's editorial format."
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Etapa 1",
+            "en": "Stage 1"
+          },
+          "text": {
+            "pt": "Cada destaque com tipografia e textura próprias, quase um cartaz por música. Bonito, mas sem nada que ligasse um banner ao outro.",
+            "en": "Each banner with its own type and texture, almost a poster per song. Good-looking, but with nothing tying one banner to the next."
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-birds-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-birds-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-only-exception-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-only-exception-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-quererte-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-quererte-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-joao-e-maria-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-joao-e-maria-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-fuentes-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-fuentes-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-knockin-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-knockin-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-meu-lugar-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-meu-lugar-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v1-decida-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v1-decida-mobile.jpg",
+                "ratio": "936/936"
+              }
+            }
+          ],
+          "caption": {
+            "pt": "Etapa 1: um estilo por destaque",
+            "en": "Stage 1: one style per banner"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Etapa 2",
+            "en": "Stage 2"
+          },
+          "text": {
+            "pt": "Fundos de cor chapada, recorte do artista e título grande. O botão \"Aprender a tocar\" entra em todos e os banners começam a parecer da mesma família.",
+            "en": "Flat colour backgrounds, the artist cut out and a large title. The \"Learn to play\" button appears on all of them and the banners start to look like one family."
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-eterno-amor-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-eterno-amor-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-varias-queixas-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-varias-queixas-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-calm-down-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-calm-down-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-taylor-swift-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-taylor-swift-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-frances-limon-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-frances-limon-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-heaven-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-heaven-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-heavy-metal-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-heavy-metal-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/destaques/cifra-v2-riptide-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/destaques/cifra-v2-riptide-mobile.jpg",
+                "ratio": "936/936"
+              }
+            }
+          ],
+          "caption": {
+            "pt": "Etapa 2: cor chapada e botão fixo",
+            "en": "Stage 2: flat colour and a fixed button"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Etapa 3",
+            "en": "Stage 3"
+          },
+          "text": {
+            "pt": "A identidade editorial atual: a foto domina, o texto fica à esquerda num bloco fixo, com rótulo, título e artista sempre no mesmo lugar.",
+            "en": "Today's editorial identity: the photo leads, and the copy sits on the left in a fixed block, with label, title and artist always in the same place."
           }
         },
         {
@@ -505,8 +716,8 @@
             }
           ],
           "caption": {
-            "pt": "Destaques do site, desktop e mobile",
-            "en": "Site banners, desktop and mobile"
+            "pt": "Etapa 3: a identidade editorial de hoje",
+            "en": "Stage 3: today's editorial identity"
           }
         },
         {

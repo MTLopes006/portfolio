@@ -1156,3 +1156,17 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 .pg-row { display: flex; gap: clamp(10px, 1.2vw, 18px); align-items: flex-start; }
 .pg-row .media { border-radius: calc(var(--r) * .6); }
 .b-pgal figcaption { margin-top: 4px; color: var(--muted); font-size: 14px; }
+
+/* site banners, two staggered rows, big on screen */
+.b-pairs .pr-item { height: clamp(150px, 21vw, 360px); }
+.b-pairs { gap: clamp(10px, 1.2vw, 18px); }
+@media (max-width: 700px) { .b-pairs .pr-item { height: clamp(120px, 34vw, 200px); } }
+
+/* home: every project in one loop that runs on its own and can be dragged */
+.home-loop { overflow: hidden; margin-top: clamp(8px, 1vw, 16px); cursor: grab; }
+.home-loop.is-drag { cursor: grabbing; }
+.hl-track { display: flex; width: max-content; gap: 0; padding: 0; will-change: transform; }
+.hl-track .r-item { flex: none; width: clamp(280px, 31vw, 500px); margin-right: var(--gap); }
+.hl-track .r-item img { user-select: none; -webkit-user-drag: none; }
+.home-loop.sc-static { overflow-x: auto; }
+.home-loop.sc-static .r-item[aria-hidden] { display: none; }
