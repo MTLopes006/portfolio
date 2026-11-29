@@ -884,12 +884,12 @@
         {
           "type": "text",
           "title": {
-            "pt": "Páginas de assinatura",
-            "en": "Subscription pages"
+            "pt": "Páginas de assinatura e app",
+            "en": "Subscription pages and app"
           },
           "text": {
-            "pt": "Na /assine e na landing page do Academy, o cenário de Natal dá lugar ao trio de professores, e os planos aparecem com o desconto dos 30 anos.",
-            "en": "On /assine and the Academy landing page, the Christmas set gives way to the trio of teachers, and the plans show the 30th-birthday discount."
+            "pt": "Na /assine e na landing page do Academy, o cenário de Natal dá lugar ao trio de professores, com o desconto dos 30 anos. No app, o interstitial ocupa a tela inteira com a foto e o selo.",
+            "en": "On /assine and the Academy landing page, the Christmas set gives way to the trio of teachers, with the 30th-birthday discount. In the app, the interstitial fills the screen with the photo and the seal."
           }
         },
         {
@@ -908,35 +908,7 @@
                 {
                   "img": "assets/img/projetos/cifra-club-30-anos/academy-desktop.jpg",
                   "ratio": "2052/1820"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Topo da /assine e landing page do Academy",
-            "en": "Top of /assine and Academy landing page"
-          }
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "No app",
-            "en": "In the app"
-          },
-          "text": {
-            "pt": "O interstitial ocupa a tela inteira com a foto e o selo de 30 anos.",
-            "en": "The interstitial fills the screen with the photo and the 30-year seal."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
+                },
                 {
                   "img": "assets/img/projetos/cifra-club-30-anos/story-1.jpg",
                   "ratio": "828/1866"
@@ -945,10 +917,9 @@
             }
           ],
           "caption": {
-            "pt": "Interstitial no app",
-            "en": "App interstitial"
-          },
-          "width": 35
+            "pt": "Topo da /assine, landing page do Academy e interstitial no app",
+            "en": "Top of /assine, Academy landing page and app interstitial"
+          }
         },
         {
           "type": "text",
@@ -962,21 +933,30 @@
           }
         },
         {
-          "type": "gallery",
-          "cols": 2,
-          "ratio": "4/5",
-          "imgs": [
+          "type": "rows",
+          "rows": [
             {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-4.jpg"
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg",
+                  "ratio": "4/5"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/post-4.jpg",
+                  "ratio": "4/5"
+                }
+              ]
             }
           ],
           "caption": {
             "pt": "Posts da oferta",
             "en": "Offer posts"
-          }
+          },
+          "width": 60
         },
         {
           "type": "deck",
@@ -1042,12 +1022,12 @@
         {
           "type": "text",
           "title": {
-            "pt": "Na home",
-            "en": "On the home page"
+            "pt": "No site e no app",
+            "en": "On the site and in the app"
           },
           "text": {
-            "pt": "Os destaques mudaram de chamada a cada fase, do lançamento aos últimos dias. O interstitial e o modal mostram o preço do plano e levam direto para a assinatura.",
-            "en": "The banners changed their message with each phase, from launch to the last days. The interstitial and the modal show the plan price and lead straight to checkout."
+            "pt": "Os destaques mudaram de chamada a cada fase, do lançamento aos últimos dias. Os interstitials, no site e no app, mostram o preço do plano e levam direto para a assinatura.",
+            "en": "The banners changed their message with each phase, from launch to the last days. The interstitials, on the site and in the app, show the plan price and lead straight to checkout."
           }
         },
         {
@@ -1105,35 +1085,7 @@
                 {
                   "img": "assets/img/projetos/cifra-club-gold/web-interstitial-video.jpg",
                   "ratio": "800/1760"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitial no site e interstitial com vídeo no mobile",
-            "en": "Web interstitial and mobile video interstitial"
-          }
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "No app",
-            "en": "In the app"
-          },
-          "text": {
-            "pt": "O interstitial ocupa a tela inteira com o professor e o selo em ouro.",
-            "en": "The interstitial fills the screen with a teacher and the gold seal."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
+                },
                 {
                   "img": "assets/img/projetos/cifra-club-gold/interstitial-fofao-vertical.jpg",
                   "ratio": "828/1866"
@@ -1142,10 +1094,9 @@
             }
           ],
           "caption": {
-            "pt": "Interstitial no app",
-            "en": "App interstitial"
-          },
-          "width": 35
+            "pt": "Interstitial no site, interstitial com vídeo no mobile e interstitial no app",
+            "en": "Web interstitial, mobile video interstitial and app interstitial"
+          }
         },
         {
           "type": "text",
@@ -1206,24 +1157,7 @@
                 {
                   "img": "assets/img/projetos/cifra-club/cmv-kv-1.jpg",
                   "ratio": "1920/1080"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Key visual com professores do Cifra Club",
-            "en": "Key visual with Cifra Club teachers"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
+                },
                 {
                   "img": "assets/img/projetos/cifra-club/cmv-vertical.jpg",
                   "ratio": "900/2028"
@@ -1231,26 +1165,29 @@
                 {
                   "img": "assets/img/projetos/cifra-club/cmv-interstitial-mobile.jpg",
                   "ratio": "800/1904"
-                },
+                }
+              ]
+            },
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
                 {
                   "img": "assets/img/projetos/cifra-club/cmv-planos.jpg",
                   "ratio": "1200/945"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club/cmv-banner.jpg",
+                  "ratio": "1600/615"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Interstitials no app e no site, com a escolha de plano",
-            "en": "Interstitials in the app and on the site, with the plan picker"
-          }
-        },
-        {
-          "type": "full",
-          "img": "assets/img/projetos/cifra-club/cmv-banner.jpg",
-          "ratio": "1600/615",
-          "caption": {
-            "pt": "Banner horizontal",
-            "en": "Horizontal banner"
+            "pt": "Key visual com professores do Cifra Club, interstitials no app e no site, escolha de plano e banner horizontal",
+            "en": "Key visual with Cifra Club teachers, app and web interstitials, plan picker and horizontal banner"
           }
         },
         {
