@@ -430,8 +430,8 @@
         "en": "Banners · Campaigns · App · Social media"
       },
       "summary": {
-        "pt": "O trabalho contínuo no Cifra Club: banners de destaque do site, campanhas como a Semana do Gospel e Criar Minha Versão, in-apps e carrosséis para o Instagram.",
-        "en": "Ongoing work on Cifra Club: site banners, campaigns such as Gospel Week and Criar Minha Versão, in-apps and Instagram carousels."
+        "pt": "O trabalho contínuo no Cifra Club: destaques do site, as campanhas dos 30 anos (Metas 2026 e Cifra Club Gold), Criar Minha Versão, Black November, in-apps e carrosséis para o Instagram.",
+        "en": "Ongoing work on Cifra Club: site banners, the 30th-birthday campaigns (2026 Goals and Cifra Club Gold), Criar Minha Versão, Black November, in-apps and Instagram carousels."
       },
       "tone": "#FF7A00",
       "cover": "assets/img/projetos/cifra-club/cmv-kv-1.jpg",
@@ -512,23 +512,27 @@
         {
           "type": "chapter",
           "kicker": {
-            "pt": "Cifra Club · 2026",
-            "en": "Cifra Club · 2026"
+            "pt": "30 anos · Natal e Ano Novo",
+            "en": "30 years · Christmas & New Year"
           },
           "title": {
-            "pt": "Semana do Gospel",
-            "en": "Gospel Week"
+            "pt": "Metas 2026",
+            "en": "2026 Goals"
+          },
+          "text": {
+            "pt": "A primeira campanha dos 30 anos, na virada para 2026: a assinatura vira presente para quem quer cumprir a meta de tocar mais no ano novo, com o PRO com até 67% de desconto. Músicos do Cifra Club num cenário de madeira, árvore de Natal e o selo de 30 anos em dourado.",
+            "en": "The first 30th-birthday campaign, at the turn of 2026: the subscription becomes a gift for anyone whose goal is to play more in the new year, with up to 67% off PRO. Cifra Club musicians on a wooden set with a Christmas tree and the gold 30-year seal."
           }
         },
         {
           "type": "text",
           "title": {
-            "pt": "Prancha de conceito",
-            "en": "Concept board"
+            "pt": "Key visual",
+            "en": "Key visual"
           },
           "text": {
-            "pt": "Três cenas de músicos tocando em igreja e em casa, sempre com luz quente de fim de tarde ou de abajur. Os assets foram explorados com IA generativa (ChatGPT e Magnific) e finalizados no Photoshop, com curadoria e acabamento meus.",
-            "en": "Three scenes of musicians playing in church and at home, always under warm late-afternoon or lamp light. Assets were explored with generative AI (ChatGPT and Magnific) and finished in Photoshop, with my own curation and retouching."
+            "pt": "Fotos de estúdio recortadas e montadas sobre o cenário. O selo de 30 anos em dourado assina todas as peças.",
+            "en": "Studio photos cut out and placed on the set. The gold 30-year seal signs every piece."
           }
         },
         {
@@ -541,44 +545,136 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/semana-do-gospel/kv-igreja.jpg",
-                  "ratio": "2400/1350"
+                  "img": "assets/img/projetos/cifra-club-30-anos/kv-1.jpg",
+                  "ratio": "2400/1351"
                 },
                 {
-                  "img": "assets/img/projetos/semana-do-gospel/kv-noite.jpg",
-                  "ratio": "2400/1350"
+                  "img": "assets/img/projetos/cifra-club-30-anos/kv-2.jpg",
+                  "ratio": "2400/1351"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Key visuals: igreja e noite",
-            "en": "Key visuals: church and night"
+            "pt": "",
+            "en": ""
           }
         },
         {
-          "type": "palette",
-          "colors": [
+          "type": "assets",
+          "imgs": [
             {
-              "hex": "#FCDA9A",
-              "name": "Soft Peach"
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-cenario.jpg",
+              "ratio": "2000/1143",
+              "label": {
+                "pt": "Cenário",
+                "en": "Set"
+              }
             },
             {
-              "hex": "#FBC77D",
-              "name": "Apricot Cream"
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-trio.webp",
+              "ratio": "1100/1125",
+              "label": {
+                "pt": "Trio",
+                "en": "Trio"
+              }
             },
             {
-              "hex": "#904C18",
-              "name": "Chocolate Brown"
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-violao.webp",
+              "ratio": "800/1169",
+              "label": {
+                "pt": "Violão",
+                "en": "Acoustic"
+              }
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-guitarra-1.webp",
+              "ratio": "900/996",
+              "label": {
+                "pt": "Guitarra",
+                "en": "Electric"
+              }
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-arvore.webp",
+              "ratio": "600/1208",
+              "label": {
+                "pt": "Árvore",
+                "en": "Tree"
+              }
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-ukulele.webp",
+              "ratio": "318/727",
+              "label": {
+                "pt": "Ukulele",
+                "en": "Ukulele"
+              }
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-amplificador.webp",
+              "ratio": "600/584",
+              "label": {
+                "pt": "Amplificador",
+                "en": "Amp"
+              }
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/asset-presentes.webp",
+              "ratio": "600/369",
+              "label": {
+                "pt": "Presentes",
+                "en": "Gifts"
+              }
             }
-          ]
+          ],
+          "caption": {
+            "pt": "Os recortes que montam todas as peças",
+            "en": "The cut-outs behind every piece"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Na home",
+            "en": "On the home page"
+          },
+          "text": {
+            "pt": "Os destaques chamam para o presente. Quem abre o site vê o interstitial com a oferta do Academy, e o modal leva direto para o resgate.",
+            "en": "The banners point to the gift. Visitors opening the site get the interstitial with the Academy offer, and the modal goes straight to claiming it."
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "desktop": {
+                "img": "assets/img/projetos/cifra-club-30-anos/destaque-1.jpg",
+                "ratio": "2000/494"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/cifra-club-30-anos/mobile-1.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/cifra-club-30-anos/destaque-2.jpg",
+                "ratio": "2000/494"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/cifra-club-30-anos/mobile-2.jpg",
+                "ratio": "936/936"
+              }
+            }
+          ],
+          "caption": {
+            "pt": "Destaques do site, desktop e mobile lado a lado",
+            "en": "Site banners, desktop and mobile side by side"
+          }
         },
         {
           "type": "rows",
-          "caption": {
-            "pt": "Destaque do site · desktop",
-            "en": "Site banner · desktop"
-          },
           "rows": [
             {
               "label": {
@@ -587,13 +683,20 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/semana-do-gospel/destaque-desktop.jpg",
-                  "ratio": "2400/593"
+                  "img": "assets/img/projetos/cifra-club-30-anos/web-interstitial-desktop.jpg",
+                  "ratio": "2052/1152"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/web-interstitial-mobile.jpg",
+                  "ratio": "800/1760"
                 }
               ]
             }
           ],
-          "span": "full"
+          "caption": {
+            "pt": "Interstitial no site, desktop e mobile",
+            "en": "Web interstitial, desktop and mobile"
+          }
         },
         {
           "type": "rows",
@@ -605,31 +708,440 @@
               },
               "imgs": [
                 {
-                  "img": "assets/img/projetos/semana-do-gospel/app-1.jpg",
-                  "ratio": "815/1600"
-                },
-                {
-                  "img": "assets/img/projetos/semana-do-gospel/app-2.jpg",
-                  "ratio": "814/1600"
-                },
-                {
-                  "img": "assets/img/projetos/semana-do-gospel/app-3.jpg",
-                  "ratio": "815/1600"
+                  "img": "assets/img/projetos/cifra-club-30-anos/web-modal-desktop.jpg",
+                  "ratio": "2052/1152"
                 }
               ]
             }
           ],
           "caption": {
-            "pt": "Interstitials no app · 3 variações",
-            "en": "App interstitials · 3 variations"
+            "pt": "Modal de resgate do presente",
+            "en": "Gift claim modal"
+          }
+        },
+        {
+          "type": "ads",
+          "items": [
+            {
+              "frames": [
+                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_1.jpg",
+                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_2.jpg"
+              ],
+              "w": 970,
+              "h": 250
+            },
+            {
+              "frames": [
+                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_1.jpg",
+                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_2.jpg"
+              ],
+              "w": 300,
+              "h": 250
+            }
+          ],
+          "caption": {
+            "pt": "House ads 970×250 e 300×250, alternando duas mensagens",
+            "en": "House ads 970×250 and 300×250, alternating two messages"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Páginas de assinatura",
+            "en": "Subscription pages"
           },
-          "sideTitle": {
-            "pt": "In-app e interstitials",
-            "en": "In-app & interstitials"
+          "text": {
+            "pt": "Na /assine e na landing page do Academy, o cenário de Natal dá lugar ao trio de professores, e os planos aparecem com o desconto dos 30 anos.",
+            "en": "On /assine and the Academy landing page, the Christmas set gives way to the trio of teachers, and the plans show the 30th-birthday discount."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/assine-desktop.jpg",
+                  "ratio": "2052/1709"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/assine-mobile.jpg",
+                  "ratio": "720/2260"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Topo da /assine, desktop e mobile",
+            "en": "Top of /assine, desktop and mobile"
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/assine-planos.jpg",
+                  "ratio": "2049/1214"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/academy-desktop.jpg",
+                  "ratio": "2052/1820"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Planos da /assine e landing page do Academy",
+            "en": "/assine plans and Academy landing page"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "No app",
+            "en": "In the app"
           },
-          "sideText": {
-            "pt": "No app, a campanha aparece como interstitial com chamada para o curso de violão gospel do Cifra Club Academy, em três variações de cena e de texto.",
-            "en": "In the app, the campaign appears as an interstitial pointing to Cifra Club Academy's gospel guitar course, in three variations of scene and copy."
+          "text": {
+            "pt": "O interstitial ocupa a tela inteira com a foto e o selo. O in-app repete a chamada com o botão para garantir o presente.",
+            "en": "The interstitial fills the screen with the photo and the seal. The in-app repeats the call with a button to claim the gift."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/story-1.jpg",
+                  "ratio": "828/1866"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/story-2.jpg",
+                  "ratio": "828/1866"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-3.jpg",
+                  "ratio": "900/1200"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Interstitials no app e in-app",
+            "en": "App interstitials and in-app"
+          },
+          "width": 60
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Social media",
+            "en": "Social media"
+          },
+          "text": {
+            "pt": "Posts de oferta e um carrossel com a mesma luz da campanha. No carrossel, a caixa vai sendo aberta a cada quadro e o desconto só aparece no último.",
+            "en": "Offer posts and a carousel in the campaign's light. In the carousel, the box opens a little more each frame and the discount only shows in the last."
+          }
+        },
+        {
+          "type": "gallery",
+          "cols": 3,
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/post-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/post-4.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Posts da oferta",
+            "en": "Offer posts"
+          }
+        },
+        {
+          "type": "deck",
+          "ratio": "4/5",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/presente-1.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/presente-2.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/presente-3.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/presente-4.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/presente-5.jpg"
+            }
+          ],
+          "caption": {
+            "pt": "Carrossel do presente: abre com um vídeo de dedilhado (espaço marcado com “vídeo”) e termina com a caixa aberta e o desconto",
+            "en": "Gift carousel: it opens with a fingerpicking video (space marked “vídeo”) and ends with the open box and the discount"
+          }
+        },
+        {
+          "type": "chapter",
+          "kicker": {
+            "pt": "30 anos · edição comemorativa",
+            "en": "30 years · anniversary edition"
+          },
+          "title": {
+            "pt": "Cifra Club Gold",
+            "en": "Cifra Club Gold"
+          },
+          "text": {
+            "pt": "A assinatura especial e exclusiva dos 30 anos: Cifra Club PRO e Academy num só plano, com preço fixo vitalício, sem reajuste. A identidade é a segunda dos 30 anos, mais sóbria que a do Natal: estúdio escuro, ripas de luz dourada atrás de cada professor e o selo em relevo de ouro.",
+            "en": "The special, exclusive 30th-birthday subscription: Cifra Club PRO and Academy in one plan, at a fixed lifetime price, never raised. It uses the second 30th-birthday identity, more restrained than the Christmas one: a dark studio, gold light slats behind each teacher and the seal in raised gold."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/kv-fofao.jpg",
+                  "ratio": "2400/1350"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/kv-vini.jpg",
+                  "ratio": "2400/1350"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Key visuals",
+            "en": "Key visuals"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Na home",
+            "en": "On the home page"
+          },
+          "text": {
+            "pt": "Os destaques mudaram de chamada a cada fase, do lançamento aos últimos dias. O interstitial e o modal mostram o preço do plano e levam direto para a assinatura.",
+            "en": "The banners changed their message with each phase, from launch to the last days. The interstitial and the modal show the plan price and lead straight to checkout."
+          }
+        },
+        {
+          "type": "pairs",
+          "items": [
+            {
+              "desktop": {
+                "img": "assets/img/projetos/cifra-club-gold/destaque-1-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/cifra-club-gold/destaque-1-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/cifra-club-gold/destaque-2-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/cifra-club-gold/destaque-2-mobile.jpg",
+                "ratio": "936/936"
+              }
+            },
+            {
+              "desktop": {
+                "img": "assets/img/projetos/cifra-club-gold/destaque-recomeco-desktop.jpg",
+                "ratio": "2072/512"
+              },
+              "mobile": {
+                "img": "assets/img/projetos/cifra-club-gold/destaque-recomeco-mobile.jpg",
+                "ratio": "936/936"
+              }
+            }
+          ],
+          "caption": {
+            "pt": "Destaques do site: lançamento, ferramentas e últimos dias",
+            "en": "Site banners: launch, tools and last days"
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-desktop.jpg",
+                  "ratio": "2052/1152"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-mobile.jpg",
+                  "ratio": "800/1434"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Interstitial no site, desktop e mobile",
+            "en": "Web interstitial, desktop and mobile"
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/web-modal-desktop.jpg",
+                  "ratio": "2052/1152"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-video.jpg",
+                  "ratio": "800/1760"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Modal no site e interstitial com vídeo no mobile",
+            "en": "Web modal and video interstitial on mobile"
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "No app",
+            "en": "In the app"
+          },
+          "text": {
+            "pt": "O interstitial ocupa a tela inteira com o professor e o selo. Os in-apps apresentam o que o Gold libera, como criar a própria versão de qualquer cifra.",
+            "en": "The interstitial fills the screen with a teacher and the seal. The in-apps present what Gold unlocks, such as making your own version of any chord sheet."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/interstitial-fofao-vertical.jpg",
+                  "ratio": "828/1866"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/inapp-1.webp",
+                  "ratio": "725/1162"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/inapp-criar-minha-versao.webp",
+                  "ratio": "725/1162"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/inapp-ultimos-dias.webp",
+                  "ratio": "725/1162"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Interstitial e in-apps no app",
+            "en": "App interstitial and in-apps"
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/interstitial-caico-horizontal.jpg",
+                  "ratio": "1560/600"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "Interstitial horizontal no app",
+            "en": "Horizontal app interstitial"
+          },
+          "width": 70
+        },
+        {
+          "type": "text",
+          "title": {
+            "pt": "Mídia",
+            "en": "Media"
+          },
+          "text": {
+            "pt": "House ad nos espaços de mídia do próprio site e o banner que abre o post da campanha no blog.",
+            "en": "A house ad in the site's own media slots and the banner that opens the campaign post on the blog."
+          }
+        },
+        {
+          "type": "rows",
+          "rows": [
+            {
+              "label": {
+                "pt": "",
+                "en": ""
+              },
+              "imgs": [
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/houseads/970x250.jpg",
+                  "ratio": "1940/500"
+                },
+                {
+                  "img": "assets/img/projetos/cifra-club-gold/banner-blog.jpg",
+                  "ratio": "2048/621"
+                }
+              ]
+            }
+          ],
+          "caption": {
+            "pt": "House ad 970×250 e banner do blog",
+            "en": "970×250 house ad and blog banner"
           }
         },
         {
@@ -1051,6 +1563,43 @@
           }
         },
         {
+          "type": "chapter",
+          "kicker": {
+            "pt": "30 anos · produto",
+            "en": "30 years · product"
+          },
+          "title": {
+            "pt": "Camisas dos 30 anos",
+            "en": "30th-birthday shirts"
+          },
+          "text": {
+            "pt": "Propostas de camisa para os 30 anos: oversized em algodão canelado, com a marca discreta na frente e o violão grande nas costas, e uma polo com gola branca e o escudo do violão.",
+            "en": "Shirt proposals for the 30th: an oversized ribbed-cotton tee with a small mark on the front and a large guitar on the back, and a polo with a white collar and the guitar crest."
+          }
+        },
+        {
+          "type": "gallery",
+          "cols": 5,
+          "ratio": "1/1",
+          "imgs": [
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/camisa-frente.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/camisa-costas.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/camisa-bolso.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/camisa-polo.jpg"
+            },
+            {
+              "img": "assets/img/projetos/cifra-club-30-anos/camisa-polo-laranja.jpg"
+            }
+          ]
+        },
+        {
           "type": "specs",
           "title": {
             "pt": "Entregas",
@@ -1073,8 +1622,8 @@
                 "en": "Campaigns"
               },
               "value": {
-                "pt": "Identidade, key visuals, in-app, interstitials e house ads",
-                "en": "Identity, key visuals, in-app, interstitials & house ads"
+                "pt": "Identidade, key visuals, destaques, in-apps, interstitials no app e no site, modais, páginas de assinatura e house ads",
+                "en": "Identity, key visuals, banners, in-apps, app and web interstitials, modals, subscription pages and house ads"
               }
             },
             {
@@ -1085,6 +1634,16 @@
               "value": {
                 "pt": "Carrosséis editoriais para o Instagram",
                 "en": "Editorial Instagram carousels"
+              }
+            },
+            {
+              "label": {
+                "pt": "Produto",
+                "en": "Product"
+              },
+              "value": {
+                "pt": "Camisas comemorativas dos 30 anos",
+                "en": "30th-birthday shirts"
               }
             }
           ]
@@ -2071,914 +2630,6 @@
           "img": "assets/img/projetos/destaques/letras-triple-lavada-mobile.jpg",
           "focus": "50% 50%",
           "ratio": "1116/546"
-        }
-      ]
-    },
-    {
-      "slug": "cifra-club-30-anos",
-      "title": {
-        "pt": "Cifra Club 30 anos · Metas 2026",
-        "en": "Cifra Club 30 years · 2026 Goals"
-      },
-      "client": {
-        "pt": "Cifra Club · Studio Sol",
-        "en": "Cifra Club · Studio Sol"
-      },
-      "role": {
-        "pt": "Direção de arte, peças da campanha e conceito de produto",
-        "en": "Art direction, campaign pieces & product concept"
-      },
-      "tags": {
-        "pt": "Campanha · Direção de arte · Produto",
-        "en": "Campaign · Art direction · Product"
-      },
-      "year": "2025–2026",
-      "category": "campanhas",
-      "tone": "#7A4A22",
-      "summary": {
-        "pt": "A primeira campanha dos 30 anos do Cifra Club, na virada para 2026: a assinatura vira presente para quem quer cumprir a meta de tocar mais no ano novo.",
-        "en": "The first campaign for Cifra Club's 30th birthday, at the turn of 2026: the subscription becomes a gift for anyone whose goal is to play more in the new year."
-      },
-      "cover": "assets/img/projetos/cifra-club-30-anos/kv-1.jpg",
-      "coverRatio": "2400/1351",
-      "thumb": "assets/img/thumbs/cifra-club-30-anos.jpg",
-      "blocks": [
-        {
-          "type": "lead",
-          "text": {
-            "pt": "Campanha de Natal e Ano Novo que marcou os 30 anos do Cifra Club, com o PRO com até 67% de desconto. Músicos fotografados em estúdio, um cenário de madeira com luz quente e a árvore de Natal ao fundo: a mesma cena do story ao banner do site.",
-            "en": "The Christmas and New Year campaign that marked Cifra Club's 30th birthday, with up to 67% off PRO. Musicians shot in the studio, a warm-lit wooden set and the Christmas tree behind them: one scene from story to site banner."
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Natal e Ano Novo · 2025",
-            "en": "Christmas & New Year · 2025"
-          },
-          "title": {
-            "pt": "Key visual",
-            "en": "Key visual"
-          },
-          "text": {
-            "pt": "Fotos de estúdio recortadas e montadas sobre o cenário. O selo de 30 anos em dourado assina todas as peças.",
-            "en": "Studio photos cut out and placed on the set. The gold 30-year seal signs every piece."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/kv-1.jpg",
-                  "ratio": "2400/1351"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/kv-2.jpg",
-                  "ratio": "2400/1351"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "",
-            "en": ""
-          }
-        },
-        {
-          "type": "assets",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-cenario.jpg",
-              "ratio": "2000/1143",
-              "label": {
-                "pt": "Cenário",
-                "en": "Set"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-trio.webp",
-              "ratio": "1100/1125",
-              "label": {
-                "pt": "Trio",
-                "en": "Trio"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-violao.webp",
-              "ratio": "800/1169",
-              "label": {
-                "pt": "Violão",
-                "en": "Acoustic"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-guitarra-1.webp",
-              "ratio": "900/996",
-              "label": {
-                "pt": "Guitarra",
-                "en": "Electric"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-arvore.webp",
-              "ratio": "600/1208",
-              "label": {
-                "pt": "Árvore",
-                "en": "Tree"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-ukulele.webp",
-              "ratio": "318/727",
-              "label": {
-                "pt": "Ukulele",
-                "en": "Ukulele"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-amplificador.webp",
-              "ratio": "600/584",
-              "label": {
-                "pt": "Amplificador",
-                "en": "Amp"
-              }
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/asset-presentes.webp",
-              "ratio": "600/369",
-              "label": {
-                "pt": "Presentes",
-                "en": "Gifts"
-              }
-            }
-          ],
-          "caption": {
-            "pt": "Os recortes que montam todas as peças",
-            "en": "The cut-outs behind every piece"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Site",
-            "en": "Site"
-          },
-          "title": {
-            "pt": "Na home",
-            "en": "On the home page"
-          },
-          "text": {
-            "pt": "Os destaques chamam para o presente. Quem abre o site vê o interstitial com a oferta do Academy, e o modal leva direto para o resgate.",
-            "en": "The banners point to the gift. Visitors opening the site get the interstitial with the Academy offer, and the modal goes straight to claiming it."
-          }
-        },
-        {
-          "type": "pairs",
-          "items": [
-            {
-              "desktop": {
-                "img": "assets/img/projetos/cifra-club-30-anos/destaque-1.jpg",
-                "ratio": "2000/494"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-30-anos/mobile-1.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/cifra-club-30-anos/destaque-2.jpg",
-                "ratio": "2000/494"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-30-anos/mobile-2.jpg",
-                "ratio": "936/936"
-              }
-            }
-          ],
-          "caption": {
-            "pt": "Destaques do site, desktop e mobile lado a lado",
-            "en": "Site banners, desktop and mobile side by side"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/web-interstitial-desktop.jpg",
-                  "ratio": "2052/1152"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/web-interstitial-mobile.jpg",
-                  "ratio": "800/1760"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitial no site, desktop e mobile",
-            "en": "Web interstitial, desktop and mobile"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/web-modal-desktop.jpg",
-                  "ratio": "2052/1152"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Modal de resgate do presente",
-            "en": "Gift claim modal"
-          }
-        },
-        {
-          "type": "ads",
-          "items": [
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/970x250_2.jpg"
-              ],
-              "w": 970,
-              "h": 250
-            },
-            {
-              "frames": [
-                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_1.jpg",
-                "assets/img/projetos/cifra-club-30-anos/houseads/300x250_2.jpg"
-              ],
-              "w": 300,
-              "h": 250
-            }
-          ],
-          "caption": {
-            "pt": "House ads 970×250 e 300×250, alternando duas mensagens",
-            "en": "House ads 970×250 and 300×250, alternating two messages"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Site",
-            "en": "Site"
-          },
-          "title": {
-            "pt": "Páginas de assinatura",
-            "en": "Subscription pages"
-          },
-          "text": {
-            "pt": "Na /assine e na landing page do Academy, o cenário de Natal dá lugar ao trio de professores, e os planos aparecem com o desconto dos 30 anos.",
-            "en": "On /assine and the Academy landing page, the Christmas set gives way to the trio of teachers, and the plans show the 30th-birthday discount."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/assine-desktop.jpg",
-                  "ratio": "2052/1709"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/assine-mobile.jpg",
-                  "ratio": "720/2260"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Topo da /assine, desktop e mobile",
-            "en": "Top of /assine, desktop and mobile"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/assine-planos.jpg",
-                  "ratio": "2049/1214"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/academy-desktop.jpg",
-                  "ratio": "2052/1820"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Planos da /assine e landing page do Academy",
-            "en": "/assine plans and Academy landing page"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "App",
-            "en": "App"
-          },
-          "title": {
-            "pt": "No app",
-            "en": "In the app"
-          },
-          "text": {
-            "pt": "O interstitial ocupa a tela inteira com a foto e o selo. O in-app repete a chamada com o botão para garantir o presente.",
-            "en": "The interstitial fills the screen with the photo and the seal. The in-app repeats the call with a button to claim the gift."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/story-1.jpg",
-                  "ratio": "828/1866"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/story-2.jpg",
-                  "ratio": "828/1866"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-30-anos/inapp-3.jpg",
-                  "ratio": "900/1200"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitials no app e in-app",
-            "en": "App interstitials and in-app"
-          },
-          "width": 60
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Instagram",
-            "en": "Instagram"
-          },
-          "title": {
-            "pt": "Social media",
-            "en": "Social media"
-          },
-          "text": {
-            "pt": "Posts de oferta e um carrossel com a mesma luz da campanha. No carrossel, a caixa vai sendo aberta a cada quadro e o desconto só aparece no último.",
-            "en": "Offer posts and a carousel in the campaign's light. In the carousel, the box opens a little more each frame and the discount only shows in the last."
-          }
-        },
-        {
-          "type": "gallery",
-          "cols": 3,
-          "ratio": "4/5",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-1.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-2.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/post-4.jpg"
-            }
-          ],
-          "caption": {
-            "pt": "Posts da oferta",
-            "en": "Offer posts"
-          }
-        },
-        {
-          "type": "deck",
-          "ratio": "4/5",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/presente-1.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/presente-2.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/presente-3.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/presente-4.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/presente-5.jpg"
-            }
-          ],
-          "caption": {
-            "pt": "Carrossel do presente: abre com um vídeo de dedilhado (espaço marcado com “vídeo”) e termina com a caixa aberta e o desconto",
-            "en": "Gift carousel: it opens with a fingerpicking video (space marked “vídeo”) and ends with the open box and the discount"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Conceito de produto",
-            "en": "Product concept"
-          },
-          "title": {
-            "pt": "Camisas comemorativas",
-            "en": "Anniversary shirts"
-          },
-          "text": {
-            "pt": "Propostas de camisa para os 30 anos: oversized em algodão canelado, com a marca discreta na frente e o violão grande nas costas, e uma polo com gola branca e o escudo do violão.",
-            "en": "Shirt proposals for the 30th: an oversized ribbed-cotton tee with a small mark on the front and a large guitar on the back, and a polo with a white collar and the guitar crest."
-          }
-        },
-        {
-          "type": "gallery",
-          "cols": 5,
-          "ratio": "1/1",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/camisa-frente.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/camisa-costas.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/camisa-bolso.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/camisa-polo.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-30-anos/camisa-polo-laranja.jpg"
-            }
-          ]
-        },
-        {
-          "type": "specs",
-          "title": {
-            "pt": "Entregas",
-            "en": "Deliverables"
-          },
-          "items": [
-            {
-              "label": {
-                "pt": "Campanha",
-                "en": "Campaign"
-              },
-              "value": {
-                "pt": "Key visual, interstitials no app e no site, destaques do site, in-apps, modal, páginas /assine e /academy e house ads",
-                "en": "Key visual, app and web interstitials, site banners, in-apps, modal, /assine and /academy pages and house ads"
-              }
-            },
-            {
-              "label": {
-                "pt": "Social media",
-                "en": "Social media"
-              },
-              "value": {
-                "pt": "Posts e carrossel de oferta",
-                "en": "Offer posts and carousel"
-              }
-            },
-            {
-              "label": {
-                "pt": "Produto",
-                "en": "Product"
-              },
-              "value": {
-                "pt": "Conceitos de camisa comemorativa",
-                "en": "Anniversary shirt concepts"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "cifra-club-gold",
-      "title": {
-        "pt": "Cifra Club Gold",
-        "en": "Cifra Club Gold"
-      },
-      "client": {
-        "pt": "Cifra Club · Studio Sol",
-        "en": "Cifra Club · Studio Sol"
-      },
-      "role": {
-        "pt": "Direção de arte e peças da campanha",
-        "en": "Art direction & campaign pieces"
-      },
-      "tags": {
-        "pt": "Campanha · Direção de arte · Produto",
-        "en": "Campaign · Art direction · Product"
-      },
-      "year": "2026",
-      "category": "campanhas",
-      "tone": "#8A6A2E",
-      "summary": {
-        "pt": "A assinatura especial dos 30 anos: Cifra Club PRO e Academy num só plano, com preço fixo para sempre, sem reajuste.",
-        "en": "The special 30th-birthday subscription: Cifra Club PRO and Academy in one plan, at a fixed price for life, never raised."
-      },
-      "cover": "assets/img/projetos/cifra-club-gold/kv-fofao.jpg",
-      "coverRatio": "2400/1350",
-      "thumb": "assets/img/thumbs/cifra-club-gold.jpg",
-      "blocks": [
-        {
-          "type": "lead",
-          "text": {
-            "pt": "O Cifra Club Gold foi uma edição comemorativa e exclusiva dos 30 anos. Quem assinava levava o PRO e o Academy juntos e pagava o mesmo valor enquanto mantivesse o plano. A campanha correu em fases, do lançamento aos últimos dias da oferta, no site, no app e nos anúncios.",
-            "en": "Cifra Club Gold was an exclusive edition for the 30th birthday. Subscribers got PRO and Academy together and kept the same price for as long as they stayed. The campaign ran in phases, from launch to the last days of the offer, across the site, the app and ads."
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Edição comemorativa · 2026",
-            "en": "Anniversary edition · 2026"
-          },
-          "title": {
-            "pt": "Key visual",
-            "en": "Key visual"
-          },
-          "text": {
-            "pt": "Estúdio escuro, ripas de luz dourada atrás de cada professor e o selo de 30 anos em relevo de ouro. É a segunda identidade dos 30 anos, mais sóbria que a do Natal, para falar de um plano que vale para sempre.",
-            "en": "A dark studio, gold light slats behind each teacher and the 30-year seal in raised gold. It is the second 30th-birthday identity, more restrained than the Christmas one, for a plan that is meant to last."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/kv-fofao.jpg",
-                  "ratio": "2400/1350"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/kv-caico.jpg",
-                  "ratio": "2400/1300"
-                }
-              ]
-            },
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/kv-vini.jpg",
-                  "ratio": "2400/1350"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Pranchas com os três professores da campanha",
-            "en": "Boards with the campaign's three teachers"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Site",
-            "en": "Site"
-          },
-          "title": {
-            "pt": "Destaques do site",
-            "en": "Site banners"
-          },
-          "text": {
-            "pt": "Os destaques mudaram de chamada a cada fase: primeiro o lançamento do Gold, depois a comunidade que toca junto há 30 anos e, no fim, o convite para quem largou o instrumento voltar a tocar.",
-            "en": "The banners changed their message with each phase: first the Gold launch, then the community that has played together for 30 years and, at the end, an invitation for anyone who quit to pick the instrument back up."
-          }
-        },
-        {
-          "type": "pairs",
-          "items": [
-            {
-              "desktop": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-1-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-1-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-2-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-2-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-recomeco-desktop.jpg",
-                "ratio": "2072/512"
-              },
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-recomeco-mobile.jpg",
-                "ratio": "936/936"
-              }
-            },
-            {
-              "desktop": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-3-desktop.jpg",
-                "ratio": "2072/512"
-              }
-            },
-            {
-              "mobile": {
-                "img": "assets/img/projetos/cifra-club-gold/destaque-comunidade-mobile.jpg",
-                "ratio": "936/936"
-              }
-            }
-          ],
-          "caption": {
-            "pt": "Destaques do site, desktop e mobile lado a lado",
-            "en": "Site banners, desktop and mobile side by side"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "App",
-            "en": "App"
-          },
-          "title": {
-            "pt": "In-apps",
-            "en": "In-apps"
-          },
-          "text": {
-            "pt": "Telas que abrem dentro do app para apresentar o Gold e o que ele libera, como criar a própria versão de qualquer cifra.",
-            "en": "Screens that open inside the app to present Gold and what it unlocks, such as making your own version of any chord sheet."
-          }
-        },
-        {
-          "type": "gallery",
-          "cols": 6,
-          "ratio": "725/1162",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-gold/inapp-1.webp"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/inapp-2.webp"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/inapp-comunidade.webp"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/inapp-criar-minha-versao.webp"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/inapp-recomeco.webp"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/inapp-ultimos-dias.webp"
-            }
-          ],
-          "caption": {
-            "pt": "In-apps do lançamento aos últimos dias",
-            "en": "In-apps from launch to the last days"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "App e site",
-            "en": "App & site"
-          },
-          "title": {
-            "pt": "Interstitials",
-            "en": "Interstitials"
-          },
-          "text": {
-            "pt": "No app, a versão vertical ocupa a tela inteira e a horizontal aparece entre os conteúdos. No site, o interstitial e o modal mostram o preço do plano e levam direto para a assinatura.",
-            "en": "In the app, the vertical version takes the whole screen and the horizontal one appears between content. On the site, the interstitial and the modal show the plan price and lead straight to checkout."
-          }
-        },
-        {
-          "type": "gallery",
-          "cols": 3,
-          "ratio": "828/1866",
-          "imgs": [
-            {
-              "img": "assets/img/projetos/cifra-club-gold/interstitial-fofao-vertical.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/interstitial-caico-vertical.jpg"
-            },
-            {
-              "img": "assets/img/projetos/cifra-club-gold/interstitial-vini-vertical.jpg"
-            }
-          ],
-          "caption": {
-            "pt": "Interstitials no app, verticais",
-            "en": "App interstitials, vertical"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/interstitial-fofao-horizontal.jpg",
-                  "ratio": "1560/600"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/interstitial-caico-horizontal.jpg",
-                  "ratio": "1560/600"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/interstitial-vini-horizontal.jpg",
-                  "ratio": "1560/600"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitials no app, horizontais",
-            "en": "App interstitials, horizontal"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-desktop.jpg",
-                  "ratio": "2052/1152"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-mobile.jpg",
-                  "ratio": "800/1434"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Interstitial no site, desktop e mobile",
-            "en": "Web interstitial, desktop and mobile"
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/web-modal-desktop.jpg",
-                  "ratio": "2052/1152"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/web-modal-mobile.jpg",
-                  "ratio": "800/1760"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/web-interstitial-video.jpg",
-                  "ratio": "800/1760"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "Modal no site, desktop e mobile, e interstitial com vídeo no mobile",
-            "en": "Web modal, desktop and mobile, and video interstitial on mobile"
-          }
-        },
-        {
-          "type": "chapter",
-          "kicker": {
-            "pt": "Mídia",
-            "en": "Media"
-          },
-          "title": {
-            "pt": "House ads e blog",
-            "en": "House ads & blog"
-          },
-          "text": {
-            "pt": "Anúncios nos espaços de mídia do próprio site e o banner que abre o post da campanha no blog.",
-            "en": "Ads in the site's own media slots and the banner that opens the campaign post on the blog."
-          }
-        },
-        {
-          "type": "rows",
-          "rows": [
-            {
-              "label": {
-                "pt": "",
-                "en": ""
-              },
-              "imgs": [
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/houseads/970x250.jpg",
-                  "ratio": "1940/500"
-                },
-                {
-                  "img": "assets/img/projetos/cifra-club-gold/houseads/300x250.jpg",
-                  "ratio": "600/500"
-                }
-              ]
-            }
-          ],
-          "caption": {
-            "pt": "House ads 970×250 e 300×250",
-            "en": "House ads 970×250 and 300×250"
-          }
-        },
-        {
-          "type": "full",
-          "img": "assets/img/projetos/cifra-club-gold/banner-blog.jpg",
-          "ratio": "2048/621",
-          "caption": {
-            "pt": "Banner do blog",
-            "en": "Blog banner"
-          }
-        },
-        {
-          "type": "specs",
-          "title": {
-            "pt": "Entregas",
-            "en": "Deliverables"
-          },
-          "items": [
-            {
-              "label": {
-                "pt": "Campanha",
-                "en": "Campaign"
-              },
-              "value": {
-                "pt": "Key visual, destaques do site, in-apps, interstitials no app e no site, modal, house ads e banner de blog",
-                "en": "Key visual, site banners, in-apps, app and web interstitials, modal, house ads and blog banner"
-              }
-            },
-            {
-              "label": {
-                "pt": "Oferta",
-                "en": "Offer"
-              },
-              "value": {
-                "pt": "Cifra Club PRO e Academy numa assinatura de preço fixo vitalício",
-                "en": "Cifra Club PRO and Academy in one subscription at a lifetime fixed price"
-              }
-            }
-          ]
         }
       ]
     },

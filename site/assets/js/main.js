@@ -545,7 +545,7 @@
   function renderProject() {
     const el = document.querySelector("main");
     // old project addresses now live inside the brand pages
-    const MOVED = { "cifra-club-e-letras": "cifra-club", "carrosseis-editoriais": "letras", "lojas-de-apps": "letras", "dia-da-lideranca": "studio-sol", "com-studio-sol-letras": "studio-sol", "natal-2025": "studio-sol" };
+    const MOVED = { "cifra-club-e-letras": "cifra-club", "carrosseis-editoriais": "letras", "lojas-de-apps": "letras", "dia-da-lideranca": "studio-sol", "com-studio-sol-letras": "studio-sol", "natal-2025": "studio-sol", "cifra-club-30-anos": "cifra-club", "cifra-club-gold": "cifra-club" };
     let slug = new URLSearchParams(location.search).get("p");
     if (MOVED[slug]) { slug = MOVED[slug]; history.replaceState(null, "", `projeto.html?p=${slug}`); }
     const i = projects.findIndex((p) => p.slug === slug);
