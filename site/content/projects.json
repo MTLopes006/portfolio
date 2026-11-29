@@ -1843,8 +1843,7 @@
           "caption": {
             "pt": "Destaques do site, desktop e mobile",
             "en": "Site banners, desktop and mobile"
-          },
-          "lines": 3
+          }
         },
         {
           "type": "chapter",
