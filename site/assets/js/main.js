@@ -179,8 +179,6 @@
       <a class="door door-${m}${last === m ? " last" : ""}" href="${href}" data-m="${m}">
         <div class="door-img">${img ? `<img src="${esc(img)}" alt="" loading="eager">` : ""}</div>
         <div class="door-copy">
-          ${last === m ? `<span class="pill-last">${ui("sel.last")}</span>` : ""}
-          <span class="eyebrow">${count}</span>
           <h2>${title}</h2>
           <p>${desc}</p>
           <span class="door-go">${ui("sel.enter")} <span class="arr" aria-hidden="true">↗</span></span>
@@ -613,55 +611,49 @@
   }
 
   /* ---------- PHOTOGRAPHY ---------- */
+  // the natural proportion of a series photo ("3/2" → 1.5)
+  const ratioOf = (s, src) => { const f = s.photos.find((x) => x.src === src) || {}; const [w, h] = String(f.ratio || "3/2").split("/").map(Number); return (w / (h || 1)) || 1.5; };
+  // up to n photos spread across the series, starting from the cover
+  const pickPhotos = (s, n) => {
+    const all = s.photos.filter((f) => f.src), c = coverOf(s);
+    const rest = all.filter((f) => f.src !== c);
+    const step = Math.max(1, rest.length / Math.max(1, n - 1));
+    return [c, ...Array.from({ length: Math.min(n - 1, rest.length) }, (_, i) => rest[Math.floor(i * step)].src)];
+  };
+
   function renderPhoto() {
     const el = document.querySelector("main");
-    const kinds = [...new Set(series.map((x) => t(x.kind)).filter(Boolean))];
     const heroes = series.map(coverOf).filter(Boolean).slice(0, 6);
+    // each series gets the same kind of section as a design project on the home: name, facts, and a big loop of its photos
+    const reel = (x) => `
+      <section class="sc ph-sc" data-showcase>
+        <div class="sc-sticky">
+          <div class="wrap sc-head">
+            <h2 class="sc-title"><a href="foto.html?s=${esc(x.slug)}">${esc(x.band)}</a></h2>
+            <p class="sc-sum">${seriesMeta(x)}</p>
+            <a class="link-arrow" href="foto.html?s=${esc(x.slug)}">${ui("photo.open")} ${arr}</a>
+          </div>
+          <div class="sc-track">${[0, 1].map((k) => pickPhotos(x, 8).map((src) => `<figure class="sc-item r" style="--arn:${ratioOf(x, src).toFixed(4)}"${k ? ' aria-hidden="true"' : ""}><a href="foto.html?s=${esc(x.slug)}" tabindex="-1"><img src="${esc(src)}" alt="" loading="lazy" decoding="async"></a></figure>`).join("")).join("")}</div>
+        </div>
+      </section>`;
     el.innerHTML = `
       <section class="ph-hero" id="top">
         <div class="ph-slides" aria-hidden="true">${heroes.map((src, k) => `<img src="${esc(src)}" alt="" class="${k ? "" : "on"}" loading="${k ? "lazy" : "eager"}">`).join("")}</div>
         <div class="wrap ph-hero-copy">
-          <p class="eyebrow">${esc(t(P.available))}</p>
           <h1 class="page-title">${ui("photo.title")}</h1>
           <p class="page-lead">${esc(t(PH.intro))}</p>
-          <div class="ph-actions"><a class="btn" href="#series">${ui("photo.seeSeries")} <span class="arr" aria-hidden="true">↓</span></a><a class="btn btn-ghost" href="contato.html?m=photo">${ui("photo.hire")}</a></div>
+          <div class="ph-actions"><a class="btn" href="contato.html?m=photo">${ui("photo.hire")} ${arr}</a></div>
         </div>
       </section>
-      <section class="section stats wrap" data-reveal>
-        <div><b>${pad(series.length)}</b><span>${ui("stat.series")}</span></div>
-        <div><b>${photoCount}</b><span>${ui("stat.photos")}</span></div>
-        <div><b>${pad(new Set(series.map((x) => x.venue).filter(Boolean)).size)}</b><span>${ui("stat.venues")}</span></div>
-      </section>
-      <section class="section" id="series">
-        <div class="wrap">
-          <div class="sec-head" data-reveal><h2 class="sec-title">${ui("nav.series")}</h2></div>
-          ${kinds.length > 1 ? `<div class="filters" role="toolbar"><button type="button" class="on" data-f="*">${ui("photo.all")}</button>${kinds.map((k) => `<button type="button" data-f="${esc(k)}">${esc(k)}</button>`).join("")}</div>` : ""}
-          <ol class="sgrid">
-            ${series.map((x, i) => `
-              <li class="scard${i === 0 ? " big" : ""}" data-kind="${esc(t(x.kind))}" data-reveal ${stagger(i % 2, 0.08)} style="--tone:${esc(x.accent || "#111")}">
-                <a href="foto.html?s=${esc(x.slug)}">
-                  <div class="scard-img">${media(i === 0 ? coverOf(x) : (x.thumb || coverOf(x)), i === 0 || !x.thumb ? ((x.photos.find((f) => f.src === coverOf(x)) || {}).ratio || "3/2") : "16/10", x.band)}<span class="pcard-go" aria-hidden="true">↗</span></div>
-                  <div class="scard-info"><h3>${esc(x.band)}</h3><span class="scard-n">${pad(x.photos.length)} ${ui("photo.photos")}</span><p>${seriesMeta(x)}</p></div>
-                </a>
-              </li>`).join("")}
-          </ol>
-        </div>
-      </section>
-      ${t(PH.process) || PH.gear ? `<section class="section"><div class="wrap"><dl class="photo-specs" data-reveal>${t(PH.process) ? `<div><dt>${ui("photo.process")}</dt><dd>${esc(t(PH.process))}</dd></div>` : ""}${PH.gear ? `<div><dt>${ui("photo.gear")}</dt><dd>${esc(PH.gear)}</dd></div>` : ""}</dl></div></section>` : ""}
+      <div class="sc-list ph-list" id="series">${series.map(reel).join("")}</div>
       <section class="section">
         <div class="wrap">
           <a class="cross" href="design.html" data-reveal>
-            <div class="cross-imgs">${projects.slice(0, 3).map((x) => media(x.thumb || x.cover, "3/4", t(x.title))).join("")}</div>
+            <div class="cross-imgs">${projects.slice(0, 3).map((x) => media(x.thumb || x.cover, "16/10", t(x.title))).join("")}</div>
             <div class="cross-copy"><p class="eyebrow">${ui("mode.design")}</p><p class="cross-t">${ui("cross.design")}</p><span class="link-arrow">${ui("cross.go.design")} ${arr}</span></div>
           </a>
         </div>
       </section>`;
-    // filters by kind (shows / shoots)
-    const bs = [...el.querySelectorAll(".filters button")];
-    bs.forEach((b) => (b.onclick = () => {
-      bs.forEach((x) => x.classList.toggle("on", x === b));
-      el.querySelectorAll(".scard").forEach((c) => (c.hidden = b.dataset.f !== "*" && c.dataset.kind !== b.dataset.f));
-    }));
     // slow crossfade between series covers
     const imgs = [...el.querySelectorAll(".ph-slides img")];
     if (imgs.length > 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -721,30 +713,32 @@
     if (!s) { el.innerHTML = `<div class="wrap page-head"><p>${ui("notfound")}</p></div>`; return; }
     document.title = `${s.band} — ${ui("photo.title")} — ${P.name}`;
     const prev = series[(idx - 1 + series.length) % series.length], next = series[(idx + 1) % series.length];
-    const photos = s.photos.filter((f) => f.src);
+    const cover = coverOf(s);
+    const photos = s.photos.filter((f) => f.src && f.src !== cover);
     const r = (q) => { const [w, h] = String(q || "3/2").split("/").map(Number); return (w / (h || 1)) || 1.5; };
+    const navCard = (x, dir) => `<a href="foto.html?s=${esc(x.slug)}"><span class="sp-nav-img">${media(coverOf(x), (x.photos.find((f) => f.src === coverOf(x)) || {}).ratio || "3/2", x.band)}</span><span class="eyebrow">${dir}</span><span class="t">${esc(x.band)}</span></a>`;
     el.innerHTML = `
       <article class="series-page" id="top" style="--tone:${esc(s.accent || "#111")}">
-        <section class="glow-head">${glowBg("hx-bg")}<header class="wrap sp-head">
-          <div class="proj-top">${crumbs([[ui("mode.photo"), "fotografia.html"], [ui("nav.series"), "fotografia.html#series"], [s.band, "#"]])}<span class="eyebrow">${pad(idx + 1)} / ${pad(series.length)}</span></div>
-          <p class="eyebrow"><span class="tone-dot" aria-hidden="true"></span>${esc(t(s.kind))}</p>
-          <h1 class="proj-title">${esc(s.band)}</h1>
-          <div class="proj-intro">
-            ${t(s.desc) ? `<p class="proj-summary">${esc(t(s.desc))}</p>` : "<span></span>"}
-            <dl class="proj-meta">
+        <header class="sp-hero" style="--r:${ratioOf(s, cover).toFixed(4)}">
+          <figure data-src="${esc(cover)}">${media(cover, (s.photos.find((f) => f.src === cover) || {}).ratio || "3/2", s.band, { eager: true })}</figure>
+          <span class="sp-shade" aria-hidden="true"></span>
+          <div class="wrap sp-top">${crumbs([[ui("mode.photo"), "fotografia.html"], [ui("nav.series"), "fotografia.html#series"], [s.band, "#"]])}</div>
+          <div class="wrap sp-title"><h1 class="proj-title">${esc(s.band)}</h1></div>
+        </header>
+        <section class="wrap case-info">
+          <p class="eyebrow ci-label">${ui("project.overview")}</p>
+          <div class="ci-body">
+            ${t(s.desc) ? `<p class="ci-lead">${esc(t(s.desc))}</p>` : ""}
+            <dl class="ci-facts">
+              ${t(s.kind) ? `<div><dt>${ui("photo.kind")}</dt><dd>${esc(t(s.kind))}</dd></div>` : ""}
               ${s.venue ? `<div><dt>${ui("photo.venue")}</dt><dd>${esc(s.venue)}</dd></div>` : ""}
               ${s.date || s.year ? `<div><dt>${ui(s.date ? "photo.date" : "project.year")}</dt><dd>${esc(s.date || s.year)}</dd></div>` : ""}
-              <div><dt>${ui("photo.photos")}</dt><dd>${pad(photos.length)}</dd></div>
             </dl>
           </div>
-        </header></section>
-        <div class="wrap"><div class="mosaic">${photos.map((ph, k) => `<figure data-src="${esc(ph.src)}" style="--r:${r(ph.ratio).toFixed(4)}" data-reveal>${media(ph.src, ph.ratio, `${s.band} ${pad(k + 1)}`)}${ph.caption ? `<figcaption>${esc(ph.caption)}</figcaption>` : ""}</figure>`).join("")}<i class="mosaic-end" aria-hidden="true"></i></div></div>
-        <nav class="wrap sp-nav">
-          <a href="foto.html?s=${esc(prev.slug)}"><span class="eyebrow">← ${ui("photo.prev")}</span><span class="t">${esc(prev.band)}</span></a>
-          <a href="foto.html?s=${esc(next.slug)}"><span class="eyebrow">${ui("photo.next")} →</span><span class="t">${esc(next.band)}</span></a>
-        </nav>
+        </section>
+        <div class="sp-gallery"><div class="mosaic">${photos.map((ph, k) => `<figure data-src="${esc(ph.src)}" style="--r:${r(ph.ratio).toFixed(4)}" data-reveal>${media(ph.src, ph.ratio, `${s.band} ${pad(k + 1)}`)}${ph.caption ? `<figcaption>${esc(ph.caption)}</figcaption>` : ""}</figure>`).join("")}<i class="mosaic-end" aria-hidden="true"></i></div></div>
+        <nav class="wrap sp-nav">${navCard(prev, `← ${ui("photo.prev")}`)}${navCard(next, `${ui("photo.next")} →`)}</nav>
       </article>`;
-    initGlow();
     initLightbox(el);
   }
 

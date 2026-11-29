@@ -1928,8 +1928,8 @@
             }
           ],
           "caption": {
-            "pt": "Passe o mouse (ou toque) para ver a versão colorida. 12 de mais de 40 capas, em inglês e espanhol",
-            "en": "Hover (or tap) to see the colour version. 12 of more than 40 covers, in English and Spanish"
+            "pt": "12 de mais de 40 capas, em inglês e espanhol",
+            "en": "12 of more than 40 covers, in English and Spanish"
           }
         },
         {
@@ -2030,8 +2030,8 @@
             }
           ],
           "caption": {
-            "pt": "Thumbs dos vídeos: um trecho da letra em caixa alta, o artista recortado e o idioma na moldura. Arraste para os lados",
-            "en": "Video thumbnails: a line from the lyrics in caps, the artist cut out and the language on the frame. Drag sideways"
+            "pt": "Thumbs dos vídeos: um trecho da letra em caixa alta, o artista recortado e o idioma na moldura",
+            "en": "Video thumbnails: a line from the lyrics in caps, the artist cut out and the language on the frame"
           },
           "size": "sm"
         },

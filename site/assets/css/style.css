@@ -1175,3 +1175,33 @@ body.mode-photo { --bg: #0E0C0F; --fg: #F0E7D3; --card: #1A171B; --line: rgba(24
 @media (max-width: 700px) { .b-pairs .pr-item { height: clamp(130px, 38vw, 220px); } }
 /* sideways trackpad swipes stay inside the carousels instead of going back a page */
 [data-showcase], .deck-track, .rail-track, .pan-view { overscroll-behavior-x: contain; }
+
+/* ===== Photography, same language as the design side, with the photos taking the room ===== */
+.ph-hero-copy .page-title { font-size: clamp(64px, 12vw, 200px); }
+.ph-list { padding-top: var(--sec); }
+.ph-sc .sc-item.r, .ph-sc .sc-item.r[style*="--arn:0"] { --hh: clamp(300px, 64vh, 720px); }
+@media (max-width: 860px) { .ph-sc .sc-item.r, .ph-sc .sc-item.r[style*="--arn:0"] { --hh: clamp(220px, 46vh, 420px); } }
+.ph-sc .sc-item a { display: block; height: 100%; }
+.ph-sc .sc-item img { user-select: none; -webkit-user-drag: none; }
+
+/* series page: the cover whole, as big as the screen allows, with the name over it */
+.sp-hero { position: relative; background: #0B0A0C; color: #F0E7D3; }
+.sp-hero figure { margin: 0 auto; width: min(100%, calc(100svh * var(--r))); }
+.sp-hero .media { border-radius: 0; }
+.sp-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, .45) 0%, transparent 22%, transparent 60%, rgba(0, 0, 0, .7) 100%); pointer-events: none; }
+.sp-top { position: absolute; top: 88px; left: 0; right: 0; }
+.sp-top .crumbs a { color: rgba(240, 231, 211, .75); }
+.sp-title { position: absolute; left: 0; right: 0; bottom: clamp(24px, 4vw, 56px); }
+.sp-title .proj-title { margin: 0; color: #F0E7D3; font-size: clamp(52px, 9vw, 168px); }
+.sp-hero figure { cursor: zoom-in; }
+.sp-gallery { padding: clamp(40px, 5vw, 80px) var(--gutter) 0; max-width: 2200px; margin: 0 auto; }
+.sp-gallery .mosaic { gap: clamp(8px, .8vw, 14px); }
+.sp-gallery .mosaic figure { flex: var(--r) 1 calc(var(--r) * clamp(220px, 30vw, 540px)); }
+.sp-gallery .mosaic figure .media { border-radius: calc(var(--r-ui, 10px) * .6); }
+.sp-nav a { gap: 12px; }
+.sp-nav-img { display: block; margin-bottom: 6px; }
+.sp-nav-img .media { border-radius: calc(var(--r) * .6); }
+@media (max-width: 860px) {
+  .sp-top { top: 72px; }
+  .sp-hero figure { width: 100%; }
+}
