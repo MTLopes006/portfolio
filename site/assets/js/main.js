@@ -830,10 +830,12 @@
           <div class="about-photo" data-reveal>${media(P.photo, "4/5", P.name, { eager: true })}</div>
           <div class="about-bio">${bio.map((p, i) => `<p${i ? "" : ' class="first"'} data-reveal>${esc(p)}</p>`).join("")}</div>
         </div>
-        ${clients.length ? `<section class="section about-clients" id="clientes">
-          <div class="sec-head" data-reveal><div><h2 class="sec-title">${ui("about.clients")}</h2><p class="sec-lead">${ui("about.clients.d")}</p></div></div>
-          <ul class="logo-grid" data-reveal>${clients.map((c) => `<li>${clientMark(c)}</li>`).join("")}</ul>
-        </section>` : ""}
+      </div>
+      ${clients.length ? `<section class="section about-clients" id="clientes">
+        <div class="wrap"><div class="sec-head" data-reveal><div><h2 class="sec-title">${ui("about.clients")}</h2><p class="sec-lead">${ui("about.clients.d")}</p></div></div></div>
+        <div class="marquee" aria-label="${ui("about.clients")}"><div class="marquee-track">${[...clients, ...clients].map((c, k) => clientMark(c, k >= clients.length)).join("")}</div></div>
+      </section>` : ""}
+      <div class="wrap">
         <section class="section services" id="servicos">
           <div class="svc-plain">
             <h2 class="sec-title" data-reveal>${ui("home.services")}</h2>

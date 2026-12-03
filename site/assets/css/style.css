@@ -1206,9 +1206,3 @@ body[data-page="home"] [data-showcase] > .scrub { margin-inline: var(--gutter); 
 .btn-sm { display: inline-flex; align-items: center; line-height: 1; }
 @media (max-width: 860px) { .home-btn, .ctrl, .btn-sm, .lang-btn { height: 40px; } .home-btn, .theme-btn { width: 40px; } .lang-btn span { height: 30px; min-width: 30px; } }
 
-/* about: client logos in a grid (same single-colour mask as the home marquee) */
-.logo-grid { list-style: none; margin: clamp(24px, 3vw, 40px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.logo-grid li { display: flex; align-items: center; justify-content: center; min-height: clamp(84px, 9vw, 132px); padding: 16px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.logo-grid .mq-logo { margin: 0; height: calc(clamp(26px, 2.4vw, 36px) * var(--s, 1)); max-width: 100%; }
-.logo-grid li:hover .mq-logo { background: var(--fg); }
-.logo-grid .mq-name { font-family: var(--f-display); font-stretch: 75%; font-weight: 700; font-size: clamp(18px, 1.6vw, 24px); color: var(--muted); }
