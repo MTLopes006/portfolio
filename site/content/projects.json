@@ -441,8 +441,8 @@
         {
           "type": "lead",
           "text": {
-            "pt": "Em 2026, o acervo do Cifra Club ultrapassou 1 milhão de músicas cifradas. O trabalho de direção de arte na Studio Sol incluiu três versões dos banners da página inicial e peças de campanha para site, app e Instagram.",
-            "en": "In 2026, Cifra Club’s catalogue surpassed 1 million songs with chord charts. The art direction work at Studio Sol included three versions of the homepage banners and campaign assets for the website, app and Instagram."
+            "pt": "O Cifra Club tem mais de 1 milhão de músicas cifradas. Entre 2023 e 2026, fiz na Studio Sol a direção de arte dos banners da página inicial, em três versões, e das campanhas de assinatura do Cifra Club PRO e do Academy, com peças para site, app e Instagram.",
+            "en": "Cifra Club hosts over 1 million songs with chord charts. From 2023 to 2026, at Studio Sol, I art-directed the homepage banners, across three versions, and the subscription campaigns for Cifra Club PRO and Academy, with assets for the website, app and Instagram."
           }
         },
         {
@@ -716,8 +716,8 @@
             }
           ],
           "caption": {
-            "pt": "Etapa 3 · Destaques em formato editorial",
-            "en": "Stage 3 · Editorial homepage banners"
+            "pt": "Etapa 3: destaques em formato editorial",
+            "en": "Stage 3: editorial homepage banners"
           }
         },
         {
@@ -1607,8 +1607,8 @@
         {
           "type": "lead",
           "text": {
-            "pt": "Em setembro de 2026, o acervo do Letras reunia mais de 3,8 milhões de letras e mais de 1,5 milhão de entradas sobre o significado de músicas. Na Studio Sol, o trabalho para a marca incluiu banners e peças para redes sociais que divulgavam esse conteúdo, além de materiais para o app e os cursos de idiomas.",
-            "en": "In September 2026, the Letras catalogue held over 3.8 million lyrics and over 1.5 million song meaning entries. The work at Studio Sol included banners and social media assets for that content, along with materials for the app and language courses."
+            "pt": "O Letras reúne mais de 3,8 milhões de letras e mais de 1,5 milhão de textos sobre o significado de músicas. Na Studio Sol, fiz banners e peças para redes sociais que divulgavam esse conteúdo, além de materiais para o app e para os cursos de idiomas.",
+            "en": "Letras holds over 3.8 million lyrics and over 1.5 million song meaning entries. At Studio Sol, I made banners and social media assets promoting that content, along with materials for the app and the language courses."
           }
         },
         {
@@ -2484,8 +2484,8 @@
         "en": "Internal comms · Print · Templates · Product"
       },
       "summary": {
-        "pt": "Comunicação interna da Studio Sol e do Letras, com convites, cartões e modelos de apresentação. O projeto inclui as imagens do Songsift para as lojas de aplicativos.",
-        "en": "Internal communications for Studio Sol and Letras, including invitations, cards and presentation templates. The project also includes Songsift’s app store artwork."
+        "pt": "Convites, cartões, templates e modelos de apresentação para a comunicação interna da Studio Sol e do Letras, além das telas do app Songsift nas lojas de aplicativos.",
+        "en": "Invitations, cards, templates and presentation decks for Studio Sol and Letras internal communications, plus the Songsift app store screens."
       },
       "tone": "#FF8A00",
       "cover": "assets/img/projetos/com-studio-sol-letras/banner.jpg",
@@ -2903,8 +2903,8 @@
         {
           "type": "lead",
           "text": {
-            "pt": "Trabalho freelance realizado via Válore. Cada fragrância recebeu uma imagem de produto, usada em materiais digitais da marca. O projeto inclui peças para revendas.",
-            "en": "Freelance work through Válore. Each fragrance has its own product image for the brand’s digital materials. The project also includes materials for retailers."
+            "pt": "A Pantanal Aromas vende perfumaria de ambientes e produtos de limpeza em mais de 400 pontos de venda. Pela Válore, fiz as imagens de produto de cada fragrância, o conteúdo do Instagram, um expositor para revendas e a apresentação comercial para lojistas.",
+            "en": "Pantanal Aromas sells home fragrances and cleaning products in over 400 stores. Through Válore, I made the product images for each fragrance, the Instagram content, a display for retailers and the sales deck for store owners."
           }
         },
         {
@@ -3793,8 +3793,8 @@
             "en": "The new Vizzela"
           },
           "text": {
-            "pt": "A proposta adota um logotipo em minúsculas com ponto final para melhorar a legibilidade.",
-            "en": "The proposal uses a lowercase logotype with a final period to improve legibility."
+            "pt": "O logotipo passa para minúsculas, o que facilita a leitura em tamanhos pequenos, e ganha um ponto final que vira a assinatura reduzida vz.",
+            "en": "The logotype moves to lowercase, which reads better at small sizes, and gains a final period that becomes the short signature vz."
           }
         },
         {
@@ -4427,7 +4427,7 @@
         }
       ],
       "summary": {
-        "pt": "Papel de algodão, caligrafia japonesa e uma sobrecapa translúcida para um cardápio inspirado em Eu Sou um Gato, de Natsume Sōseki.",
+        "pt": "Papel de algodão, caligrafia japonesa e uma luva translúcida para um cardápio inspirado em Eu Sou um Gato, de Natsume Sōseki.",
         "en": "Cotton paper, Japanese calligraphy and a translucent sleeve for a menu inspired by Natsume Sōseki’s I Am a Cat."
       },
       "slug": "cafe-soseki",
@@ -4572,7 +4572,7 @@
       "thumb": "assets/img/thumbs/fanzine-nothing-but-thieves.jpg",
       "cover": "assets/img/projetos/fanzine-nothing-but-thieves/spread-gods.jpg",
       "title": {
-        "pt": "Fanzine — Nothing but Thieves",
+        "pt": "Fanzine — Nothing But Thieves",
         "en": "Fanzine — Nothing But Thieves"
       },
       "tags": {

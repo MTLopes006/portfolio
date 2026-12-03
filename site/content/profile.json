@@ -10,8 +10,8 @@
   "photo": "assets/img/matheus.jpg",
   "instagram": "",
   "location": {
-    "pt": "Belo Horizonte, MG",
-    "en": "Belo Horizonte, Brazil"
+    "pt": "Belo Horizonte e São Paulo",
+    "en": "Belo Horizonte & São Paulo, Brazil"
   },
   "role": {
     "pt": "Designer gráfico",
@@ -22,5 +22,51 @@
   "email": "matheusaugusto2002@gmail.com",
   "badgeId": "ML — 024",
   "linkedin": "https://www.linkedin.com/in/matheuslopes16",
-  "clients": "Studio Sol\nCifra Club\nLetras\nPalco MP3\nVálore\nAllma Marketing\nLiberation\nPantanal Aromas"
+  "clients": "Studio Sol\nCifra Club\nLetras\nPalco MP3\nTon\nVálore\nAllma Marketing\nPantanal Aromas\nLiberation",
+  "clientLogos": [
+    {
+      "name": "Studio Sol",
+      "logo": "assets/img/clientes/studio-sol.svg",
+      "ratio": 4.6
+    },
+    {
+      "name": "Cifra Club",
+      "logo": "assets/img/clientes/cifra-club.svg",
+      "ratio": 1.85,
+      "scale": 1.5
+    },
+    {
+      "name": "Letras",
+      "logo": "assets/img/clientes/letras.svg",
+      "ratio": 3.2
+    },
+    {
+      "name": "Palco MP3",
+      "logo": "assets/img/clientes/palco-mp3.svg",
+      "ratio": 5.5
+    },
+    {
+      "name": "Ton",
+      "logo": "assets/img/clientes/ton.svg",
+      "ratio": 1.3,
+      "scale": 1.3
+    },
+    {
+      "name": "Válore",
+      "logo": "assets/img/clientes/valore.svg",
+      "ratio": 6
+    },
+    {
+      "name": "Allma Marketing",
+      "logo": "assets/img/clientes/allma-marketing.svg",
+      "ratio": 3.6,
+      "scale": 1.15
+    },
+    {
+      "name": "Pantanal Aromas",
+      "logo": "assets/img/clientes/pantanal-aromas.webp",
+      "ratio": 2.2,
+      "scale": 1.4
+    }
+  ]
 }

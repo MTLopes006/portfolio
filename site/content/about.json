@@ -1,7 +1,7 @@
 {
   "bio": {
-    "pt": "Matheus Lopes é designer gráfico e fotógrafo em Belo Horizonte. Desenvolve campanhas, identidades visuais e projetos editoriais. Na fotografia, trabalha com cobertura de shows e retratos de bandas.\n\nNa Studio Sol, começou como estagiário de Visual Design em 2023 e foi efetivado em 2025. Trabalhou com os times de marketing, conteúdo, produto e tecnologia em campanhas para Cifra Club, Letras e Palco MP3.\n\nOs projetos freelance incluem anúncios para redes sociais e expositores de loja para marcas de tecnologia, arquitetura, mercado imobiliário e beleza.\n\nNa UFMG, pesquisa como festivais de música independente se comunicam e formam comunidades. É coautor de um artigo sobre acessibilidade para pessoas com baixa visão em jogos digitais.",
-    "en": "Matheus Lopes is a graphic designer and photographer based in Belo Horizonte. His work includes campaigns, visual identities and editorial design, as well as live music photography and band portraits.\n\nHe joined Studio Sol as a visual design intern in 2023 and became a full-time designer in 2025. He worked with marketing, content, product and technology teams on campaigns for Cifra Club, Letras and Palco MP3.\n\nHis freelance work includes social media ads and retail displays for clients in technology, architecture, real estate and beauty.\n\nAt UFMG, he studies how independent music festivals communicate and build communities. He co-authored a paper on accessibility for people with low vision in video games."
+    "pt": "Sou designer gráfico e fotógrafo, entre Belo Horizonte e São Paulo. Faço campanhas, identidades visuais e impressos, principalmente para música e entretenimento, e fotografo shows.\n\nDe 2023 a 2026 trabalhei na Studio Sol, empresa do Cifra Club, do Letras e do Palco MP3. Criei os key visuals das campanhas de 30 anos e de assinatura do Cifra Club e fiz os desdobramentos em banners, anúncios, páginas de assinatura e carrosséis para site, app e Instagram.\n\nDesde 2024 atendo como freelancer duas agências de marketing digital. Faço anúncios, posts, imagens para e-commerce e impressos como outdoors e expositores.\n\nTambém toco guitarra, fotografo shows para o Downstage e para a produtora Liberation e faço parte da produção do festival Banda de Casinha. Meu TCC em Design na UFMG estuda esse festival e a cena independente.",
+    "en": "I’m a graphic designer and photographer working between Belo Horizonte and São Paulo. I make campaigns, visual identities and print work, mostly for music and entertainment, and I photograph live shows.\n\nFrom 2023 to 2026 I worked at Studio Sol, the company behind Cifra Club, Letras and Palco MP3. I created the key visuals for Cifra Club’s 30th anniversary and subscription campaigns and adapted them into banners, ads, subscription pages and carousels for the website, app and Instagram.\n\nSince 2024 I’ve freelanced for two digital marketing agencies, making ads, social posts, e-commerce images and print pieces such as billboards and retail displays.\n\nI also play guitar, shoot concerts for Downstage and for the promoter Liberation, and I’m part of the production team of the Banda de Casinha festival. My design thesis at UFMG studies that festival and the independent music scene."
   },
   "lists": [
     {
@@ -10,8 +10,8 @@
         "en": "Tools"
       },
       "items": {
-        "pt": "Figma\nPhotoshop, Illustrator, InDesign\nAfter Effects e Rive\nLightroom\nChatGPT, Claude, Magnific e Google Flow",
-        "en": "Figma\nPhotoshop, Illustrator, InDesign\nAfter Effects & Rive\nLightroom\nChatGPT, Claude, Magnific & Google Flow"
+        "pt": "Figma\nPhotoshop, Illustrator, InDesign\nAfter Effects e Rive\nLightroom\nCanva\nChatGPT, Claude, Magnific e Google Flow",
+        "en": "Figma\nPhotoshop, Illustrator, InDesign\nAfter Effects & Rive\nLightroom\nCanva\nChatGPT, Claude, Magnific & Google Flow"
       }
     },
     {
@@ -30,182 +30,15 @@
         "en": "Languages"
       },
       "items": {
-        "pt": "Português — nativo\nInglês — intermediário",
-        "en": "Portuguese — native\nEnglish — intermediate"
+        "pt": "Português — nativo\nInglês — avançado",
+        "en": "Portuguese — native\nEnglish — advanced"
       }
     }
   ],
-  "experience": [
-    {
-      "period": {
-        "pt": "2025–2026",
-        "en": "2025–2026"
-      },
-      "role": {
-        "pt": "Visual Designer",
-        "en": "Visual Designer"
-      },
-      "place": "Studio Sol · Cifra Club, Palco MP3, Letras.mus.br"
-    },
-    {
-      "period": {
-        "pt": "04/2024 — atual",
-        "en": "04/2024 – present"
-      },
-      "role": {
-        "pt": "Designer gráfico freelancer",
-        "en": "Freelance graphic designer"
-      },
-      "place": "Allma Marketing e Válore"
-    },
-    {
-      "period": {
-        "pt": "11/2023 — 10/2025",
-        "en": "11/2023 — 10/2025"
-      },
-      "role": {
-        "pt": "Estagiário de Visual Design",
-        "en": "Visual Design intern"
-      },
-      "place": "Studio Sol"
-    },
-    {
-      "period": {
-        "pt": "06/2023 — 11/2023",
-        "en": "06/2023 — 11/2023"
-      },
-      "role": {
-        "pt": "Designer Projetista",
-        "en": "Project Designer"
-      },
-      "place": "TRAMA JR. · empresa júnior da UFMG"
-    },
-    {
-      "period": {
-        "pt": "10/2022 — 03/2023",
-        "en": "10/2022 — 03/2023"
-      },
-      "role": {
-        "pt": "Monitor",
-        "en": "Teaching assistant"
-      },
-      "place": "Laboratório de Impressão 3D · UFES"
-    }
-  ],
-  "education": [
-    {
-      "period": {
-        "pt": "04/2023 — 07/2027 (previsão)",
-        "en": "04/2023 — 07/2027 (expected)"
-      },
-      "role": {
-        "pt": "Bacharelado em Design",
-        "en": "BA in Design"
-      },
-      "place": "UFMG · Escola de Arquitetura"
-    },
-    {
-      "period": {
-        "pt": "11/2021 — 02/2023",
-        "en": "11/2021 — 02/2023"
-      },
-      "role": {
-        "pt": "Bacharelado em Design (transferido)",
-        "en": "BA in Design (transferred)"
-      },
-      "place": "UFES · Vitória"
-    }
-  ],
-  "research": [
-    {
-      "kind": {
-        "pt": "TCC · em andamento",
-        "en": "Thesis · in progress"
-      },
-      "title": {
-        "pt": "O design na construção da identidade, da comunidade e da experiência em festivais independentes de música no Brasil: um estudo sobre a cena alternativa brasileira, tomando o festival banda de casinha como estudo de caso",
-        "en": "Design in the Construction of Identity, Community, and Experience at Independent Music Festivals in Brazil: A Study of the Brazilian Alternative Scene, Using the Banda de Casinha Festival as a Case Study"
-      },
-      "text": {
-        "pt": "Um estudo sobre como os festivais de música independente de Belo Horizonte se organizam, se comunicam e criam comunidade, com o festival banda de casinha como estudo de caso.",
-        "en": "A study of how independent music festivals in Belo Horizonte organise, communicate and build community, using the banda de casinha festival as a case study."
-      },
-      "link": ""
-    },
-    {
-      "kind": {
-        "pt": "Artigo · AEC&D, UFAM, 2023",
-        "en": "Paper · AEC&D, UFAM, 2023"
-      },
-      "title": {
-        "pt": "Acessibilidade em jogos digitais: análise de recursos para pessoas com baixa visão",
-        "en": "Accessibility in video games: features for people with low vision"
-      },
-      "text": {
-        "pt": "Com Larissa Zanetti Alves, Pedro Henrique Cristofori Simões Izelle e Priscilla Maria Cardoso Garone, a partir da pesquisa no LaDIJ/UFES. O artigo compara recursos de acessibilidade visual em jogos e identifica uma tendência crescente de adotá-los, como modos para daltonismo, alto contraste, HUD personalizável e elementos ampliados.",
-        "en": "With Larissa Zanetti Alves, Pedro Henrique Cristofori Simões Izelle and Priscilla Maria Cardoso Garone, from research at LaDIJ/UFES. The paper compares visual accessibility features in games and finds a growing trend toward them, such as colour-blind modes, high contrast, customisable HUDs and enlarged elements."
-      },
-      "link": "https://periodicos.ufam.edu.br/index.php/dcae/article/view/12069"
-    }
-  ],
-  "timeline": [
-    {
-      "period": "2026",
-      "text": {
-        "pt": "Trabalhos como fotógrafo de shows",
-        "en": "Working as a live music photographer"
-      }
-    },
-    {
-      "period": "10/2025",
-      "text": {
-        "pt": "Efetivado como Visual Designer na Studio Sol",
-        "en": "Hired full-time as Visual Designer at Studio Sol"
-      }
-    },
-    {
-      "period": "04/2024",
-      "text": {
-        "pt": "Início dos freelances para Allma Marketing e Válore",
-        "en": "Began freelancing for Allma Marketing and Válore"
-      }
-    },
-    {
-      "period": "11/2023",
-      "text": {
-        "pt": "Entrada na Studio Sol como estagiário",
-        "en": "Joined Studio Sol as a visual design intern"
-      }
-    },
-    {
-      "period": "07/2023",
-      "text": {
-        "pt": "Artigo publicado na AEC&D (UFAM)",
-        "en": "Paper published in AEC&D (UFAM)"
-      }
-    },
-    {
-      "period": "04/2023",
-      "text": {
-        "pt": "Transferência para a UFMG, em Belo Horizonte",
-        "en": "Transferred to UFMG in Belo Horizonte"
-      }
-    },
-    {
-      "period": "03/2022",
-      "text": {
-        "pt": "Entrada como Diretor Político do Centro Acadêmico de Design (UFES)",
-        "en": "Became Political Director of the Design Student Association at UFES"
-      }
-    },
-    {
-      "period": "11/2021",
-      "text": {
-        "pt": "Ingresso em Design na UFES, em Vitória",
-        "en": "Started a design degree at UFES in Vitória"
-      }
-    }
-  ],
+  "experience": [],
+  "education": [],
+  "research": [],
+  "timeline": [],
   "offclock": {
     "favoriteGame": {
       "title": "Final Fantasy XII: The Zodiac Age",
@@ -441,8 +274,8 @@
       }
     ],
     "hobbies": {
-      "pt": "Violão e Guitarra\nAmante de música ao vivo\nGamer\nCozinha por hobby\nFotógrafo\nAnimes\nFanático por J-RPG\nMúsica brasileira\nAma praia\nColeciona Pokémon",
-      "en": "Acoustic & electric guitar\nLive music lover\nGamer\nHome cook\nPhotographer\nAnime\nJ-RPG fanatic\nBrazilian music\nBeach lover\nPokémon collector"
+      "pt": "Violão e guitarra\nShows ao vivo\nGames\nCozinhar\nAnimes\nJ-RPG\nMúsica brasileira\nPraia\nColeção de Pokémon",
+      "en": "Acoustic & electric guitar\nLive shows\nGames\nCooking\nAnime\nJ-RPG\nBrazilian music\nThe beach\nPokémon collecting"
     },
     "playlist": {
       "spotify": "",

@@ -246,7 +246,7 @@
   const clientMark = (name, dup) => {
     const c = clientLogo(name);
     const hide = dup ? ' aria-hidden="true"' : "";
-    return c ? `<span class="mq-logo" role="img" aria-label="${esc(name)}"${hide} style="--logo:url('${esc(c.logo)}');--ar:${esc(c.ratio || 3)}"></span>` : `<span class="mq-name"${hide}>${esc(name)}</span>`;
+    return c ? `<span class="mq-logo" role="img" aria-label="${esc(name)}"${hide} style="--logo:url('${esc(new URL(c.logo, document.baseURI).href)}');--ar:${esc(c.ratio || 3)};--s:${esc(c.scale || 1)}"></span>` : `<span class="mq-name"${hide}>${esc(name)}</span>`;
   };
   // every image a project's blocks use, in page order, with its ratio
   const projectImages = (p) => {
@@ -815,6 +815,8 @@
   function renderAbout() {
     const cvRows = (rows) => rows.map((x, i) => `<div class="cv-row" data-reveal ${stagger(i)}><span class="muted">${esc(t(x.period))}</span><span class="cv-role">${esc(t(x.role))}</span><span class="muted">${esc(x.place)}</span></div>`).join("");
     const bio = paras(t(AB.bio));
+    const clients = lines(P.clients);
+    const exp = AB.experience || [];
     document.querySelector("main").innerHTML = `
       <section class="glow-head" id="top">${glowBg("hx-bg")}<div class="wrap">
         <header class="page-head">
@@ -823,16 +825,26 @@
         </header>
       </div></section>
       <div class="wrap">
-        ${pageTabs([["perfil", ui("about.bio")], AB.offclock ? ["fora", ui("off.title")] : null, ["experiencia", ui("about.exp")], (AB.education || []).length ? ["formacao", ui("about.edu")] : null, (AB.research || []).length ? ["pesquisa", ui("about.research")] : null, (AB.timeline || []).length ? ["trajetoria", ui("about.timeline")] : null].filter(Boolean))}
+        ${pageTabs([["perfil", ui("about.bio")], clients.length ? ["clientes", ui("about.clients")] : null, ["servicos", ui("home.services")], AB.offclock ? ["fora", ui("off.title")] : null, exp.length ? ["experiencia", ui("about.exp")] : null,(AB.education || []).length ? ["formacao", ui("about.edu")] : null, (AB.research || []).length ? ["pesquisa", ui("about.research")] : null, (AB.timeline || []).length ? ["trajetoria", ui("about.timeline")] : null].filter(Boolean))}
         <div class="about-grid" id="perfil">
           <div class="about-photo" data-reveal>${media(P.photo, "4/5", P.name, { eager: true })}</div>
           <div class="about-bio">${bio.map((p, i) => `<p${i ? "" : ' class="first"'} data-reveal>${esc(p)}</p>`).join("")}</div>
         </div>
+        ${clients.length ? `<section class="section about-clients" id="clientes">
+          <div class="sec-head" data-reveal><div><h2 class="sec-title">${ui("about.clients")}</h2><p class="sec-lead">${ui("about.clients.d")}</p></div></div>
+          <ul class="logo-grid" data-reveal>${clients.map((c) => `<li>${clientMark(c)}</li>`).join("")}</ul>
+        </section>` : ""}
+        <section class="section services" id="servicos">
+          <div class="svc-plain">
+            <h2 class="sec-title" data-reveal>${ui("home.services")}</h2>
+            <ul>${[1, 2, 3, 4, 5].map((n) => `<li data-reveal><b>${ui("svc." + n)}</b><span>${ui("svc." + n + ".d")}</span></li>`).join("")}</ul>
+          </div>
+        </section>
         ${offClock(AB.offclock)}
         <div class="about-lists" data-reveal>
           ${(AB.lists || []).map((l) => `<div><p class="eyebrow">${esc(t(l.title))}</p><ul>${lines(t(l.items)).map((it) => `<li>${esc(it)}</li>`).join("")}</ul></div>`).join("")}
         </div>
-        <div class="cv" id="experiencia"><h2 class="cv-h" data-reveal>${ui("about.exp")}</h2>${cvRows(AB.experience || [])}</div>
+        ${exp.length ? `<div class="cv" id="experiencia"><h2 class="cv-h" data-reveal>${ui("about.exp")}</h2>${cvRows(exp)}</div>` : ""}
         ${(AB.education || []).length ? `<div class="cv" id="formacao"><h2 class="cv-h" data-reveal>${ui("about.edu")}</h2>${cvRows(AB.education)}</div>` : ""}
         ${(AB.research || []).length ? `<div class="cv" id="pesquisa"><h2 class="cv-h" data-reveal>${ui("about.research")}</h2>${AB.research.map((r, i) => `
           <article class="research" data-reveal ${stagger(i)}><span class="eyebrow">${esc(t(r.kind))}</span><div><h3>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(t(r.title))} ↗</a>` : esc(t(r.title))}</h3><p>${esc(t(r.text))}</p></div></article>`).join("")}</div>` : ""}
