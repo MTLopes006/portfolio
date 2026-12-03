@@ -73,7 +73,7 @@
     };
     const nav = navs[mode];
     const navLinks = nav.map(([h, k, p]) => `<a href="${h}"${p === page || (p === "work" && page === "project") || (p === "photos" && page === "series") ? ' aria-current="page"' : ""}>${ui(k)}</a>`).join("");
-    const drawer = mode === "photo" && page !== "select";
+    const drawer = page !== "select";
     const burger = '<span class="burger-icon" aria-hidden="true"><i></i><i></i><i></i></span>';
     const switcher = `<div class="mode-switch" role="tablist" aria-label="Portfólio">${["design", "photo"].map((m) => `<a role="tab" href="${landing(m)}" aria-selected="${page !== "select" && mode === m}" class="${page !== "select" && mode === m ? "on" : ""}">${ui("mode." + m)}</a>`).join("")}</div>`;
     const dark = root.getAttribute("data-theme") === "dark";
@@ -92,12 +92,16 @@
     if (!mnav) { mnav = document.createElement("nav"); mnav.className = "mobile-nav"; document.body.appendChild(mnav); }
     mnav.classList.toggle("ph-drawer", drawer);
     if (drawer) {
-      // photography: a side drawer that lists every series, plus the usual links
-      const cur = page === "series" ? new URLSearchParams(location.search).get("s") || (series[0] || {}).slug : null;
-      mnav.setAttribute("aria-label", ui("nav.series"));
+      // a side drawer that lists every photo series (photography) or every project (design), plus the usual links
+      const q = new URLSearchParams(location.search);
+      const items = mode === "photo"
+        ? series.map((x) => ({ href: `foto.html?s=${x.slug}`, on: page === "series" && x.slug === (q.get("s") || (series[0] || {}).slug), img: coverOf(x), name: x.band, meta: seriesMeta(x) }))
+        : projects.map((p) => ({ href: `projeto.html?p=${p.slug}`, on: page === "project" && p.slug === q.get("p"), img: p.thumb || p.cover, name: t(p.title), meta: esc([t(p.client), p.year].filter(Boolean).join(" · ")) }));
+      const listName = ui(mode === "photo" ? "nav.series" : "nav.projects");
+      mnav.setAttribute("aria-label", listName);
       mnav.innerHTML = `
-        <div class="dr-head"><p class="eyebrow">${ui("nav.series")} · ${pad(series.length)}</p><a class="link-arrow" href="series.html">${ui("photos.all")} ${arr}</a></div>
-        <ol class="dr-list">${series.map((x, i) => `<li><a href="foto.html?s=${esc(x.slug)}"${x.slug === cur ? ' aria-current="page"' : ""}><span class="dr-n">${pad(i + 1)}</span><span class="dr-thumb"><img src="${esc(coverOf(x))}" alt="" loading="lazy"></span><span class="dr-t"><b>${esc(x.band)}</b><span>${seriesMeta(x)}</span></span></a></li>`).join("")}</ol>
+        <div class="dr-head"><p class="eyebrow">${listName} · ${pad(items.length)}</p><a class="link-arrow" href="${mode === "photo" ? "series.html" : "projetos.html"}">${ui(mode === "photo" ? "photos.all" : "home.all")} ${arr}</a></div>
+        <ol class="dr-list">${items.map((x, i) => `<li><a href="${esc(x.href)}"${x.on ? ' aria-current="page"' : ""}><span class="dr-n">${pad(i + 1)}</span><span class="dr-thumb">${x.img ? `<img src="${esc(x.img)}" alt="" loading="lazy">` : ""}</span><span class="dr-t"><b>${esc(x.name)}</b><span>${x.meta}</span></span></a></li>`).join("")}</ol>
         <div class="dr-foot"><div class="dr-links">${navLinks}<a href="contato.html?m=${mode}">${ui("nav.contact")}</a></div>${switcher}</div>`;
     } else {
       mnav.removeAttribute("aria-label");
