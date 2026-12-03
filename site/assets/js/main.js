@@ -539,7 +539,7 @@
     switch (b.type) {
       case "lead": return `<section class="b-lead" data-reveal><p>${esc(t(b.text))}</p></section>`;
       case "chapter": return `<header class="b-chapter" id="ch-${++chapterSeq}" data-reveal><div class="ch-title">${t(b.kicker) ? `<span class="eyebrow">${esc(t(b.kicker))}</span>` : ""}<h2>${esc(t(b.title))}</h2></div>${t(b.text) ? `<p>${esc(t(b.text))}</p>` : ""}</header>`;
-      case "text": return `<section class="b-text" data-reveal><h3>${esc(t(b.title))}</h3><p>${esc(t(b.text))}</p></section>`;
+      case "text": return `<section class="b-text" data-reveal><h3>${esc(t(b.title))}</h3>${String(t(b.text) || "").split(/\n\s*\n/).map((x) => `<p>${esc(x)}</p>`).join("")}</section>`;
       case "full": return `<figure class="b-full">${media(b.img, b.ratio || "16/9", null, { parallax: b.parallax })}${cap(b)}</figure>`;
       case "split": return `<section class="b-split ${b.side === "right" ? "right" : ""}"><div class="media-wrap">${media(b.img, b.ratio)}</div><div class="copy" data-reveal><h3>${esc(t(b.title))}</h3><p>${esc(t(b.text))}</p></div></section>`;
       case "pair": return `<figure class="b-pair"><div class="grid">${imgs.map((m, i) => `<div ${stagger(i, 0.12)}>${media(m.img, m.ratio)}</div>`).join("")}</div>${cap(b)}</figure>`;

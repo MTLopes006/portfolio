@@ -9,8 +9,8 @@
         "en": "Menores Atos · Lapso"
       },
       "client": {
-        "pt": "Menores Atos · redesign de álbum",
-        "en": "Menores Atos · album redesign"
+        "pt": "Menores Atos · projeto pessoal",
+        "en": "Menores Atos · personal project"
       },
       "role": {
         "pt": "Direção de arte e design gráfico",
@@ -21,8 +21,8 @@
         "en": "Album art · Editorial · Art direction"
       },
       "summary": {
-        "pt": "Capa, encarte e embalagens de CD e vinil para o redesign de Lapso, do Menores Atos.",
-        "en": "Cover, booklet and CD and vinyl packaging for the redesign of Menores Atos’ Lapso."
+        "pt": "Projeto pessoal: uma releitura de Lapso, do Menores Atos, com capa, encarte e embalagens de CD e vinil.",
+        "en": "A personal project: a reinterpretation of Menores Atos’ Lapso, with a cover, booklet and CD and vinyl packaging."
       },
       "tone": "#D27A24",
       "cover": "assets/img/projetos/lapso-menores-atos/vinil.jpg",
@@ -79,8 +79,8 @@
         {
           "type": "lead",
           "text": {
-            "pt": "Redesign do projeto gráfico do álbum Lapso (2018). A imagem da capa reaparece no encarte, nas embalagens e nas peças de divulgação.",
-            "en": "A redesign of the artwork for the 2018 album Lapso. The cover imagery carries through to the booklet, packaging and promotional graphics."
+            "pt": "Lapso é o disco de 2018 do Menores Atos. Nesta releitura, capa, encarte e embalagens de CD e vinil nasceram da leitura das letras e do que a palavra lapso significa dentro delas.",
+            "en": "Lapso is Menores Atos’ 2018 album. In this reinterpretation, the cover, booklet and CD and vinyl packaging grew out of the lyrics and what the word lapso (lapse) means within them."
           }
         },
         {
@@ -90,19 +90,8 @@
             "en": "The concept"
           },
           "text": {
-            "pt": "A leitura das letras orientou o conceito de deslocamento, representado pelo vidro quebrado na capa e pelas letras desalinhadas de “atos” no encarte.",
-            "en": "The lyrics informed the visual concept of displacement, shown through broken glass on the cover and the misaligned letters of “atos” in the booklet."
-          }
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "Linguagem visual",
-            "en": "Visual language"
-          },
-          "text": {
-            "pt": "A capa combina manchas de luz desfocadas e um fragmento de vidro sobre fundo escuro. O laranja reaparece nas páginas do encarte.",
-            "en": "The cover pairs blurred lights with a shard of glass against a dark background. Orange carries through to the booklet."
+            "pt": "No dicionário, lapso é um erro ao escrever ou falar, um intervalo de tempo ou a interrupção de algo que seguia normalmente. Nas letras do disco, a palavra vai além da falha: fala de esquecimento, do fim de uma relação e do que acontece quando algo sai do eixo, seja uma lembrança, uma escolha ou uma versão de si mesmo.\n\nLapso também é o intervalo entre o que aconteceu e o que sobrou depois. A releitura parte dessa ideia de acidente íntimo: um erro pequeno ou um momento breve, com consequência grande, que vira memória e cicatriz. Daí o vidro quebrado na capa e as letras desalinhadas de “atos” no encarte, imagens de algo que saiu do lugar e não volta a ser como antes.",
+            "en": "In the dictionary, lapso is a slip of the pen or tongue, a span of time, or a break in something that was running normally. In the album's lyrics, the word goes beyond failure: it speaks of forgetting, of a relationship ending, and of what happens when something is knocked off its axis, be it a memory, a choice or a version of yourself.\n\nA lapse is also the gap between what happened and what was left afterwards. The reinterpretation starts from that idea of an intimate accident: a small mistake or a brief moment with large consequences, which turns into memory and scar. Hence the broken glass on the cover and the misaligned letters of “atos” in the booklet, images of something that has slipped out of place and will not go back to how it was."
           }
         },
         {
@@ -121,17 +110,6 @@
               "name": "Off-white"
             }
           ]
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "Encarte",
-            "en": "Booklet"
-          },
-          "text": {
-            "pt": "As letras ocupam páginas escuras, ao lado de fotos da banda em preto e branco, sempre atravessadas pela mesma luz laranja da capa.",
-            "en": "The lyrics sit on dark pages next to black-and-white photos of the band, always crossed by the same orange light as the cover."
-          }
         },
         {
           "type": "rows",
