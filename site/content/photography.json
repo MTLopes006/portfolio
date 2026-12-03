@@ -653,6 +653,153 @@
       "thumb": "assets/img/thumbs/foto-memphis-may-fire-11.jpg"
     },
     {
+      "slug": "ana-paia",
+      "band": "Ana Paia",
+      "kind": {
+        "pt": "Show ao vivo",
+        "en": "Live show"
+      },
+      "venue": "Festival SPIM, São Paulo",
+      "year": "2026",
+      "date": "14/08/2026",
+      "desc": {
+        "pt": "Ana Paia ao vivo no festival SPIM, em São Paulo.",
+        "en": "Ana Paia live at SPIM festival, in São Paulo."
+      },
+      "photos": [
+        {
+          "src": "assets/img/fotografia/ana-paia/01.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/02.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/03.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/04.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/05.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/06.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/07.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/08.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/09.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/10.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/11.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/12.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/13.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/14.jpg",
+          "ratio": "1350/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/15.jpg",
+          "ratio": "1800/1200",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/16.jpg",
+          "ratio": "1800/1200",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/17.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/18.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/19.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/20.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        },
+        {
+          "src": "assets/img/fotografia/ana-paia/21.jpg",
+          "ratio": "1200/1800",
+          "caption": "",
+          "pick": false
+        }
+      ],
+      "layout": "mosaic",
+      "accent": "#F2A541",
+      "cover": "assets/img/fotografia/ana-paia/01.jpg",
+      "thumb": "assets/img/thumbs/foto-ana-paia.jpg"
+    },
+    {
       "slug": "chao-de-taco",
       "band": "Chão de Taco",
       "kind": {
