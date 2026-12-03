@@ -169,27 +169,81 @@
     const spy = new IntersectionObserver((es) => es.forEach((e) => {
       if (!e.isIntersecting) return;
       links.forEach((a) => a.classList.toggle("on", a.dataset.tab === e.target.id));
-      const on = bar.querySelector("a.on"); if (on) on.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+      const on = bar.querySelector("a.on"), ul = bar.querySelector("ul"); if (on && ul.scrollWidth > ul.clientWidth) ul.scrollTo({ left: on.offsetLeft - (ul.clientWidth - on.offsetWidth) / 2, behavior: "smooth" }); // scroll only the tab strip; scrollIntoView also fought the page scroll
     }), { rootMargin: "-30% 0px -60% 0px" });
     targets.forEach((tg) => spy.observe(tg));
   }
 
   /* ---------- SELECTOR: the first screen — choose design or photography ---------- */
   // animated gradient + grain background; one patch of light follows the pointer
-  const glowBg = (cls) => `<div class="${cls}" aria-hidden="true"><div class="hx-glow"><span class="hx-g g1"></span><span class="hx-g g2"></span><span class="hx-g g3"></span></div><span class="hx-g gm"></span><span class="hx-noise"></span></div>`;
+  // drawn on one small canvas (scaled up by CSS: the gradients are soft, so low resolution is invisible).
+  // Before, three viewport-sized layers + a blended light were recomposited every frame, which made every hover stutter.
+  const glowBg = (cls) => `<div class="${cls}" aria-hidden="true"><canvas class="hx-cv"></canvas><span class="hx-noise"></span></div>`;
+  // [left, top (fraction of the box), colour, alpha, fade stop, period s, dx vw, dy vh, scale at the far end]
+  const BLOBS = [
+    [0.38, -0.42, "255,72,176", 0.42, 0.62, 26, -18, 14, 1.15],
+    [-0.30, 0.10, "92,32,120", 0.55, 0.60, 32, 22, -10, 0.9],
+    [0.30, 0.35, "176,32,122", 0.32, 0.58, 38, -12, -20, 1.2],
+  ];
+  const GRAIN = [[0, 0], [-3, 2], [2, -4], [-4, -1], [3, 3], [0, 0]];
   function initGlow() {
+    if (window._glowStop) window._glowStop();
     const box = document.querySelector(".hx, .sel-bg, .glow-head, .cc-glow");
-    if (!box) return;
-    const host = box.classList.contains("sel-bg") ? document.documentElement : box;
+    const bg = box && (box.classList.contains("sel-bg") ? box : box.querySelector(".hx-bg"));
+    const cv = bg && bg.querySelector(".hx-cv");
+    if (!cv) return;
+    const ctx = cv.getContext("2d");
+    const noise = bg.querySelector(".hx-noise");
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let x = innerWidth * 0.62, y = innerHeight * 0.38, cx = x, cy = y, raf = 0;
-    const set = () => { const b = box.getBoundingClientRect(); host.style.setProperty("--mx", `${cx - (host === box ? b.left : 0)}px`); host.style.setProperty("--my", `${cy - (host === box ? b.top : 0)}px`); host.style.setProperty("--px", ((cx / innerWidth) * 2 - 1).toFixed(3)); host.style.setProperty("--py", ((cy / innerHeight) * 2 - 1).toFixed(3)); };
-    const loop = () => { cx += (x - cx) * 0.08; cy += (y - cy) * 0.08; set(); raf = Math.abs(x - cx) + Math.abs(y - cy) > 0.5 ? requestAnimationFrame(loop) : 0; };
-    set();
-    if (still || !matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-    if (window._glowMove) removeEventListener("pointermove", window._glowMove);
-    window._glowMove = (e) => { x = e.clientX; y = e.clientY; if (!raf) raf = requestAnimationFrame(loop); };
-    addEventListener("pointermove", window._glowMove, { passive: true });
+    const RES = 1 / 6; // canvas pixels per CSS pixel
+    let w = 0, h = 0, x = innerWidth * 0.62, y = innerHeight * 0.38, cx = x, cy = y, raf = 0, on = true, last = 0, grain = 0, lastGrain = 0;
+    const ease = (t, p) => { const v = (t / p) % 2; return (1 - Math.cos(Math.PI * (v > 1 ? 2 - v : v))) / 2; }; // ease-in-out, alternate
+    const blob = (gx, gy, r, rgb, stops) => {
+      const g = ctx.createRadialGradient(gx, gy, 0, gx, gy, r);
+      stops.forEach(([at, a]) => g.addColorStop(at, `rgba(${rgb},${a})`));
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    };
+    const size = () => {
+      const r = bg.getBoundingClientRect(); w = r.width; h = r.height;
+      cv.width = Math.max(2, Math.round(w * RES)); cv.height = Math.max(2, Math.round(h * RES));
+    };
+    const draw = (now) => {
+      const s = now / 1000, vw = innerWidth / 100, vh = innerHeight / 100, vmax = Math.max(vw, vh);
+      const b = bg.getBoundingClientRect();
+      const px = (cx / innerWidth) * 2 - 1, py = (cy / innerHeight) * 2 - 1;
+      ctx.setTransform(RES, 0, 0, RES, 0, 0);
+      ctx.globalCompositeOperation = "source-over";
+      ctx.clearRect(0, 0, w, h);
+      const S = 85 * vmax;
+      BLOBS.forEach(([l, tp, rgb, a, stop, per, dx, dy, k]) => {
+        const e = still ? 0 : ease(s, per);
+        const ox = l * w + S / 2 + dx * vw * e - 2.5 * vw * px, oy = tp * h + S / 2 + dy * vh * e - 2.5 * vh * py;
+        blob(ox, oy, S * 0.7071 * (1 + (k - 1) * e), rgb, [[0, a], [stop, 0]]);
+      });
+      ctx.globalCompositeOperation = "screen";
+      blob(cx - b.left, cy - b.top, 46 * vmax * 0.7071, "255,72,176", [[0, 0.3], [0.38, 0.08], [0.62, 0]]);
+    };
+    const tick = (now) => {
+      raf = 0;
+      if (!on || document.hidden) return;
+      cx += (x - cx) * 0.12; cy += (y - cy) * 0.12;
+      if (now - last > 33) { last = now; draw(now); } // ~30 fps is plenty for a 26–38 s drift
+      if (noise && now - lastGrain > 200) { lastGrain = now; grain = (grain + 1) % GRAIN.length; noise.style.transform = `translate3d(${GRAIN[grain][0]}%, ${GRAIN[grain][1]}%, 0)`; }
+      if (!still) raf = requestAnimationFrame(tick);
+    };
+    const start = () => { if (!raf && on) raf = requestAnimationFrame(tick); };
+    size(); draw(performance.now());
+    const io = new IntersectionObserver(([e]) => { on = e.isIntersecting; start(); });
+    io.observe(bg);
+    const onResize = () => { size(); draw(performance.now()); };
+    const onVis = () => start();
+    const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const onMove = (e) => { x = e.clientX; y = e.clientY; };
+    addEventListener("resize", onResize);
+    document.addEventListener("visibilitychange", onVis);
+    if (fine && !still) addEventListener("pointermove", onMove, { passive: true });
+    start();
+    window._glowStop = () => { io.disconnect(); removeEventListener("resize", onResize); document.removeEventListener("visibilitychange", onVis); removeEventListener("pointermove", onMove); if (raf) cancelAnimationFrame(raf); raf = 0; on = false; };
   }
 
   function renderSelect() {
