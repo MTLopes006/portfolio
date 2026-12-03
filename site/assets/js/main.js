@@ -29,7 +29,7 @@
 
   const page = document.body.dataset.page;
   // two portfolios on one domain: design pages and photo pages; shared pages keep the last one visited
-  const MODE_OF = { home: "design", work: "design", project: "design", photo: "photo", series: "photo" };
+  const MODE_OF = { home: "design", work: "design", project: "design", photo: "photo", photos: "photo", series: "photo" };
   const qMode = new URLSearchParams(location.search).get("m");
   const mode = MODE_OF[page] || (qMode === "photo" || qMode === "design" ? qMode : null) || store.get("ml-mode") || "design";
   if (page !== "select") { store.set("ml-mode", mode); document.body.classList.add("mode-" + mode); }
@@ -69,10 +69,12 @@
   function renderChrome() {
     const navs = {
       design: [["design.html", "nav.home", "home"], ["projetos.html", "nav.projects", "work"], ["sobre.html", "nav.about", "about"]],
-      photo: [["fotografia.html", "nav.home", "photo"], ["fotografia.html#series", "nav.series", "series"], ["sobre.html", "nav.about", "about"]],
+      photo: [["fotografia.html", "nav.home", "photo"], ["series.html", "nav.series", "photos"], ["sobre.html", "nav.about", "about"]],
     };
     const nav = navs[mode];
-    const navLinks = nav.map(([h, k, p]) => `<a href="${h}"${p === page || (p === "work" && page === "project") ? ' aria-current="page"' : ""}>${ui(k)}</a>`).join("");
+    const navLinks = nav.map(([h, k, p]) => `<a href="${h}"${p === page || (p === "work" && page === "project") || (p === "photos" && page === "series") ? ' aria-current="page"' : ""}>${ui(k)}</a>`).join("");
+    const drawer = mode === "photo" && page !== "select";
+    const burger = '<span class="burger-icon" aria-hidden="true"><i></i><i></i><i></i></span>';
     const switcher = `<div class="mode-switch" role="tablist" aria-label="Portfólio">${["design", "photo"].map((m) => `<a role="tab" href="${landing(m)}" aria-selected="${page !== "select" && mode === m}" class="${page !== "select" && mode === m ? "on" : ""}">${ui("mode." + m)}</a>`).join("")}</div>`;
     const dark = root.getAttribute("data-theme") === "dark";
     const header = document.querySelector(".site-header");
@@ -83,12 +85,26 @@
         <div class="controls">
           <button class="ctrl lang-btn" type="button" aria-label="Idioma / Language"><span class="${lang === "pt" ? "on" : ""}">PT</span><span class="${lang === "en" ? "on" : ""}">EN</span></button>
           ${mode === "photo" && page !== "select" ? "" : `<button class="ctrl theme-btn" type="button" aria-label="${ui(dark ? "theme.light" : "theme.dark")}" title="${ui(dark ? "theme.light" : "theme.dark")}"><span class="dot" aria-hidden="true"></span></button>`}
-          ${page === "select" ? "" : `<a class="btn btn-sm" href="contato.html?m=${mode}"${page === "contact" ? ' aria-current="page"' : ""}>${ui("nav.contact")}</a><button class="ctrl menu-btn" type="button" aria-expanded="false">${ui("menu")}</button>`}
+          ${page === "select" ? "" : `<a class="btn btn-sm" href="contato.html?m=${mode}"${page === "contact" ? ' aria-current="page"' : ""}>${ui("nav.contact")}</a><button class="ctrl menu-btn${drawer ? " burger" : ""}" type="button" aria-expanded="false" aria-label="${ui("menu")}">${drawer ? burger : ui("menu")}</button>`}
         </div>
       </div>`;
     let mnav = document.querySelector(".mobile-nav");
     if (!mnav) { mnav = document.createElement("nav"); mnav.className = "mobile-nav"; document.body.appendChild(mnav); }
-    mnav.innerHTML = `${switcher}<div class="mn-links">${navLinks}<a href="contato.html?m=${mode}">${ui("nav.contact")}</a></div><a class="mn-home" href="index.html">← ${ui("sel.hint")}</a>`;
+    mnav.classList.toggle("ph-drawer", drawer);
+    if (drawer) {
+      // photography: a side drawer that lists every series, plus the usual links
+      const cur = page === "series" ? new URLSearchParams(location.search).get("s") || (series[0] || {}).slug : null;
+      mnav.setAttribute("aria-label", ui("nav.series"));
+      mnav.innerHTML = `
+        <div class="dr-head"><p class="eyebrow">${ui("nav.series")} · ${pad(series.length)}</p><a class="link-arrow" href="series.html">${ui("photos.all")} ${arr}</a></div>
+        <ol class="dr-list">${series.map((x, i) => `<li><a href="foto.html?s=${esc(x.slug)}"${x.slug === cur ? ' aria-current="page"' : ""}><span class="dr-n">${pad(i + 1)}</span><span class="dr-thumb"><img src="${esc(coverOf(x))}" alt="" loading="lazy"></span><span class="dr-t"><b>${esc(x.band)}</b><span>${seriesMeta(x)}</span></span></a></li>`).join("")}</ol>
+        <div class="dr-foot"><div class="dr-links">${navLinks}<a href="contato.html?m=${mode}">${ui("nav.contact")}</a></div>${switcher}</div>`;
+    } else {
+      mnav.removeAttribute("aria-label");
+      mnav.innerHTML = `${switcher}<div class="mn-links">${navLinks}<a href="contato.html?m=${mode}">${ui("nav.contact")}</a></div><a class="mn-home" href="index.html">← ${ui("sel.hint")}</a>`;
+    }
+    let scrim = document.querySelector(".nav-scrim");
+    if (!scrim) { scrim = document.createElement("div"); scrim.className = "nav-scrim"; scrim.setAttribute("aria-hidden", "true"); document.body.appendChild(scrim); }
     header.querySelector(".lang-btn").onclick = () => { lang = lang === "pt" ? "en" : "pt"; store.set("ml-lang", lang); renderAll(); };
     const tb = header.querySelector(".theme-btn");
     if (tb) tb.onclick = () => {
@@ -98,12 +114,14 @@
       if (document.startViewTransition && !document.hidden && !matchMedia("(prefers-reduced-motion: reduce)").matches) { const vt = document.startViewTransition(swap); vt.ready.catch(() => {}); vt.finished.catch(() => {}); } else swap();
     };
     const mb = header.querySelector(".menu-btn");
-    const closeNav = () => { mnav.classList.remove("open"); document.body.classList.remove("nav-open"); if (mb) { mb.setAttribute("aria-expanded", "false"); mb.textContent = ui("menu"); } };
+    const label = (open) => { if (!mb) return; mb.setAttribute("aria-expanded", open); if (drawer) { mb.classList.toggle("is-open", open); mb.setAttribute("aria-label", ui(open ? "close" : "menu")); } else mb.textContent = ui(open ? "close" : "menu"); };
+    const closeNav = () => { mnav.classList.remove("open"); document.body.classList.remove("nav-open"); label(false); };
     if (mb) mb.onclick = () => {
       const open = !mnav.classList.contains("open");
-      mnav.classList.toggle("open", open); mb.setAttribute("aria-expanded", open); mb.textContent = ui(open ? "close" : "menu");
+      mnav.classList.toggle("open", open); label(open);
       document.body.classList.toggle("nav-open", open);
     };
+    scrim.onclick = closeNav;
     mnav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeNav));
     document.onkeydown = (e) => { if (e.key === "Escape" && mnav.classList.contains("open")) closeNav(); };
 
@@ -119,14 +137,14 @@
         </div>
         <div class="foot-cols">
           <div><p class="eyebrow">${ui("mode.design")}</p><ul><li><a href="design.html">${ui("nav.home")}</a></li><li><a href="projetos.html">${ui("nav.projects")}</a></li></ul></div>
-          ${mode === "photo" ? `<div><p class="eyebrow">${ui("mode.photo")}</p><ul><li><a href="fotografia.html">${ui("nav.home")}</a></li><li><a href="fotografia.html#series">${ui("nav.series")}</a></li></ul></div>` : ""}
+          ${mode === "photo" ? `<div><p class="eyebrow">${ui("mode.photo")}</p><ul><li><a href="fotografia.html">${ui("nav.home")}</a></li><li><a href="series.html">${ui("nav.series")}</a></li></ul></div>` : ""}
           <div><p class="eyebrow">${ui("footer.contact")}</p><ul>${contacts.map(([k, h]) => `<li><a href="${esc(h)}"${h.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${k}</a></li>`).join("")}<li><a href="sobre.html">${ui("nav.about")}</a></li></ul></div>
         </div>
 
         <div class="foot-base"><span>© ${new Date().getFullYear()} ${esc(P.name)} · ${esc(t(P.location))}</span><a href="index.html">${ui("sel.hint")}</a><a href="#top">${ui("footer.top")} ↑</a></div>
       </div>`;
     root.lang = lang === "pt" ? "pt-BR" : "en";
-    const pageTitle = { work: ui("nav.projects"), photo: ui("photo.title"), about: ui("about.title"), contact: ui("contact.title"), none: ui("notfound.title"), home: ui("mode.design") }[page];
+    const pageTitle = { work: ui("nav.projects"), photo: ui("photo.title"), photos: ui("nav.series"), about: ui("about.title"), contact: ui("contact.title"), none: ui("notfound.title"), home: ui("mode.design") }[page];
     if (page === "select") document.title = `${P.name} — ${ui("sel.design")} · ${ui("sel.photo")}`;
     else if (pageTitle) document.title = `${pageTitle} — ${P.name}`;
   }
@@ -633,7 +651,7 @@
         <div class="wrap ph-hero-copy">
           <h1 class="page-title">${ui("photo.title")}</h1>
           <p class="page-lead">${esc(t(PH.intro))}</p>
-          <div class="ph-actions"><a class="btn" href="contato.html?m=photo">${ui("photo.hire")} ${arr}</a></div>
+          <div class="ph-actions"><a class="btn" href="contato.html?m=photo">${ui("photo.hire")} ${arr}</a><a class="link-arrow" href="series.html">${ui("photos.all")} ${arr}</a></div>
         </div>
       </section>
       <div class="sc-list ph-list" id="series">${series.map(reel).join("")}</div>
@@ -651,6 +669,44 @@
       let k = 0; clearInterval(window.__slides);
       window.__slides = setInterval(() => { imgs[k].classList.remove("on"); k = (k + 1) % imgs.length; imgs[k].classList.add("on"); }, 4500);
     }
+  }
+
+  // All series in a grid, like the design projects page, with a filter by kind (live show, band shoot...)
+  function renderPhotos() {
+    const kinds = [...new Set(series.map((x) => t(x.kind)).filter(Boolean))];
+    const tileP = (x, i) => {
+      const n = x.photos.filter((f) => f.src).length;
+      return `
+      <li class="ptile ph-tile" data-cat="${esc(t(x.kind))}" data-reveal ${stagger(i % 3, 0.06)}>
+        <a href="foto.html?s=${esc(x.slug)}">
+          ${media(coverOf(x), "4/5", x.band)}
+          <span class="pt-shade" aria-hidden="true"></span>
+          <span class="pt-info"><b>${esc(x.band)}</b><span>${seriesMeta(x)} · ${n} ${ui("photo.photos")}</span></span>
+          <span class="pt-go" aria-hidden="true">↗</span>
+        </a>
+      </li>`;
+    };
+    document.querySelector("main").innerHTML = `
+      <section class="glow-head" id="top">${glowBg("hx-bg")}<div class="wrap">
+        <header class="page-head">
+          ${crumbs([[ui("mode.photo"), "fotografia.html"], [ui("nav.series"), "#"]])}
+          <h1 class="page-title">${ui("nav.series")}</h1>
+          <p class="page-lead">${ui("photos.lead")}</p>
+        </header>
+      </div></section>
+      <div class="wrap">
+        ${kinds.length > 1 ? `<div class="filters" role="toolbar">
+          <button type="button" class="on" data-f="*">${ui("photo.all")}</button>
+          ${kinds.map((k) => `<button type="button" data-f="${esc(k)}">${esc(k)}</button>`).join("")}
+        </div>` : ""}
+        <ol class="ptiles ph-tiles">${series.map(tileP).join("")}</ol>
+      </div>`;
+    initGlow();
+    const bs = [...document.querySelectorAll(".filters button")];
+    bs.forEach((b) => (b.onclick = () => {
+      bs.forEach((x) => x.classList.toggle("on", x === b));
+      document.querySelectorAll(".ph-tiles .ptile").forEach((c) => (c.hidden = b.dataset.f !== "*" && c.dataset.cat !== b.dataset.f));
+    }));
   }
 
   // Lightbox shared by series and project pages: arrows, keyboard, counter.
@@ -713,7 +769,7 @@
         <header class="sp-hero" style="--r:${ratioOf(s, cover).toFixed(4)}">
           <figure data-src="${esc(cover)}">${media(cover, (s.photos.find((f) => f.src === cover) || {}).ratio || "3/2", s.band, { eager: true })}</figure>
           <span class="sp-shade" aria-hidden="true"></span>
-          <div class="wrap sp-top">${crumbs([[ui("mode.photo"), "fotografia.html"], [ui("nav.series"), "fotografia.html#series"], [s.band, "#"]])}</div>
+          <div class="wrap sp-top">${crumbs([[ui("mode.photo"), "fotografia.html"], [ui("nav.series"), "series.html"], [s.band, "#"]])}</div>
           <div class="wrap sp-title"><h1 class="proj-title">${esc(s.band)}</h1></div>
         </header>
         <section class="wrap case-info">
@@ -1205,7 +1261,7 @@
   }
   function renderAll() {
     renderChrome();
-    ({ select: renderSelect, home: renderHome, project: renderProject, work: renderWork, photo: renderPhoto, series: renderSeries, about: renderAbout, contact: renderContact, none: renderNotFound })[page]?.();
+    ({ select: renderSelect, home: renderHome, project: renderProject, work: renderWork, photo: renderPhoto, photos: renderPhotos, series: renderSeries, about: renderAbout, contact: renderContact, none: renderNotFound })[page]?.();
     initTabs();
     initEffects();
     noWidows(document.querySelector("main")); noWidows(document.querySelector(".site-footer"));
