@@ -12,10 +12,10 @@
   };
 
   // campos técnicos que não aparecem no admin (estrutura, proporções, recortes)
-  const HIDE = new Set(["slug", "type", "ratio", "coverRatio", "w", "h", "cols", "size", "layout", "dir", "off", "focus", "category", "showcase", "id", "badgeId", "scale"]);
+  const HIDE = new Set(["slug", "type", "ratio", "coverRatio", "w", "h", "cols", "size", "layout", "dir", "off", "focus", "category", "showcase", "id", "badgeId", "scale", "pos"]);
   const IMG_KEYS = new Set(["img", "src", "hover", "cover", "thumb", "photo", "image", "logo"]);
   const LABELS = {
-    title: "Título", client: "Cliente", role: "Função", tags: "Disciplinas", year: "Ano", summary: "Resumo",
+    hero: "Banner do topo (fotos horizontais)", title: "Título", client: "Cliente", role: "Função", tags: "Disciplinas", year: "Ano", summary: "Resumo",
     cover: "Capa", thumb: "Miniatura (4:3)", blocks: "Conteúdo da página", text: "Texto", caption: "Legenda",
     img: "Imagem", hover: "Imagem colorida (hover)", images: "Imagens", items: "Itens", desktop: "Desktop",
     mobile: "Mobile", frames: "Quadros", band: "Banda", kind: "Tipo", venue: "Local", date: "Data",

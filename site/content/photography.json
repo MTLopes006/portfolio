@@ -3,6 +3,36 @@
     "pt": "Cobertura de shows para bandas, produtoras e veículos, e ensaios de divulgação.",
     "en": "Live coverage for bands, promoters and music media, plus promo shoots for bands."
   },
+  "hero": [
+    {
+      "src": "assets/img/fotografia/blessthefall/10.jpg"
+    },
+    {
+      "src": "assets/img/fotografia/memphis-may-fire/01.jpg"
+    },
+    {
+      "src": "assets/img/fotografia/bad-luv/01.jpg"
+    },
+    {
+      "src": "assets/img/fotografia/chao-de-taco/21.jpg"
+    },
+    {
+      "src": "assets/img/fotografia/disto/01.jpg",
+      "pos": "50% 25%"
+    },
+    {
+      "src": "assets/img/fotografia/blessthefall/01.jpg",
+      "pos": "45% 50%"
+    },
+    {
+      "src": "assets/img/fotografia/memphis-may-fire/06.jpg",
+      "pos": "68% 50%"
+    },
+    {
+      "src": "assets/img/fotografia/blessthefall/31.jpg",
+      "pos": "42% 50%"
+    }
+  ],
   "series": [
     {
       "slug": "chao-de-taco-estudio-central",

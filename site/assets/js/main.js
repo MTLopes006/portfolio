@@ -690,7 +690,8 @@
 
   function renderPhoto() {
     const el = document.querySelector("main");
-    const heroes = series.map(coverOf).filter(Boolean).slice(0, 6);
+    // hero banner: horizontal photos picked by hand (subject with room around it); falls back to the series covers
+    const heroes = (PH.hero || []).filter((x) => x && x.src).length ? PH.hero.filter((x) => x && x.src) : series.map(coverOf).filter(Boolean).slice(0, 6).map((src) => ({ src }));
     // each series gets the same kind of section as a design project on the home: name, facts, and a big loop of its photos
     const reel = (x) => `
       <section class="sc ph-sc" data-showcase>
@@ -705,7 +706,7 @@
       </section>`;
     el.innerHTML = `
       <section class="ph-hero" id="top">
-        <div class="ph-slides" aria-hidden="true">${heroes.map((src, k) => `<img src="${esc(src)}" alt="" class="${k ? "" : "on"}" loading="${k ? "lazy" : "eager"}">`).join("")}</div>
+        <div class="ph-slides" aria-hidden="true">${heroes.map((x, k) => `<img src="${esc(x.src)}" alt="" class="${k ? "" : "on"}"${x.pos ? ` style="object-position:${esc(x.pos)}"` : ""} loading="${k ? "lazy" : "eager"}" decoding="async">`).join("")}</div>
         <div class="wrap ph-hero-copy">
           <h1 class="page-title">${ui("photo.title")}</h1>
           <p class="page-lead">${esc(t(PH.intro))}</p>
