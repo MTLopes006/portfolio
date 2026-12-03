@@ -67,6 +67,12 @@
       "logo": "assets/img/clientes/pantanal-aromas.webp",
       "ratio": 2.2,
       "scale": 1.4
+    },
+    {
+      "name": "Liberation",
+      "logo": "assets/img/clientes/liberation.png",
+      "ratio": 2.85,
+      "scale": 1.3
     }
   ]
 }
