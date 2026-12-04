@@ -34,9 +34,9 @@
   const mode = MODE_OF[page] || (qMode === "photo" || qMode === "design" ? qMode : null) || store.get("ml-mode") || "design";
   if (page !== "select") { store.set("ml-mode", mode); document.body.classList.add("mode-" + mode); }
   const landing = (m = mode) => (m === "photo" ? "fotografia.html" : "design.html");
-  /* Sobre oculta por enquanto: some do menu e do link da home, e a página redireciona.
-     A página continua salva; para ver, abra sobre.html?preview. Para reativar, troque para true. */
-  const SHOW_ABOUT = false;
+  /* Página Sobre visível. Com false, some do menu, do rodapé e do link da home, e a página redireciona.
+     Oculta, ainda abre com sobre.html?preview. */
+  const SHOW_ABOUT = true;
   if (page === "about" && !SHOW_ABOUT && !/[?&]preview(?:[=&]|$)/.test(location.search)) { location.replace(landing()); return; }
 
   /* ---------- snippets ---------- */

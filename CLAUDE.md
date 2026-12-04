@@ -9,4 +9,4 @@
 - Na Vercel, URLs sem `.html` (ex.: `/sobre`) dão 404: use sempre os links com `.html`.
 - Identidade (v4): escuro por padrão (creme `#F0E7D3` sobre `#131114`, claro opcional) e um único acento, o magenta `#FF48B0`. Archivo condensada pesada nos títulos, Inter no texto, Instrument Serif itálico pontual. Sem Lado A/B, sem cores extras por projeto. Página de projeto: topo com o fundo animado da home (degradê + granulação, sem imagem) e o título, visão geral + ficha, seções, "mais projetos". Tom de apresentação de projeto, não de currículo.
 - Guia completo para o Matheus: `README.md`.
-- Página Sobre oculta temporariamente (`SHOW_ABOUT = false` no topo de `main.js`): sai do menu, do rodapé e do link da home de design, e `sobre.html` redireciona para a home. Continua salva e editável no admin; para ver, `sobre.html?preview`. Para reativar, troque para `true`.
+- Página Sobre: para ocultar temporariamente, troque `SHOW_ABOUT` para `false` no topo de `main.js` (sai do menu, do rodapé e do link da home de design, e `sobre.html` redireciona; com `?preview` ainda abre).
