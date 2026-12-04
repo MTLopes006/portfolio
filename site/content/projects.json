@@ -545,8 +545,8 @@
             "en": "Stage 2"
           },
           "text": {
-            "pt": "A segunda versão padronizou o layout com fundos de cor chapada, retratos recortados, títulos grandes e um botão fixo.",
-            "en": "The second version introduced a consistent layout with solid backgrounds, cutout portraits, large headlines and a fixed button."
+            "pt": "A segunda versão manteve a liberdade visual de cada banner, mas padronizou um botão que indica o acesso à cifra da música.",
+            "en": "The second version kept each banner's visual freedom, but standardised a button that leads to the song's chords."
           }
         },
         {
@@ -634,8 +634,8 @@
             }
           ],
           "caption": {
-            "pt": "Etapa 2: cor chapada e botão fixo",
-            "en": "Stage 2: flat colour and a fixed button"
+            "pt": "Etapa 2: botão padronizado para a cifra",
+            "en": "Stage 2: a standard button to the chords"
           }
         },
         {
