@@ -860,17 +860,6 @@
           }
         },
         {
-          "type": "text",
-          "title": {
-            "pt": "Páginas de assinatura e app",
-            "en": "Subscription pages and app"
-          },
-          "text": {
-            "pt": "As páginas de assinatura mostravam três professores e o desconto da campanha. No app, a foto e o selo apareciam em um anúncio de tela inteira.",
-            "en": "The subscription pages showed three instructors and the campaign discount. In the app, the photo and badge appeared in a full-screen ad."
-          }
-        },
-        {
           "type": "rows",
           "rows": [
             {
@@ -897,17 +886,6 @@
           "caption": {
             "pt": "Topo da /assine, landing page do Academy e interstitial no app",
             "en": "Top of /assine, Academy landing page and app interstitial"
-          }
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "Social media",
-            "en": "Social media"
-          },
-          "text": {
-            "pt": "Posts e carrossel com a iluminação da campanha. A caixa de presente se abre ao longo do carrossel.",
-            "en": "Posts and a carousel use the campaign lighting. A gift box opens across the carousel."
           }
         },
         {
@@ -995,17 +973,6 @@
           "caption": {
             "pt": "Key visual",
             "en": "Key visual"
-          }
-        },
-        {
-          "type": "text",
-          "title": {
-            "pt": "No site e no app",
-            "en": "On the site and in the app"
-          },
-          "text": {
-            "pt": "A campanha teve banners para a página inicial e anúncios de tela inteira no site e no app.",
-            "en": "The campaign used homepage banners and full-screen ads on the website and in the app."
           }
         },
         {
