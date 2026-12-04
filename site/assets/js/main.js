@@ -34,6 +34,10 @@
   const mode = MODE_OF[page] || (qMode === "photo" || qMode === "design" ? qMode : null) || store.get("ml-mode") || "design";
   if (page !== "select") { store.set("ml-mode", mode); document.body.classList.add("mode-" + mode); }
   const landing = (m = mode) => (m === "photo" ? "fotografia.html" : "design.html");
+  /* Sobre oculta por enquanto: some do menu e do link da home, e a página redireciona.
+     A página continua salva; para ver, abra sobre.html?preview. Para reativar, troque para true. */
+  const SHOW_ABOUT = false;
+  if (page === "about" && !SHOW_ABOUT && !/[?&]preview(?:[=&]|$)/.test(location.search)) { location.replace(landing()); return; }
 
   /* ---------- snippets ---------- */
   const arr = '<span class="arr" aria-hidden="true">→</span>';
@@ -71,7 +75,7 @@
       design: [["design.html", "nav.home", "home"], ["projetos.html", "nav.projects", "work"], ["sobre.html", "nav.about", "about"]],
       photo: [["fotografia.html", "nav.home", "photo"], ["series.html", "nav.series", "photos"], ["sobre.html", "nav.about", "about"]],
     };
-    const nav = navs[mode];
+    const nav = navs[mode].filter(([h]) => SHOW_ABOUT || h !== "sobre.html");
     const navLinks = nav.map(([h, k, p]) => `<a href="${h}"${p === page || (p === "work" && page === "project") || (p === "photos" && page === "series") ? ' aria-current="page"' : ""}>${ui(k)}</a>`).join("");
     const drawer = page !== "select";
     const burger = '<span class="burger-icon" aria-hidden="true"><i></i><i></i><i></i></span>';
@@ -142,7 +146,7 @@
         <div class="foot-cols">
           <div><p class="eyebrow">${ui("mode.design")}</p><ul><li><a href="design.html">${ui("nav.home")}</a></li><li><a href="projetos.html">${ui("nav.projects")}</a></li></ul></div>
           ${mode === "photo" ? `<div><p class="eyebrow">${ui("mode.photo")}</p><ul><li><a href="fotografia.html">${ui("nav.home")}</a></li><li><a href="series.html">${ui("nav.series")}</a></li></ul></div>` : ""}
-          <div><p class="eyebrow">${ui("footer.contact")}</p><ul>${contacts.map(([k, h]) => `<li><a href="${esc(h)}"${h.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${k}</a></li>`).join("")}<li><a href="sobre.html">${ui("nav.about")}</a></li></ul></div>
+          <div><p class="eyebrow">${ui("footer.contact")}</p><ul>${contacts.map(([k, h]) => `<li><a href="${esc(h)}"${h.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${k}</a></li>`).join("")}${SHOW_ABOUT ? `<li><a href="sobre.html">${ui("nav.about")}</a></li>` : ""}</ul></div>
         </div>
 
         <div class="foot-base"><span>© ${new Date().getFullYear()} ${esc(P.name)} · ${esc(t(P.location))}</span><a href="index.html">${ui("sel.hint")}</a><a href="#top">${ui("footer.top")} ↑</a></div>
@@ -415,7 +419,7 @@
           <div class="at-photo" data-scale>${media(P.photo, "4/5", P.name)}</div>
           <div class="at-copy">
             <p class="at-big">${ui("about.teaser.d")}</p>
-            <a class="link-arrow" href="sobre.html?m=design">${ui("about.more")} ${arr}</a>
+            ${SHOW_ABOUT ? `<a class="link-arrow" href="sobre.html?m=design">${ui("about.more")} ${arr}</a>` : ""}
           </div>
         </div>
       </section>
