@@ -208,7 +208,7 @@ porque o navegador bloqueia a leitura dos arquivos JSON fora de um servidor.
 
 ## 9. Identidade visual
 
-- **Cores:** escuro por padrão (creme `#F0E7D3` sobre `#131114`), tema claro opcional, e um único
+- **Cores:** escuro por padrão (branco `#FFFFFF` sobre `#131114`), tema claro opcional, e um único
   acento: o magenta `#FF48B0`.
 - **Fontes:** Archivo condensada e pesada nos títulos, Inter no texto, Instrument Serif itálico
   em detalhes pontuais.
